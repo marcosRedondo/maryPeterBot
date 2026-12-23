@@ -53,6 +53,9 @@ Metodología aprobada: desarrollo basado en tronco (D-012 en `docs/project/decis
 - Antes de fusionar, actualiza la rama desde `master` y comprueba que las validaciones automáticas pasan.
 - Los cambios funcionales o de diseño del robot siguen OpenSpec.
 - Los pull requests requieren aprobación humana, no de las IA.
+- La aprobación final de un pull request corresponde a Marcos, responsable del proyecto, y se materializa cuando él lo fusiona. No se exige una segunda persona ni una revisión formal en GitHub.
+- Las IA pueden analizar, recomendar y preparar pull requests, pero no aprobarlos, fusionarlos ni activar la fusión automática, aunque tengan acceso con su cuenta.
+- Las IA no deben presentar un pull request como aprobado antes de que Marcos lo haya fusionado.
 - `develop` queda fuera del flujo: no la modifiques ni la elimines sin autorización expresa.
 - Solo una IA debe realizar modificaciones en el repositorio a la vez.
 - Antes de escribir, sincroniza tu copia local con el estado más reciente de `master` y revisa los últimos commits.
