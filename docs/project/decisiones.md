@@ -270,7 +270,7 @@ Permitir que el robot pueda realizar tareas de forma autónoma sin perder la pos
 ### D-012 — Desarrollo basado en tronco con integración continua
 
 **Estado:** Aprobada  
-**Fecha de aprobación:** 23/12/2026
+**Fecha de aprobación:** 2026-12-23
 
 **Decisión:**
 
