@@ -284,7 +284,7 @@ Esta preparación permitirá disponer de una referencia común para el desarroll
 
 El primer objetivo práctico sigue siendo desarrollar un robot cortacésped autónomo, con control manual y supervisión desde una aplicación móvil.
 
-Una vez consolidada la documentación, se abordará la preparación tecnológica y el estudio de las alternativas de simulación. La simulación servirá para comparar soluciones, validar comportamientos y determinar las necesidades de hardware, sin convertirse en un requisito que obligue a completar toda la arquitectura antes de comenzar las pruebas físicas.
+La documentación es la prioridad actual, sin bloquear otros trabajos; después, la atención pasará a la preparación tecnológica y al estudio de las alternativas de simulación. La simulación servirá para comparar soluciones, validar comportamientos y determinar las necesidades de hardware, sin convertirse en un requisito que obligue a completar toda la arquitectura antes de comenzar las pruebas físicas.
 
 El roadmap general contempla las siguientes etapas:
 

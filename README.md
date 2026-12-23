@@ -39,7 +39,7 @@ La prioridad actual es dejar coherentes y suficientemente definidos los document
 
 El primer objetivo práctico sigue siendo desarrollar un robot cortacésped autónomo, con capacidad de control manual y supervisión desde una aplicación móvil.
 
-Una vez completada esta preparación, se abordará el estudio de las tecnologías y herramientas de simulación. La simulación permitirá comparar alternativas, reducir incertidumbres y determinar las necesidades reales de hardware antes de realizar inversiones importantes.
+Después, la atención pasará al estudio de las tecnologías y herramientas de simulación. Es un orden de prioridad que no impide solapar trabajos (D-007). La simulación permitirá comparar alternativas, reducir incertidumbres y determinar las necesidades reales de hardware antes de realizar inversiones importantes.
 
 El inventario de hardware recoge el material disponible, pero no limita las decisiones de diseño. Se evaluará qué componentes pueden aprovecharse y cuáles será necesario adquirir.
 
@@ -72,4 +72,4 @@ Los cambios pendientes podrán revisarse, modificarse o descartarse si evolucion
 
 Completar y revisar la documentación general del proyecto, asegurando la coherencia entre la visión, los objetivos, las decisiones aprobadas, el roadmap y la metodología de trabajo.
 
-Una vez consolidada esta base documental, el siguiente paso será estudiar las alternativas de simulación y definir una estrategia inicial para validar las soluciones del robot cortacésped.
+Sin bloquear otros trabajos, el siguiente foco previsto es estudiar las alternativas de simulación y definir una estrategia inicial para validar las soluciones del robot cortacésped.

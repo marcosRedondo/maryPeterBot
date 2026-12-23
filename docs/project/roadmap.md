@@ -15,7 +15,7 @@ El roadmap se actualizará cuando cambien las prioridades o se tomen nuevas deci
 
 ### 1. Preparación documental y metodológica
 
-Completar y revisar la documentación general antes de iniciar los siguientes trabajos técnicos.
+Completar y revisar la documentación general. Es la prioridad actual, sin impedir que otros trabajos técnicos se solapen con ella.
 
 - Alinear el README, el documento inicial y el propio roadmap.
 - Reflejar las decisiones aprobadas y los aspectos que siguen pendientes.
