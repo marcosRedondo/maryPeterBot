@@ -16,13 +16,21 @@ Se usa [SemVer](https://semver.org/lang/es/) con versiones `0.x.y`, mientras el 
 | `x` | La versión incluye un hito. `y` vuelve a 0. | `v0.1.3` → `v0.2.0` |
 | `y` | Cualquier otra publicación: correcciones, ajustes, documentos o funciones que no sean un hito. | `v0.2.0` → `v0.2.1` |
 
-Un **hito** es un resultado que las personas del proyecto aprueban expresamente como tal antes de publicar (por ejemplo, los requisitos del cortacésped o la primera simulación). Si no se ha aprobado como hito, se incrementa `y`. Si una versión reúne hitos y otros cambios, se incrementa `x` una sola vez.
+Un **hito** es un resultado que las personas del proyecto aprueban como tal. Se registra en la tabla «Hitos aprobados» mediante un pull request; la aprobación es su fusión por una persona.
+
+Si desde la última Release se ha añadido algún hito a la tabla, se incrementa `x` (una sola vez). Si no, se incrementa `y`.
 
 Mientras la versión sea `0.x.y`, cualquier incremento de `x` puede incluir cambios incompatibles con lo anterior; sus notas deben indicarlos. Los incrementos de `y` no deben introducirlos.
 
 No todos los pull requests generan una versión. El paso a `1.0.0` requerirá una decisión expresa.
 
-La primera versión prevista es `v0.1.0`, después de auditar la documentación y la configuración.
+La primera versión será `v0.1.0`. Antes de publicarla, D-013 debe estar aprobada, la auditoría de documentación y configuración terminada, y las personas del proyecto deben autorizar expresamente la publicación. Superar la auditoría no aprueba D-013 ni autoriza publicar. El commit se verifica como indica el apartado 4.
+
+### Hitos aprobados
+
+| Fecha | Hito | Pull request |
+|---|---|---|
+| — | Ninguno todavía | — |
 
 ## 3. Quién publica
 
