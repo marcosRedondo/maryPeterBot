@@ -13,7 +13,18 @@ El roadmap se actualizará cuando cambien las prioridades o se tomen nuevas deci
 
 ## 2. Etapas previstas
 
-### 1. Preparación tecnológica y simulación
+### 1. Preparación documental y metodológica
+
+Completar y revisar la documentación general antes de iniciar los siguientes trabajos técnicos.
+
+- Alinear el README, el documento inicial y el propio roadmap.
+- Reflejar las decisiones aprobadas y los aspectos que siguen pendientes.
+- Consolidar las reglas de trabajo y la metodología de desarrollo.
+- Comprobar que la documentación representa correctamente el alcance y el estado del proyecto.
+
+El objetivo es disponer de una base documental coherente que sirva como referencia común durante el desarrollo.
+
+### 2. Preparación tecnológica y simulación
 
 Estudiar y preparar las herramientas necesarias para comenzar el desarrollo.
 
@@ -25,7 +36,7 @@ Estudiar y preparar las herramientas necesarias para comenzar el desarrollo.
 
 El objetivo es reducir incertidumbres antes de realizar inversiones, sin esperar a tener toda la arquitectura definida para comenzar a construir.
 
-### 2. Primer robot: cortacésped
+### 3. Primer robot: cortacésped
 
 Desarrollar el primer robot funcional de MaryPeterBot.
 
@@ -38,7 +49,7 @@ Desarrollar el primer robot funcional de MaryPeterBot.
 
 El desarrollo se realizará mediante prototipos y validaciones, ajustando el diseño cuando sea necesario.
 
-### 3. Evaluación y evolución de la plataforma
+### 4. Evaluación y evolución de la plataforma
 
 Analizar los resultados del primer robot y de la tecnología desarrollada.
 
@@ -48,7 +59,7 @@ Analizar los resultados del primer robot y de la tecnología desarrollada.
 - Estudiar compatibilidad y reutilización de componentes.
 - Valorar mejoras de hardware para robots ya construidos.
 
-### 4. Nuevas máquinas y aplicaciones agrícolas
+### 5. Nuevas máquinas y aplicaciones agrícolas
 
 Estudiar posibles desarrollos adicionales según las necesidades y oportunidades detectadas.
 
@@ -62,7 +73,7 @@ Entre las posibilidades:
 
 No existe un orden obligatorio ni el compromiso de desarrollar todas estas máquinas. Cada propuesta deberá justificar su utilidad y viabilidad.
 
-### 5. Mejora continua
+### 6. Mejora continua
 
 Mantener una evolución constante de las máquinas y de la plataforma tecnológica.
 
