@@ -51,7 +51,7 @@ El roadmap recoge las etapas previstas, pero no constituye una lista obligatoria
 - [Roadmap](docs/project/roadmap.md): etapas generales y evolución prevista de MaryPeterBot.
 - [Inventario de hardware](docs/project/hardware-inventory.md): material disponible y datos pendientes de confirmar.
 - [Registro de decisiones](docs/project/decisiones.md): decisiones aprobadas y asuntos pendientes.
-- [Versionado y Releases](docs/project/versionado.md): propuesta de numeración y publicación de versiones (pendiente de aprobación).
+- [Versionado y Releases](docs/project/versionado.md): numeración y publicación de versiones (D-013).
 - [Propuesta OpenSpec P1](openspec/changes/prototipo-electronico-p1/proposal.md): propuesta del primer prototipo electrónico.
 - [Diseño OpenSpec P1](openspec/changes/prototipo-electronico-p1/design.md): enfoque técnico propuesto.
 - [Especificación P1](openspec/changes/prototipo-electronico-p1/specs/control-electronico/spec.md): comportamiento esperado del prototipo.

@@ -1,6 +1,6 @@
 # MaryPeterBot — Versionado y Releases
 
-**Estado:** Propuesta, pendiente de aprobación (D-013)  
+**Estado:** Aprobado (D-013)  
 **Última actualización:** 2026-12-24
 
 ## 1. Versión única
