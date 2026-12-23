@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Enlaces de la documentación
+      - name: Destinos de enlaces relativos (sin anclas)
         run: python3 .github/scripts/comprobar_enlaces.py
       - name: Validación de OpenSpec
         run: npx --yes @fission-ai/openspec@1.14.1 validate --all --no-interactive
