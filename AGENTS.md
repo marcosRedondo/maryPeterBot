@@ -12,7 +12,7 @@ El proyecto evoluciona según los resultados, las necesidades y la viabilidad t�
 
 ## Antes de trabajar
 
-- Lee `README.md`, `docs/project/initial-document.md` y `docs/project/roadmap.md`.
+- Lee `README.md`, `docs/project/initial-document.md`, `docs/project/roadmap.md` y `docs/project/decisiones.md`.
 - Consulta también los documentos específicos relacionados con la tarea que vayas a realizar.
 - Revisa las propuestas OpenSpec relacionadas cuando corresponda.
 - Comprueba si existen decisiones previas que afecten al trabajo.

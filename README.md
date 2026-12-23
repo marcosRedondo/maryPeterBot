@@ -46,10 +46,13 @@ El roadmap recoge las principales etapas previstas, pero no constituye una lista
 - [Documento inicial](docs/project/initial-document.md): visión general, objetivos y principios del proyecto.
 - [Roadmap](docs/project/roadmap.md): etapas generales y evolución prevista de MaryPeterBot.
 - [Inventario de hardware](docs/project/hardware-inventory.md): material disponible y datos pendientes de confirmar.
+- [Registro de decisiones](docs/project/decisiones.md): decisiones aprobadas y asuntos pendientes.
 - [Propuesta OpenSpec P1](openspec/changes/prototipo-electronico-p1/proposal.md): propuesta del primer prototipo electrónico.
 - [Diseño OpenSpec P1](openspec/changes/prototipo-electronico-p1/design.md): enfoque técnico propuesto.
 - [Especificación P1](openspec/changes/prototipo-electronico-p1/specs/control-electronico/spec.md): comportamiento esperado del prototipo.
 - [Tareas P1](openspec/changes/prototipo-electronico-p1/tasks.md): tareas previstas para implementar y validar P1.
+
+La propuesta OpenSpec P1 se conserva, pero su ejecución está aplazada (decisión D-008 del [registro de decisiones](docs/project/decisiones.md)).
 
 ## Metodología
 
