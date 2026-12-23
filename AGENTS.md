@@ -45,15 +45,24 @@ No des por hecho que los documentos generales contienen todos los detalles técn
 
 ## Ramas y coordinación
 
-- Se trabaja con desarrollo basado en tronco: `master` es la única rama principal y debe estar siempre en buen estado.
-- Cada tarea se hace en una rama corta creada desde `master` (uno o dos días como máximo) y se integra mediante pull request.
-- Antes de fusionar, actualiza la rama desde `master` y comprueba que las comprobaciones automáticas pasan.
-- Los cambios en lo que hace el robot o en su diseño requieren una propuesta OpenSpec.
-- La aprobación de cada pull request corresponde a las personas del proyecto, no a las IA.
-- `develop` ya no forma parte del flujo: no la uses, modifiques ni borres sin autorización.
+### Normas vigentes
+
+- De momento se trabaja en `master`, hasta dejar lista la estructura y la base inicial. Después se seguirá en `develop`.
+- `develop` ya existe: no la uses, modifiques ni borres hasta nuevo aviso.
 - Solo una IA debe realizar modificaciones en el repositorio a la vez.
 - Antes de escribir, sincroniza tu copia local con el estado más reciente de `master` y revisa los últimos commits.
 - No sobrescribas cambios recientes de otros agentes o del usuario.
+
+### Metodología propuesta (D-012, pendiente de aprobación)
+
+Lo siguiente **todavía no está aprobado** y no sustituye a las normas vigentes. Ver D-012 en `docs/project/decisiones.md`.
+
+- Desarrollo basado en tronco: `master` como única rama principal, siempre en buen estado.
+- Cada tarea en una rama corta creada desde `master` (uno o dos días como máximo), integrada mediante pull request.
+- Antes de fusionar, actualizar la rama desde `master` y comprobar que las comprobaciones automáticas pasan.
+- Propuesta OpenSpec para los cambios en lo que hace el robot o en su diseño.
+- Aprobación de cada pull request por las personas del proyecto, no por las IA.
+- `develop` fuera del flujo, sin modificarla ni borrarla sin autorización.
 
 ## Limitaciones y transparencia
 
