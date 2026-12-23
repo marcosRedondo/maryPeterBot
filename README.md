@@ -33,13 +33,17 @@ Estas aplicaciones son posibilidades de desarrollo, no compromisos de fabricaci�
 
 ## Estado actual
 
-El proyecto se encuentra en una fase de preparación tecnológica y planificación de la simulación.
+El proyecto se encuentra en una fase de preparación y consolidación de su documentación y metodología de trabajo.
 
-El primer desarrollo previsto es un robot cortacésped autónomo. Antes y durante su desarrollo se estudiarán las tecnologías, arquitecturas y herramientas necesarias, utilizando simulaciones y prototipos para validar las distintas soluciones.
+La prioridad actual es dejar coherentes y suficientemente definidos los documentos generales del proyecto, las decisiones aprobadas, el alcance del primer robot y la forma en que se organizarán los futuros trabajos.
+
+El primer objetivo práctico sigue siendo desarrollar un robot cortacésped autónomo, con capacidad de control manual y supervisión desde una aplicación móvil.
+
+Después, la atención pasará al estudio de las tecnologías y herramientas de simulación. Es un orden de prioridad que no impide solapar trabajos (D-007). La simulación permitirá comparar alternativas, reducir incertidumbres y determinar las necesidades reales de hardware antes de realizar inversiones importantes.
 
 El inventario de hardware recoge el material disponible, pero no limita las decisiones de diseño. Se evaluará qué componentes pueden aprovecharse y cuáles será necesario adquirir.
 
-El roadmap recoge las principales etapas previstas, pero no constituye una lista obligatoria de pasos ni impide trabajar en diferentes ámbitos simultáneamente.
+El roadmap recoge las etapas previstas, pero no constituye una lista obligatoria de pasos ni impide trabajar en diferentes ámbitos simultáneamente.
 
 ## Documentación
 
@@ -66,4 +70,6 @@ Los cambios pendientes podrán revisarse, modificarse o descartarse si evolucion
 
 ## Próximo paso
 
-Estudiar las alternativas de simulación y definir una estrategia inicial que permita comparar tecnologías, validar soluciones y determinar las necesidades reales de hardware antes de realizar inversiones.
+Completar y revisar la documentación general del proyecto, asegurando la coherencia entre la visión, los objetivos, las decisiones aprobadas, el roadmap y la metodología de trabajo.
+
+Sin bloquear otros trabajos, el siguiente foco previsto es estudiar las alternativas de simulación y definir una estrategia inicial para validar las soluciones del robot cortacésped.
