@@ -1,352 +1,312 @@
-MaryPeterBot — Documento inicial del proyecto
+# MaryPeterBot — Documento inicial del proyecto
 
-Estado: Documento de visión general
-Versión: 0.2 — Borrador para revisión
+**Estado:** Documento de visión general  
+**Versión:** 0.2 — Borrador para revisión
 
-1. Propósito
+## 1. Propósito
 
-Desarrollar progresivamente una plataforma de robótica y automatización agrícola que permita diseñar, simular, construir y gestionar diferentes máquinas y robots especializados.
+MaryPeterBot es un proyecto orientado al diseño y desarrollo progresivo de una plataforma de robótica agrícola, con capacidad para crear diferentes máquinas y robots especializados.
 
-El proyecto comenzará con un robot cortacésped autónomo. A partir de la experiencia obtenida, se estudiará la posibilidad de desarrollar otros robots y máquinas agrícolas, reutilizando el software, la electrónica, las comunicaciones y otros componentes cuando resulte conveniente.
+El proyecto comienza con un objetivo práctico y concreto: desarrollar un robot cortacésped autónomo. A partir de esa experiencia se evaluará la posibilidad de desarrollar otras máquinas y soluciones agrícolas.
 
-La intención es avanzar de forma progresiva, validando la viabilidad técnica y económica antes de realizar inversiones importantes.
+## 2. Visión del proyecto
 
-Este documento establece la visión general y los principios del proyecto. No constituye una especificación cerrada de todas las máquinas que podrían desarrollarse.
+La visión a largo plazo es disponer de una plataforma tecnológica común que permita desarrollar diferentes robots y máquinas agrícolas, reutilizando software, electrónica, comunicaciones, sensores y otros componentes cuando resulte conveniente.
 
-2. Visión del proyecto
+No se pretende que todas las máquinas tengan necesariamente el mismo diseño mecánico, chasis, motores o configuración. Cada solución deberá adaptarse al trabajo que tenga que realizar.
 
-MaryPeterBot aspira a convertirse en una plataforma tecnológica desde la que desarrollar y gestionar diferentes soluciones de robótica agrícola.
+El proyecto evolucionará en función de los resultados obtenidos, la viabilidad técnica y económica y las necesidades reales.
 
-No se pretende fabricar una única máquina que haga todas las tareas, sino desarrollar máquinas especializadas que puedan compartir tecnologías y herramientas de software.
+## 3. Objetivos generales
 
-La plataforma deberá facilitar:
+- Desarrollar robots agrícolas autónomos y modulares.
+- Crear una base de software reutilizable.
+- Disponer de una aplicación móvil para controlar y gestionar las máquinas.
+- Permitir tanto el control manual como el funcionamiento autónomo.
+- Simular y validar los sistemas antes de invertir en hardware.
+- Facilitar la incorporación de nuevas máquinas y herramientas.
+- Aprovechar los conocimientos y componentes desarrollados en etapas anteriores.
+- Evaluar continuamente la viabilidad técnica y económica.
 
-- Desarrollar diferentes robots y máquinas agrícolas.
-- Reutilizar componentes y funcionalidades cuando sea técnicamente viable.
-- Controlar las máquinas manualmente desde una aplicación móvil.
-- Incorporar autonomía progresivamente, según las capacidades de cada máquina.
-- Simular y validar soluciones antes de construirlas.
-- Gestionar varias máquinas desde una misma aplicación.
-- Evolucionar el software y evaluar mejoras de hardware con el paso del tiempo.
+## 4. Principios de desarrollo
 
-No se establece que todos los robots deban compartir el mismo chasis, motores o configuración mecánica. Cada máquina podrá tener una arquitectura física adaptada a su trabajo.
+### 4.1. Empezar por un objetivo concreto
 
-3. Objetivos generales
+El primer objetivo será desarrollar un robot cortacésped. No se dará por hecho que posteriormente deban construirse todas las máquinas imaginadas.
 
-Los objetivos principales son:
+### 4.2. Mantener abiertas las decisiones
 
-1. Desarrollar una base de software común y modular.
-2. Crear una aplicación para controlar y gestionar las máquinas.
-3. Disponer de control manual y, cuando sea viable, funcionamiento autónomo.
-4. Diseñar una arquitectura que permita incorporar nuevas máquinas.
-5. Simular las funcionalidades antes de invertir en hardware.
-6. Reutilizar electrónica, sensores, comunicaciones y componentes cuando tenga sentido.
-7. Mantener la seguridad como requisito fundamental.
-8. Evaluar la viabilidad técnica y económica de cada nueva línea de desarrollo.
-9. Permitir que el proyecto evolucione, cambie de dirección o se detenga si los resultados no justifican continuar.
+Las soluciones técnicas y mecánicas se elegirán según las necesidades de cada máquina. Las decisiones no confirmadas se mantendrán abiertas hasta disponer de información suficiente.
 
-4. Principios de desarrollo
+### 4.3. Simular antes de invertir
 
-4.1. Empezar por un objetivo concreto
+Siempre que sea posible, se desarrollarán simulaciones para comprobar el funcionamiento y detectar problemas antes de comprar o construir componentes.
 
-El primer objetivo práctico será desarrollar un robot cortacésped autónomo.
+### 4.4. Modularidad y reutilización
 
-No se intentará construir desde el principio una plataforma capaz de realizar todas las tareas agrícolas.
+Se buscará reutilizar componentes y sistemas cuando aporte ventajas reales, sin forzar una arquitectura común cuando no resulte adecuada.
 
-4.2. Desarrollo progresivo y decisiones abiertas
+### 4.5. Seguridad
 
-Después del primer robot se estudiará qué desarrollo conviene abordar.
+La seguridad deberá tenerse en cuenta desde las primeras fases de diseño, tanto en el hardware como en el software y en el funcionamiento autónomo.
 
-No se fija un orden obligatorio para todas las máquinas futuras. La siguiente podría ser un robot de mantenimiento del huerto, otra máquina agrícola o ninguna, si los resultados indican que no es viable continuar.
+### 4.6. Inversión progresiva
 
-4.3. Simular antes de invertir
+Se avanzará por etapas, evitando realizar inversiones importantes antes de validar las soluciones.
 
-Siempre que sea posible, las funcionalidades se estudiarán mediante simulaciones antes de comprar o construir componentes físicos.
+### 4.7. Aprendizaje y mejora continua
 
-4.4. Modularidad y reutilización
+Los resultados de cada etapa servirán para mejorar el software, el diseño y los procesos de desarrollo.
 
-Se intentará separar las funcionalidades comunes de las específicas de cada máquina.
+## 5. Plataforma tecnológica común
 
-La reutilización se realizará cuando aporte ventajas reales, sin forzar soluciones comunes que compliquen o encarezcan un diseño.
+MaryPeterBot buscará construir una base tecnológica que pueda utilizarse en diferentes máquinas.
 
-4.5. Seguridad desde el diseño
+Entre los elementos potencialmente compartidos se encuentran:
 
-Cada robot deberá incorporar medidas de seguridad adecuadas a sus funciones, entorno y riesgos.
+- Software de control.
+- Sistema de comunicaciones.
+- Aplicación móvil y de gestión.
+- Gestión de sensores y actuadores.
+- Sistemas de alimentación y supervisión energética.
+- Gestión de errores y seguridad.
+- Actualizaciones de software y firmware.
+- Registro de datos e históricos.
+- Herramientas de simulación y validación.
 
-4.6. Gasto progresivo
+La reutilización de estos elementos dependerá de su compatibilidad y utilidad en cada máquina.
 
-Las inversiones se realizarán por etapas, justificando las compras mediante necesidades y pruebas concretas.
+No se establece como requisito que todos los robots compartan una única plataforma mecánica.
 
-4.7. Aprender de cada desarrollo
+## 6. Posibles líneas de desarrollo
 
-Los resultados, problemas y mejoras de cada máquina servirán para orientar los siguientes desarrollos.
+Las siguientes son líneas de trabajo posibles, no compromisos de desarrollo.
 
-5. Plataforma tecnológica común
+### 6.1. Robot cortacésped
 
-La plataforma podrá estar formada por diferentes subsistemas:
+Primera máquina que se pretende desarrollar.
 
-- Software común: gestión de estados, tareas, comunicaciones, seguridad, diagnóstico y actualizaciones.
-- Aplicación de gestión: interfaz para controlar y supervisar las máquinas.
-- Comunicaciones: intercambio de órdenes, estados y datos.
-- Electrónica: controladores, placas, entradas y salidas.
-- Sensores: detección del entorno y supervisión de las máquinas.
-- Alimentación: baterías, carga y posibles sistemas de generación energética.
-- Movimiento: tracción y desplazamiento adaptados a cada máquina.
-- Herramientas de trabajo: cuchillas, brazos, herramientas de cultivo y otros mecanismos.
-- Simulación: representación virtual de los robots y sus funcionalidades.
+Su objetivo será realizar el mantenimiento autónomo de superficies de césped, con control manual y supervisión desde una aplicación móvil.
 
-La arquitectura concreta se definirá progresivamente. No se presupone que todos los elementos sean idénticos entre máquinas.
+### 6.2. Robot de mantenimiento del huerto
 
-6. Posibles líneas de desarrollo
-
-Las siguientes son líneas de trabajo que podrían abordarse en el futuro. No representan un compromiso de construcción ni un calendario cerrado.
-
-6.1. Robot cortacésped
-
-Será el primer robot que se intentará desarrollar.
-
-Permitirá trabajar y validar tecnologías fundamentales como:
-
-- Control electrónico.
-- Comunicaciones.
-- Aplicación móvil.
-- Movimiento y tracción.
-- Sensores.
-- Seguridad.
-- Navegación.
-- Autonomía.
-- Gestión energética.
-
-La experiencia obtenida servirá para valorar qué tecnologías pueden reutilizarse en otros desarrollos.
-
-6.2. Robot de mantenimiento del huerto
-
-Es una posible línea de desarrollo posterior al cortacésped.
-
-Podría incorporar funcionalidades como:
+Posible desarrollo posterior orientado a tareas agrícolas como:
 
 - Eliminación de malas hierbas.
-- Revisión y supervisión del estado de las plantas.
-- Detección de posibles problemas.
-- Identificación de necesidades de agua o nutrientes.
-- Aplicación localizada de tratamientos, cuando sea viable.
-- Recolección de determinados productos.
-- Otras tareas de mantenimiento.
+- Revisión del estado de las plantas.
+- Detección de problemas.
+- Aplicación localizada de tratamientos.
+- Siembra y otras tareas de mantenimiento.
+- Recolección cuando sea técnicamente viable.
 
-Su diseño dependerá de los cultivos, las herramientas necesarias y la viabilidad de automatizar cada tarea.
+### 6.3. Otras máquinas agrícolas
 
-6.3. Otras máquinas agrícolas
+También se estudiará, si resulta conveniente, el desarrollo de máquinas especializadas, por ejemplo:
 
-También se podrán estudiar otras aplicaciones, entre ellas:
-
-- Cultivadores y máquinas de preparación del terreno.
+- Cultivadores.
 - Segadoras.
-- Volteadoras e hileradoras.
+- Máquinas para el volteo e hilerado del heno.
 - Empacadoras de pacas pequeñas.
-- Máquinas de recogida y carga de pacas.
-- Nuevas soluciones de automatización agrícola.
+- Máquinas para recoger y cargar pacas.
+- Otras herramientas o máquinas agrícolas.
 
-Estas máquinas se desarrollarán únicamente si existe una justificación técnica y económica. No se establece un orden fijo entre ellas.
+Cada máquina tendrá sus propios requisitos y se estudiará individualmente.
 
-6.4. Nuevas aplicaciones
+### 6.4. Nuevas aplicaciones
 
-La plataforma podrá ampliarse a otras tareas agrícolas que aparezcan durante el desarrollo o que se identifiquen como oportunidades viables.
+La arquitectura deberá permitir estudiar nuevas aplicaciones sin que sea necesario modificar todo el sistema.
 
-7. Control manual y funcionamiento autónomo
+La lista de posibles máquinas podrá ampliarse, reducirse o cambiar en función de la experiencia y los resultados.
 
-La intención es que las máquinas puedan controlarse desde una aplicación móvil.
+## 7. Control manual y funcionamiento autónomo
 
-El control manual permitirá, según las capacidades de cada máquina:
+Las máquinas deberán contemplar, cuando sus características lo permitan, dos modalidades de funcionamiento:
 
-- Iniciar y detener operaciones.
-- Controlar movimientos.
-- Activar herramientas.
-- Consultar estados.
-- Supervisar tareas.
-- Recibir avisos y errores.
+**Control manual:**
+- Manejo desde una aplicación móvil.
+- Acciones directas del operador.
+- Supervisión del estado de la máquina.
+- Parada y gestión de situaciones de seguridad.
 
-También se desarrollarán capacidades autónomas cuando sean técnica y económicamente viables.
+**Funcionamiento autónomo:**
+- Ejecución de tareas programadas.
+- Navegación y control automático cuando corresponda.
+- Supervisión de sensores y actuadores.
+- Detección de errores y situaciones anómalas.
+- Comunicación del estado al sistema de gestión.
 
-El nivel de autonomía podrá ser diferente para cada máquina. No será obligatorio que todas realicen todas sus tareas de manera autónoma.
+Las capacidades concretas dependerán de cada máquina.
 
-8. Aplicación de gestión
+## 8. Aplicación de gestión
 
-Se pretende disponer de una aplicación común para gestionar las diferentes máquinas del proyecto.
+Se pretende desarrollar una aplicación que permita gestionar diferentes máquinas desde un mismo entorno.
 
-Entre sus posibles funcionalidades estarán:
+Entre sus posibles funciones estarán:
 
-- Registrar y configurar robots.
-- Consultar el estado de cada máquina.
-- Controlar manualmente sus funciones.
-- Iniciar, detener y supervisar tareas.
-- Consultar errores y avisos.
-- Consultar históricos de funcionamiento.
-- Gestionar actualizaciones de software.
-- Supervisar varias máquinas.
-- Configurar parámetros de trabajo.
+- Alta y configuración de máquinas.
+- Control manual.
+- Inicio, pausa y finalización de tareas.
+- Supervisión del funcionamiento.
+- Consulta de sensores y estados.
+- Notificaciones y errores.
+- Históricos de actividad.
+- Configuración de parámetros.
+- Gestión de actualizaciones.
+- Administración de varios robots.
 
-La aplicación deberá adaptarse a las funciones de cada máquina sin obligar a que todas tengan los mismos controles.
+La aplicación evolucionará junto con las capacidades de las máquinas.
 
-9. Simulación y validación
+## 9. Simulación y validación
 
-La simulación será una parte importante del desarrollo.
+La simulación será una parte importante del proyecto.
 
-El objetivo es poder probar tanto el software como el comportamiento de los robots antes de construirlos físicamente.
+Antes de construir una máquina se intentará validar virtualmente tantos elementos como sea posible:
 
-Según las posibilidades de las herramientas utilizadas, se podrán simular:
-
-- Movimiento y desplazamiento.
-- Sensores y detección del entorno.
-- Actuadores y herramientas.
-- Controladores y lógica de funcionamiento.
-- Comunicaciones.
-- Seguridad y situaciones de error.
+- Movimiento y comportamiento mecánico.
+- Sensores y actuadores.
+- Sistemas de control.
 - Navegación y autonomía.
-- Entorno de trabajo.
-- Interacción con la aplicación de gestión.
+- Comunicaciones.
+- Gestión de errores y seguridad.
+- Interacción con el entorno.
+- Aplicación de control y gestión.
 
-Se intentará reutilizar el software desarrollado para la simulación en los robots físicos, evitando duplicar lógica innecesariamente.
+La simulación permitirá comparar alternativas, detectar problemas y reducir inversiones innecesarias.
 
-La simulación reducirá riesgos y costes, pero no sustituirá las pruebas físicas necesarias antes de utilizar una máquina en condiciones reales.
+No sustituirá completamente las pruebas físicas, que serán necesarias para validar el comportamiento real.
 
-10. Evolución del software
+## 10. Evolución del software
 
-El software será una de las partes fundamentales de la plataforma.
+El software será uno de los elementos principales y compartidos del proyecto.
 
-Se buscará mantener una base común que pueda evolucionar y recibir mejoras a medida que se desarrollen nuevas máquinas.
+Se buscará que pueda evolucionar y mejorar con el tiempo, incorporando nuevas funciones y correcciones.
 
 Las actualizaciones deberán tener en cuenta:
 
-- Compatibilidad con el hardware.
+- Compatibilidad con el hardware instalado.
 - Compatibilidad entre versiones.
-- Seguridad.
-- Rendimiento.
-- Fiabilidad.
+- Seguridad y estabilidad.
+- Capacidades reales de cada máquina.
 - Posibilidad de recuperación ante errores.
 
-No se aplicarán automáticamente mejoras que puedan dejar una máquina en un estado incompatible o inseguro.
+No todas las máquinas tendrán que disponer de las mismas funciones ni recibir necesariamente las mismas actualizaciones.
 
-11. Evolución y actualización del hardware
+## 11. Evolución y actualización del hardware
 
-El hardware también podrá evolucionar.
+Se estudiará la posibilidad de mejorar las máquinas ya construidas cuando aparezcan componentes o soluciones superiores.
 
-Cuando se desarrolle una máquina nueva, sus componentes podrán aportar mejoras respecto a los utilizados anteriormente.
+Por ejemplo, si durante el desarrollo de una empacadora se descubre un motor más eficiente que el utilizado en los cortacéspedes, se podrá estudiar si compensa instalarlo también en máquinas anteriores.
 
-Por ejemplo, si una empacadora utiliza un motor más eficiente que el empleado en los primeros cortacéspedes, se podrá estudiar si merece la pena sustituir los motores de algunas unidades anteriores.
-
-La decisión deberá valorar:
+La decisión tendrá en cuenta:
 
 - Mejora de rendimiento.
 - Reducción del consumo.
-- Fiabilidad y vida útil.
-- Compatibilidad mecánica y eléctrica.
-- Coste del componente.
-- Coste de instalación.
+- Fiabilidad y durabilidad.
+- Compatibilidad eléctrica, mecánica y electrónica.
+- Coste del componente y de la instalación.
 - Tiempo de parada.
 - Disponibilidad de repuestos.
-- Beneficio esperado.
+- Beneficio esperado frente al coste.
 
-El objetivo será conocer cuándo compensa actualizar una máquina y cuándo resulta más razonable mantener sus componentes originales.
+El objetivo será conocer qué mejoras merecen la pena y en qué máquinas conviene aplicarlas.
 
-12. Energía y alimentación
+No se considerará obligatorio actualizar todos los equipos.
 
-Cada máquina tendrá unas necesidades energéticas diferentes.
+## 12. Energía y alimentación
 
-Se estudiarán soluciones como:
+Se estudiarán diferentes soluciones de alimentación energética según las necesidades de cada máquina.
 
-- Baterías.
-- Sistemas de carga.
-- Alimentación eléctrica.
-- Integración de paneles solares cuando resulte conveniente.
-- Gestión y monitorización del consumo.
+Se valorarán aspectos como:
 
-No se impondrá una única solución energética para todos los robots. Se dimensionará según el trabajo, la autonomía y las condiciones de uso de cada máquina.
+- Consumo energético.
+- Autonomía.
+- Baterías y sistemas de carga.
+- Energía solar cuando resulte viable.
+- Eficiencia de motores y actuadores.
+- Supervisión del estado energético.
 
-13. Metodología de trabajo y documentación
+No se establece una solución energética única para todas las máquinas.
 
-El desarrollo se organizará mediante fases, tareas y especificaciones.
+## 13. Metodología y documentación
 
-Se utilizará OpenSpec para definir y revisar los cambios funcionales antes de implementarlos.
+El desarrollo se organizará mediante documentación estructurada y control de versiones.
 
-La documentación del repositorio será la referencia común para las decisiones del proyecto.
+Se utilizará OpenSpec para definir y gestionar cambios funcionales y técnicos.
 
-Se mantendrán documentados, entre otros aspectos:
+La documentación deberá reflejar:
 
-- Visión general.
-- Arquitectura.
+- Objetivos y alcance.
 - Requisitos.
-- Especificaciones de cada máquina.
+- Arquitectura.
 - Decisiones técnicas.
-- Inventario de hardware.
-- Simulaciones.
-- Pruebas y resultados.
-- Problemas conocidos.
-- Cambios y evolución.
+- Especificaciones.
+- Pruebas y validaciones.
+- Estado de cada desarrollo.
+- Problemas conocidos y limitaciones.
 
-Cada desarrollo deberá tener objetivos y criterios de aceptación que permitan evaluar sus resultados.
+GitHub será la fuente de verdad del proyecto.
 
-14. Estrategia de desarrollo y viabilidad
+Las decisiones importantes deberán quedar documentadas para que puedan ser entendidas y utilizadas por las diferentes herramientas y agentes de IA que participen en el desarrollo.
 
-El desarrollo de las máquinas no seguirá necesariamente una secuencia predeterminada.
+## 14. Estrategia de desarrollo y viabilidad
 
-La estrategia inicial será:
+El desarrollo comenzará por el robot cortacésped.
 
-1. Desarrollar el cortacésped como primer objetivo práctico.
-2. Validar las tecnologías y evaluar los resultados.
-3. Estudiar qué otra aplicación puede aportar más valor y resultar viable.
-4. Definir el siguiente desarrollo únicamente cuando existan motivos suficientes.
-5. Repetir la evaluación después de cada etapa.
+Una vez alcanzados resultados suficientes, se evaluará si tiene sentido continuar con otra máquina, mejorar la existente o detener temporalmente el proyecto.
 
-Antes de iniciar una nueva máquina se valorarán:
+No se establece un orden obligatorio para las posibles máquinas posteriores.
+
+Al finalizar cada etapa se valorarán:
 
 - Viabilidad técnica.
-- Coste de desarrollo.
-- Coste de fabricación.
-- Complejidad mecánica y de software.
-- Posibilidad de reutilizar tecnologías existentes.
-- Beneficio esperado.
-- Tiempo necesario.
-- Riesgos y mantenimiento.
+- Coste de desarrollo y fabricación.
+- Beneficio práctico.
+- Dificultad de mantenimiento.
+- Posibilidades de reutilización.
+- Riesgos y limitaciones.
+- Tiempo necesario para completar el desarrollo.
 
-El proyecto podrá cambiar de dirección, aplazar desarrollos o detenerse si no se cumplen las condiciones necesarias.
+El proyecto podrá cambiar de dirección o detenerse si los resultados indican que una solución no es viable o no compensa la inversión.
 
-No se considerará un fracaso decidir que una máquina no merece la pena construir.
+## 15. Estado actual del proyecto
 
-15. Estado actual del proyecto
+El proyecto se encuentra en una fase inicial de definición y preparación.
 
-El proyecto se encuentra en sus primeras fases de preparación.
+Las etapas previstas inicialmente para el cortacésped son:
 
-La planificación actual del primer robot se organiza así:
+- **P0:** Definición y preparación del proyecto.
+- **P1:** Prototipo electrónico básico.
+- **P2:** Comunicación inalámbrica y control desde aplicación.
+- **P3:** Desarrollo del movimiento.
+- **P4:** Sistema de corte.
+- **P5:** Sensores y seguridad.
+- **P6:** Navegación autónoma.
+- **P7:** Pruebas en terreno.
+- **P8:** Optimización.
+- **P9:** Versión definitiva.
 
-- P0 — Definición y preparación: organización de la documentación, repositorio, OpenSpec e inventario de hardware.
-- P1 — Prototipo electrónico básico: validación del ESP32 y de la lógica mediante LEDs, sin motores ni cuchillas.
-- P2 — Comunicación y control: incorporación de comunicación inalámbrica y control desde un dispositivo móvil, manteniendo las salidas simuladas.
+Estas fases corresponden al desarrollo del primer robot cortacésped y no representan un calendario obligatorio para las demás máquinas.
 
-Las fases posteriores del cortacésped incorporarán movimiento, corte, sensores, seguridad, navegación y pruebas en terreno.
+## 16. Aspectos pendientes
 
-El alcance técnico de P1 y P2 se mantiene como está definido en sus especificaciones actuales. La visión más amplia de MaryPeterBot no implica modificar automáticamente esos trabajos.
+Quedan por definir y validar numerosos aspectos técnicos, entre ellos:
 
-16. Aspectos pendientes de definición
+- Arquitectura general del software.
+- Arquitectura electrónica.
+- Selección de controladores.
+- Sistemas de comunicación.
+- Navegación y localización.
+- Sensores y actuadores.
+- Alimentación energética.
+- Diseño mecánico del cortacésped.
+- Arquitectura de simulación.
+- Aplicación móvil y de gestión.
+- Criterios de compatibilidad y actualización.
 
-Se concretarán a medida que avance el proyecto:
+Las decisiones se tomarán progresivamente y se documentarán cuando estén suficientemente justificadas.
 
-- Arquitectura definitiva del software común.
-- Tecnologías de la aplicación de gestión.
-- Comunicaciones entre máquinas y aplicación.
-- Electrónica y controladores.
-- Sistemas de navegación.
-- Simulación y herramientas de desarrollo.
-- Compatibilidad entre hardware y software.
-- Gestión de actualizaciones.
-- Sistemas energéticos.
-- Grado de autonomía de cada máquina.
-- Diseño mecánico específico de cada aplicación.
-- Viabilidad de las futuras líneas de desarrollo.
+## 17. Criterio general de éxito
 
-17. Criterio general de éxito
+MaryPeterBot será un proyecto satisfactorio si consigue desarrollar soluciones agrícolas útiles, seguras y económicamente razonables, aprovechando los conocimientos y la tecnología creados durante el proceso.
 
-MaryPeterBot tendrá éxito si consigue desarrollar una base tecnológica útil y reutilizable para crear y gestionar soluciones de robótica agrícola.
-
-El primer objetivo será demostrar la viabilidad del cortacésped. A partir de sus resultados se decidirá si conviene continuar con otros robots, qué aplicaciones tienen más sentido y hasta dónde merece la pena llevar el proyecto.
-
-La prioridad será construir soluciones que funcionen, sean seguras, puedan mantenerse y justifiquen el esfuerzo y la inversión realizados.
+No se medirá el éxito por la cantidad de máquinas construidas, sino por la utilidad, viabilidad y calidad de las soluciones que finalmente se desarrollen.
