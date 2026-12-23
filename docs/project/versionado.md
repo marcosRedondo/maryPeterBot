@@ -13,8 +13,12 @@ Se usa [SemVer](https://semver.org/lang/es/) con versiones `0.x.y`, mientras el 
 
 | Cambio | Cuándo | Ejemplo |
 |---|---|---|
-| `x` | Se completa un hito (por ejemplo, los requisitos del cortacésped o la primera simulación). `y` vuelve a 0. | `v0.1.3` → `v0.2.0` |
-| `y` | Correcciones y ajustes menores sobre lo ya publicado. | `v0.2.0` → `v0.2.1` |
+| `x` | La versión incluye un hito. `y` vuelve a 0. | `v0.1.3` → `v0.2.0` |
+| `y` | Cualquier otra publicación: correcciones, ajustes, documentos o funciones que no sean un hito. | `v0.2.0` → `v0.2.1` |
+
+Un **hito** es un resultado que las personas del proyecto aprueban expresamente como tal antes de publicar (por ejemplo, los requisitos del cortacésped o la primera simulación). Si no se ha aprobado como hito, se incrementa `y`. Si una versión reúne hitos y otros cambios, se incrementa `x` una sola vez.
+
+Mientras la versión sea `0.x.y`, cualquier incremento de `x` puede incluir cambios incompatibles con lo anterior; sus notas deben indicarlos. Los incrementos de `y` no deben introducirlos.
 
 No todos los pull requests generan una versión. El paso a `1.0.0` requerirá una decisión expresa.
 
@@ -26,10 +30,10 @@ Las personas del proyecto deciden cuándo se publica una versión. Una IA solo p
 
 ## 4. Cómo publicar una Release
 
-1. Comprobar que los cambios están fusionados en `master` y que la comprobación `documentacion` ha pasado.
+1. Comprobar que los cambios están fusionados en `master`, anotar el commit que se va a etiquetar y verificar que la comprobación `documentacion` ha pasado **en ese commit**.
 2. En GitHub, abrir **Releases → Draft a new release**.
 3. En **Choose a tag**, escribir la nueva versión (`v0.x.y`) y crear la etiqueta.
-4. En **Target**, elegir `master`.
+4. En **Target**, elegir el commit anotado de `master`. Si se elige la rama `master`, verificar antes que su último commit sigue siendo ese.
 5. Usar la versión como título.
 6. Pulsar **Generate release notes**, revisar el texto y resumir el hito en español.
 7. Pulsar **Publish release**.
