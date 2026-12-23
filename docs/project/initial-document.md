@@ -1,7 +1,7 @@
 # MaryPeterBot — Documento inicial del proyecto
 
 **Estado:** Documento de visión general  
-**Versión:** 0.2 — Borrador para revisión
+**Versión:** 0.3 — Borrador para revisión
 
 ## 1. Propósito
 
@@ -175,6 +175,10 @@ La simulación permitirá comparar alternativas, detectar problemas y reducir in
 
 No sustituirá completamente las pruebas físicas, que serán necesarias para validar el comportamiento real.
 
+La simulación deberá ayudar también a determinar qué componentes del inventario disponible pueden aprovecharse y qué hardware adicional sería necesario. El inventario no limitará las alternativas de diseño.
+
+No será obligatorio completar todas las simulaciones o definir toda la arquitectura antes de comenzar a construir o probar un prototipo. Las decisiones se tomarán progresivamente según los resultados y las necesidades del proyecto.
+
 ## 10. Evolución del software
 
 El software será uno de los elementos principales y compartidos del proyecto.
@@ -248,6 +252,8 @@ GitHub será la fuente de verdad del proyecto.
 
 Las decisiones importantes deberán quedar documentadas para que puedan ser entendidas y utilizadas por las diferentes herramientas y agentes de IA que participen en el desarrollo.
 
+OpenSpec se utilizará para definir cambios concretos. Sus propuestas podrán revisarse, modificarse o descartarse si las necesidades o decisiones del proyecto evolucionan. No será obligatorio ejecutar todas las propuestas existentes.
+
 ## 14. Estrategia de desarrollo y viabilidad
 
 El desarrollo comenzará por el robot cortacésped.
@@ -268,24 +274,59 @@ Al finalizar cada etapa se valorarán:
 
 El proyecto podrá cambiar de dirección o detenerse si los resultados indican que una solución no es viable o no compensa la inversión.
 
-## 15. Estado actual del proyecto
+## 15. Estado actual y roadmap
 
-El proyecto se encuentra en una fase inicial de definición y preparación.
+El proyecto se encuentra en una fase de preparación tecnológica y planificación de la simulación.
 
-Las etapas previstas inicialmente para el cortacésped son:
+El primer desarrollo previsto es un robot cortacésped autónomo. Antes y durante su desarrollo se estudiarán las tecnologías, arquitecturas y herramientas necesarias para validar las soluciones y determinar las necesidades reales de hardware.
 
-- **P0:** Definición y preparación del proyecto.
-- **P1:** Prototipo electrónico básico.
-- **P2:** Comunicación inalámbrica y control desde aplicación.
-- **P3:** Desarrollo del movimiento.
-- **P4:** Sistema de corte.
-- **P5:** Sensores y seguridad.
-- **P6:** Navegación autónoma.
-- **P7:** Pruebas en terreno.
-- **P8:** Optimización.
-- **P9:** Versión definitiva.
+El roadmap general contempla las siguientes etapas:
 
-Estas fases corresponden al desarrollo del primer robot cortacésped y no representan un calendario obligatorio para las demás máquinas.
+### 15.1. Preparación tecnológica y simulación
+
+Estudiar las tecnologías, herramientas y arquitecturas que puedan utilizarse en el proyecto.
+
+Definir una estrategia de simulación que permita comparar alternativas, probar soluciones y detectar necesidades antes de realizar inversiones importantes.
+
+### 15.2. Primer robot: cortacésped
+
+Desarrollar y validar el primer robot cortacésped autónomo, incluyendo los sistemas necesarios para su funcionamiento, control, seguridad y supervisión.
+
+Será el primer objetivo práctico del proyecto, pero su diseño podrá evolucionar según los resultados de las pruebas y simulaciones.
+
+### 15.3. Evaluación y evolución de la plataforma
+
+Analizar los resultados obtenidos con el primer robot.
+
+Identificar qué tecnologías, componentes y sistemas pueden reutilizarse, qué aspectos deben mejorarse y qué cambios pueden aportar ventajas a las máquinas existentes y futuras.
+
+### 15.4. Nuevas máquinas y aplicaciones agrícolas
+
+Estudiar y desarrollar nuevas máquinas o aplicaciones cuando exista una necesidad y su viabilidad técnica y económica lo justifique.
+
+No se establece un orden obligatorio para estas posibles máquinas. Se decidirá en cada momento qué desarrollo aporta más valor o si conviene continuar mejorando la plataforma existente.
+
+### 15.5. Mejora continua
+
+Mantener una evolución constante del software, hardware, seguridad, eficiencia y capacidades de las máquinas.
+
+Evaluar periódicamente las nuevas tecnologías y las posibilidades de actualización de los equipos existentes.
+
+### 15.6. Flexibilidad del roadmap
+
+Estas etapas representan una orientación general, no una secuencia rígida ni un calendario cerrado.
+
+Podrán solaparse, cambiar de orden, modificarse, ampliarse o descartarse según los resultados obtenidos y las necesidades del proyecto.
+
+No será necesario completar íntegramente una etapa para comenzar trabajos de otra cuando tenga sentido hacerlo.
+
+El roadmap se revisará y actualizará a medida que avance el proyecto.
+
+### 15.7. Propuestas técnicas pendientes
+
+En el repositorio existen propuestas OpenSpec relacionadas con prototipos y desarrollos concretos.
+
+Estas propuestas deberán revisarse teniendo en cuenta la evolución del proyecto y las decisiones más recientes. Su existencia no implica que deban ejecutarse inmediatamente ni que constituyan el siguiente paso obligatorio.
 
 ## 16. Aspectos pendientes
 
@@ -299,9 +340,10 @@ Quedan por definir y validar numerosos aspectos técnicos, entre ellos:
 - Sensores y actuadores.
 - Alimentación energética.
 - Diseño mecánico del cortacésped.
-- Arquitectura de simulación.
+- Arquitectura y herramientas de simulación.
 - Aplicación móvil y de gestión.
 - Criterios de compatibilidad y actualización.
+- Criterios de validación y pruebas físicas.
 
 Las decisiones se tomarán progresivamente y se documentarán cuando estén suficientemente justificadas.
 
