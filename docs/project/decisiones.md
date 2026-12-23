@@ -1,0 +1,293 @@
+# MaryPeterBot — Registro de decisiones
+
+**Estado:** Documento activo  
+**Versión:** 1.0  
+**Última actualización:** 2026-12-23
+
+## 1. Propósito
+
+Este documento recoge las decisiones aprobadas para el proyecto MaryPeterBot y los motivos que las justifican.
+
+Su objetivo es mantener un registro común y fiable para evitar que las decisiones se pierdan, se interpreten de forma diferente o se confundan con propuestas y recomendaciones de las herramientas de IA.
+
+Este documento complementa el README, el documento inicial, el roadmap y las especificaciones técnicas. No pretende sustituirlos ni repetir su contenido completo.
+
+## 2. Criterios del registro
+
+- Solo se incorporarán decisiones que hayan sido aprobadas expresamente.
+- Una propuesta de una IA no constituye una decisión aprobada.
+- La existencia de un documento o una propuesta OpenSpec no implica su aprobación.
+- Las alternativas que todavía se estén estudiando se identificarán como pendientes, no como decisiones.
+- Cada decisión tendrá un identificador único.
+- Se indicará la fecha de aprobación cuando se conozca. Si no se conoce, se indicará expresamente.
+- Cuando una decisión cambie, se conservará su registro y se indicará si ha sido sustituida o descartada.
+- Las decisiones deberán mantenerse coherentes con el resto de la documentación.
+
+## 3. Decisiones aprobadas
+
+### D-001 — Primer objetivo práctico: robot cortacésped
+
+**Estado:** Vigente  
+**Fecha de aprobación:** No determinada
+
+**Decisión:**
+
+El primer objetivo práctico de MaryPeterBot será desarrollar un robot cortacésped autónomo.
+
+**Motivo:**
+
+Comenzar con una máquina concreta permite abordar el desarrollo de forma progresiva, validar tecnologías y obtener experiencia antes de decidir si conviene desarrollar otras soluciones agrícolas.
+
+**Documentos relacionados:**
+
+- `README.md`
+- `docs/project/initial-document.md`
+- `docs/project/roadmap.md`
+
+### D-002 — Las máquinas futuras no son compromisos de desarrollo
+
+**Estado:** Vigente  
+**Fecha de aprobación:** No determinada
+
+**Decisión:**
+
+Las demás máquinas y aplicaciones agrícolas contempladas en el proyecto son posibilidades futuras, no compromisos de fabricación ni requisitos del primer robot.
+
+Después del cortacésped se valorará qué desarrollo resulta más conveniente, si procede realizar alguno.
+
+**Motivo:**
+
+Evitar que las ideas de futuras máquinas condicionen prematuramente el diseño del primer robot o conviertan el proyecto en una lista obligatoria de desarrollos.
+
+**Documentos relacionados:**
+
+- `README.md`
+- `docs/project/initial-document.md`
+- `docs/project/roadmap.md`
+
+### D-003 — No imponer una única arquitectura mecánica a todas las máquinas
+
+**Estado:** Vigente  
+**Fecha de aprobación:** No determinada
+
+**Decisión:**
+
+No se establece como requisito que todas las máquinas compartan chasis, motores, configuración mecánica o una única plataforma física.
+
+Se buscará reutilizar software, electrónica, comunicaciones, sensores y otros componentes cuando resulte técnicamente conveniente y aporte ventajas reales.
+
+Cada máquina tendrá sus propios requisitos y diseño.
+
+**Motivo:**
+
+Permitir que cada solución se adapte al trabajo que debe realizar, evitando forzar una arquitectura común cuando no resulte adecuada.
+
+**Documentos relacionados:**
+
+- `docs/project/initial-document.md`
+- `docs/project/roadmap.md`
+
+### D-004 — El inventario disponible no limita el diseño
+
+**Estado:** Vigente  
+**Fecha de aprobación:** No determinada
+
+**Decisión:**
+
+El inventario de hardware refleja los componentes disponibles, pero no limita las alternativas de diseño.
+
+Se estudiará qué elementos pueden aprovecharse y qué componentes adicionales sería necesario adquirir.
+
+**Motivo:**
+
+Evitar que las decisiones técnicas se condicionen únicamente por el material disponible antes de conocer las necesidades reales del robot.
+
+**Documentos relacionados:**
+
+- `README.md`
+- `docs/project/initial-document.md`
+- `docs/project/hardware-inventory.md`
+- `docs/project/roadmap.md`
+
+### D-005 — Utilizar simulación para comparar y validar soluciones
+
+**Estado:** Vigente  
+**Fecha de aprobación:** No determinada
+
+**Decisión:**
+
+Se utilizará la simulación siempre que resulte útil para estudiar alternativas, comprobar comportamientos, detectar problemas y determinar necesidades de hardware antes de realizar inversiones.
+
+La simulación no sustituirá completamente las pruebas físicas.
+
+Tampoco será obligatorio completar todas las simulaciones o definir toda la arquitectura antes de comenzar a construir o probar un prototipo.
+
+**Motivo:**
+
+Reducir incertidumbres, evitar compras innecesarias y tomar decisiones técnicas con más información, manteniendo flexibilidad para avanzar progresivamente.
+
+**Documentos relacionados:**
+
+- `README.md`
+- `docs/project/initial-document.md`
+- `docs/project/roadmap.md`
+
+### D-006 — Desarrollo progresivo y evaluación de viabilidad
+
+**Estado:** Vigente  
+**Fecha de aprobación:** No determinada
+
+**Decisión:**
+
+El proyecto evolucionará progresivamente. Las soluciones y las nuevas líneas de desarrollo se evaluarán según su utilidad y viabilidad técnica y económica.
+
+MaryPeterBot podrá cambiar de dirección, aplazar desarrollos, modificar soluciones o detener el proyecto si los resultados indican que no compensa continuar.
+
+No se considera obligatorio construir todas las máquinas contempladas en la visión general.
+
+**Motivo:**
+
+Evitar inversiones y desarrollos que no aporten suficiente valor o que no resulten viables.
+
+**Documentos relacionados:**
+
+- `README.md`
+- `docs/project/initial-document.md`
+- `docs/project/roadmap.md`
+
+### D-007 — Roadmap flexible y evolutivo
+
+**Estado:** Vigente  
+**Fecha de aprobación:** No determinada
+
+**Decisión:**
+
+El roadmap representa una orientación general del desarrollo, no una secuencia rígida de tareas ni un calendario cerrado.
+
+Sus etapas podrán solaparse, cambiar de orden, modificarse, ampliarse o descartarse según las necesidades y los resultados obtenidos.
+
+**Motivo:**
+
+Mantener una planificación útil sin impedir cambios de prioridades ni obligar a completar etapas que hayan dejado de tener sentido.
+
+**Documentos relacionados:**
+
+- `docs/project/initial-document.md`
+- `docs/project/roadmap.md`
+- `README.md`
+
+### D-008 — Conservar OpenSpec P1, pero aplazar su ejecución
+
+**Estado:** Vigente  
+**Fecha de aprobación:** 2026-12-23
+
+**Decisión:**
+
+Se conserva la propuesta OpenSpec P1 del prototipo electrónico basado en ESP32, LEDs y monitor serie, pero se aplaza su ejecución.
+
+No se iniciarán sus tareas de montaje, programación o validación hasta que los requisitos del cortacésped y el estudio de simulación permitan determinar si el prototipo sigue siendo necesario y adecuado.
+
+Cuando llegue ese momento, se revisará la propuesta y se decidirá si se mantiene, se adapta o se sustituye.
+
+El aplazamiento no supone aprobar automáticamente el diseño técnico de P1 ni descartar definitivamente el prototipo.
+
+**Motivo:**
+
+La prioridad actual es definir correctamente las necesidades del cortacésped y estudiar las alternativas de simulación y tecnología. Ejecutar ahora P1 podría suponer invertir tiempo en validar una solución que quizá deba cambiar cuando se conozcan mejor los requisitos.
+
+**Documentos relacionados:**
+
+- `README.md`
+- `docs/project/initial-document.md`
+- `docs/project/roadmap.md`
+- `openspec/changes/prototipo-electronico-p1/proposal.md`
+- `openspec/changes/prototipo-electronico-p1/design.md`
+- `openspec/changes/prototipo-electronico-p1/tasks.md`
+- `openspec/changes/prototipo-electronico-p1/specs/control-electronico/spec.md`
+
+### D-009 — GitHub como fuente de verdad y documentación común
+
+**Estado:** Vigente  
+**Fecha de aprobación:** No determinada
+
+**Decisión:**
+
+GitHub será la fuente de verdad de MaryPeterBot. Las decisiones, especificaciones y documentación del proyecto deberán mantenerse en el repositorio para disponer de una referencia común y coherente.
+
+**Motivo:**
+
+Facilitar la continuidad del proyecto y permitir que las diferentes herramientas y agentes de IA trabajen sobre la misma información, evitando interpretaciones contradictorias.
+
+**Documentos relacionados:**
+
+- `AGENTS.md`
+- `README.md`
+- `docs/project/initial-document.md`
+
+### D-010 — Seguridad desde el diseño
+
+**Estado:** Vigente  
+**Fecha de aprobación:** No determinada
+
+**Decisión:**
+
+La seguridad se tendrá en cuenta desde las primeras fases de diseño, tanto en el hardware como en el software y en el funcionamiento autónomo de las máquinas.
+
+**Motivo:**
+
+Identificar y abordar los riesgos desde el principio, evitando que la seguridad se trate como un aspecto añadido al final del desarrollo.
+
+**Documentos relacionados:**
+
+- `docs/project/initial-document.md`
+- `AGENTS.md`
+
+### D-011 — Control manual y funcionamiento autónomo
+
+**Estado:** Vigente  
+**Fecha de aprobación:** No determinada
+
+**Decisión:**
+
+El primer cortacésped deberá contemplar dos modalidades de funcionamiento:
+
+- **Funcionamiento autónomo:** el robot podrá realizar las tareas de mantenimiento de superficies de césped de forma autónoma.
+- **Control manual:** el usuario podrá manejar el robot desde una aplicación móvil cuando lo necesite.
+
+La aplicación móvil también permitirá supervisar el robot.
+
+Las capacidades concretas y las tecnologías necesarias para implementar estas modalidades se definirán durante el desarrollo de sus requisitos.
+
+**Motivo:**
+
+Permitir que el robot pueda realizar tareas de forma autónoma sin perder la posibilidad de supervisión y control por parte del usuario.
+
+**Documentos relacionados:**
+
+- `docs/project/initial-document.md`
+- `README.md`
+
+## 4. Decisiones pendientes
+
+Este apartado recoge asuntos que todavía no constituyen decisiones aprobadas. Se irá actualizando a medida que se resuelvan.
+
+Entre ellos:
+
+- Requisitos detallados del robot cortacésped.
+- Características y condiciones del terreno de trabajo.
+- Arquitectura mecánica y sistema de desplazamiento.
+- Sistema de corte.
+- Sensores y navegación.
+- Arquitectura electrónica.
+- Sistemas de alimentación y autonomía.
+- Herramientas y estrategia de simulación.
+- Arquitectura del software y comunicaciones.
+- Necesidades y características del prototipo electrónico P1 cuando se vuelva a evaluar.
+
+La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse simultáneamente.
+
+## 5. Historial de cambios del documento
+
+| Versión | Fecha | Cambios |
+|---|---|---|
+| 1.0 | 2026-12-23 | Creación del registro inicial de decisiones aprobadas. |
