@@ -276,43 +276,59 @@ El proyecto podrá cambiar de dirección o detenerse si los resultados indican q
 
 ## 15. Estado actual y roadmap
 
-El proyecto se encuentra en una fase de preparación tecnológica y planificación de la simulación.
+El proyecto se encuentra en una fase de preparación y consolidación documental.
 
-El primer desarrollo previsto es un robot cortacésped autónomo. Antes y durante su desarrollo se estudiarán las tecnologías, arquitecturas y herramientas necesarias para validar las soluciones y determinar las necesidades reales de hardware.
+La prioridad actual es completar y revisar la documentación general, mantener coherentes las decisiones aprobadas y dejar definida la metodología que se utilizará para organizar los trabajos posteriores.
+
+Esta preparación permitirá disponer de una referencia común para el desarrollo, evitar contradicciones entre documentos y facilitar la colaboración entre las distintas herramientas y agentes que participen en MaryPeterBot.
+
+El primer objetivo práctico sigue siendo desarrollar un robot cortacésped autónomo, con control manual y supervisión desde una aplicación móvil.
+
+Una vez consolidada la documentación, se abordará la preparación tecnológica y el estudio de las alternativas de simulación. La simulación servirá para comparar soluciones, validar comportamientos y determinar las necesidades de hardware, sin convertirse en un requisito que obligue a completar toda la arquitectura antes de comenzar las pruebas físicas.
 
 El roadmap general contempla las siguientes etapas:
 
-### 15.1. Preparación tecnológica y simulación
+### 15.1. Preparación documental y metodológica
+
+Completar y revisar la documentación general del proyecto.
+
+- Mantener alineados el README, el documento inicial y el roadmap.
+- Reflejar correctamente las decisiones aprobadas.
+- Diferenciar las decisiones, propuestas y aspectos pendientes.
+- Consolidar las reglas de trabajo y la metodología de desarrollo.
+- Comprobar que la documentación permite entender el alcance y el estado real del proyecto.
+
+### 15.2. Preparación tecnológica y simulación
 
 Estudiar las tecnologías, herramientas y arquitecturas que puedan utilizarse en el proyecto.
 
 Definir una estrategia de simulación que permita comparar alternativas, probar soluciones y detectar necesidades antes de realizar inversiones importantes.
 
-### 15.2. Primer robot: cortacésped
+### 15.3. Primer robot: cortacésped
 
 Desarrollar y validar el primer robot cortacésped autónomo, incluyendo los sistemas necesarios para su funcionamiento, control, seguridad y supervisión.
 
 Será el primer objetivo práctico del proyecto, pero su diseño podrá evolucionar según los resultados de las pruebas y simulaciones.
 
-### 15.3. Evaluación y evolución de la plataforma
+### 15.4. Evaluación y evolución de la plataforma
 
 Analizar los resultados obtenidos con el primer robot.
 
 Identificar qué tecnologías, componentes y sistemas pueden reutilizarse, qué aspectos deben mejorarse y qué cambios pueden aportar ventajas a las máquinas existentes y futuras.
 
-### 15.4. Nuevas máquinas y aplicaciones agrícolas
+### 15.5. Nuevas máquinas y aplicaciones agrícolas
 
 Estudiar y desarrollar nuevas máquinas o aplicaciones cuando exista una necesidad y su viabilidad técnica y económica lo justifique.
 
 No se establece un orden obligatorio para estas posibles máquinas. Se decidirá en cada momento qué desarrollo aporta más valor o si conviene continuar mejorando la plataforma existente.
 
-### 15.5. Mejora continua
+### 15.6. Mejora continua
 
 Mantener una evolución constante del software, hardware, seguridad, eficiencia y capacidades de las máquinas.
 
 Evaluar periódicamente las nuevas tecnologías y las posibilidades de actualización de los equipos existentes.
 
-### 15.6. Flexibilidad del roadmap
+### 15.7. Flexibilidad del roadmap
 
 Estas etapas representan una orientación general, no una secuencia rígida ni un calendario cerrado.
 
@@ -322,7 +338,7 @@ No será necesario completar íntegramente una etapa para comenzar trabajos de o
 
 El roadmap se revisará y actualizará a medida que avance el proyecto.
 
-### 15.7. Propuestas técnicas pendientes
+### 15.8. Propuestas técnicas pendientes
 
 En el repositorio existen propuestas OpenSpec relacionadas con prototipos y desarrollos concretos.
 
