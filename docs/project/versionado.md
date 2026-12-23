@@ -1,0 +1,41 @@
+# MaryPeterBot — Versionado y Releases
+
+**Estado:** Propuesta, pendiente de aprobación (D-013)  
+**Última actualización:** 2026-12-24
+
+## 1. Versión única
+
+Todo el repositorio comparte una sola versión: documentación, especificaciones y, cuando exista, código.
+
+## 2. Formato
+
+Se usa [SemVer](https://semver.org/lang/es/) con versiones `0.x.y`, mientras el proyecto está en desarrollo inicial. Las etiquetas llevan el prefijo `v`: `v0.x.y`.
+
+| Cambio | Cuándo | Ejemplo |
+|---|---|---|
+| `x` | Se completa un hito (por ejemplo, los requisitos del cortacésped o la primera simulación). `y` vuelve a 0. | `v0.1.3` → `v0.2.0` |
+| `y` | Correcciones y ajustes menores sobre lo ya publicado. | `v0.2.0` → `v0.2.1` |
+
+No todos los pull requests generan una versión. El paso a `1.0.0` requerirá una decisión expresa.
+
+La primera versión prevista es `v0.1.0`, después de auditar la documentación y la configuración.
+
+## 3. Quién publica
+
+Las personas del proyecto deciden cuándo se publica una versión. Una IA solo puede crear etiquetas o Releases con autorización expresa para esa versión.
+
+## 4. Cómo publicar una Release
+
+1. Comprobar que los cambios están fusionados en `master` y que la comprobación `documentacion` ha pasado.
+2. En GitHub, abrir **Releases → Draft a new release**.
+3. En **Choose a tag**, escribir la nueva versión (`v0.x.y`) y crear la etiqueta.
+4. En **Target**, elegir `master`.
+5. Usar la versión como título.
+6. Pulsar **Generate release notes**, revisar el texto y resumir el hito en español.
+7. Pulsar **Publish release**.
+
+## 5. Reglas
+
+- Las etiquetas se crean solo sobre commits de `master`.
+- Una versión publicada no se mueve ni se reutiliza. Si hay un error, se corrige con una versión nueva.
+- Las Releases de GitHub son el registro de cambios; no se mantiene un `CHANGELOG` aparte.

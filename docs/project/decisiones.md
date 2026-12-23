@@ -311,6 +311,23 @@ Entre ellos:
 
 La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse simultáneamente.
 
+### D-013 — Versión única y Releases comunes
+
+**Estado:** Propuesta, pendiente de aprobación  
+**Fecha de aprobación:** Sin aprobar
+
+**Decisión:**
+
+Todo el repositorio comparte una única versión, con SemVer `0.x.y`, etiquetas `v0.x.y` sobre `master` y Releases comunes en GitHub. Las personas del proyecto deciden cuándo se publica.
+
+**Motivo:**
+
+Identificar de forma inequívoca el estado conjunto de la documentación, las especificaciones y el futuro código.
+
+**Documentos relacionados:**
+
+- `docs/project/versionado.md`
+
 ## 5. Historial de cambios del documento
 
 | Versión | Fecha | Cambios |
