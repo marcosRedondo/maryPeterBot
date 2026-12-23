@@ -267,6 +267,31 @@ Permitir que el robot pueda realizar tareas de forma autónoma sin perder la pos
 - `docs/project/initial-document.md`
 - `README.md`
 
+### D-012 — Desarrollo basado en tronco con integración continua
+
+**Estado:** Aprobada  
+**Fecha de aprobación:** 2026-12-23
+
+**Decisión:**
+
+`master` es la única rama principal. Los cambios se realizan en ramas cortas y se integran mediante pull request, con comprobaciones automáticas. No se utiliza GitFlow ni una rama `develop` permanente.
+
+- Las ramas de trabajo se crean directamente desde `master`.
+- Duran preferiblemente uno o dos días como máximo.
+- Antes de fusionar se actualiza la rama desde `master` y se comprueba que las validaciones automáticas pasan.
+- Los cambios funcionales o de diseño del robot siguen OpenSpec.
+- Los pull requests requieren aprobación humana, no de las IA.
+- `develop` queda fuera del flujo y no se modifica ni elimina sin autorización.
+
+**Motivo:**
+
+Integrar con frecuencia cambios pequeños y evitar que dos ramas permanentes se separen.
+
+**Documentos relacionados:**
+
+- `AGENTS.md`
+- `.github/workflows/comprobaciones.yml`
+
 ## 4. Decisiones pendientes
 
 Este apartado recoge asuntos que todavía no constituyen decisiones aprobadas. Se irá actualizando a medida que se resuelvan.

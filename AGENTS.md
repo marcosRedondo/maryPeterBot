@@ -45,8 +45,15 @@ No des por hecho que los documentos generales contienen todos los detalles técn
 
 ## Ramas y coordinación
 
-- De momento se trabaja en `master`, hasta dejar lista la estructura y la base inicial. Después se seguirá en `develop`.
-- `develop` ya existe: no la uses, modifiques ni borres hasta nuevo aviso.
+Metodología aprobada: desarrollo basado en tronco (D-012 en `docs/project/decisiones.md`).
+
+- `master` es la única rama principal y debe estar siempre en buen estado.
+- Todas las ramas de trabajo se crean directamente desde `master` y duran preferiblemente uno o dos días como máximo.
+- Los cambios se integran mediante pull request.
+- Antes de fusionar, actualiza la rama desde `master` y comprueba que las validaciones automáticas pasan.
+- Los cambios funcionales o de diseño del robot siguen OpenSpec.
+- Los pull requests requieren aprobación humana, no de las IA.
+- `develop` queda fuera del flujo: no la modifiques ni la elimines sin autorización expresa.
 - Solo una IA debe realizar modificaciones en el repositorio a la vez.
 - Antes de escribir, sincroniza tu copia local con el estado más reciente de `master` y revisa los últimos commits.
 - No sobrescribas cambios recientes de otros agentes o del usuario.

@@ -1,0 +1,25 @@
+name: Comprobaciones
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  documentacion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Destinos de enlaces relativos (sin anclas)
+        run: python3 .github/scripts/comprobar_enlaces.py
+      - name: Validación de OpenSpec
+        run: npx --yes @fission-ai/openspec@1.14.1 validate --all --no-interactive
+        env:
+          OPENSPEC_TELEMETRY: "0"
