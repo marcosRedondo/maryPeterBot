@@ -1,7 +1,7 @@
 # MaryPeterBot — Registro de decisiones
 
 **Estado:** Documento activo  
-**Versión:** 1.3  
+**Versión:** 1.4  
 **Última actualización:** 2026-12-24
 
 ## 1. Propósito
@@ -311,6 +311,25 @@ Identificar de forma inequívoca el estado conjunto de la documentación, las es
 
 ## 4. Decisiones pendientes
 
+### D-014 — Licencias de código abierto
+
+**Estado:** Propuesta, pendiente de aprobación  
+**Fecha de aprobación:** Sin aprobar
+
+**Decisión propuesta:**
+
+MaryPeterBot es de código abierto. El software se publica con GPL-3.0-or-later, la documentación y las especificaciones con CC BY-SA 4.0 y los diseños de hardware con CERN-OHL-S-2.0. El material de terceros conserva su licencia.
+
+**Motivo:**
+
+Permitir que cualquiera use y mejore el proyecto, obligando a compartir con la misma licencia las versiones que distribuya.
+
+**Documentos relacionados:**
+
+- `README.md`
+- `LICENSE`
+- `LICENSES/`
+
 Este apartado recoge asuntos que todavía no constituyen decisiones aprobadas. Se irá actualizando a medida que se resuelvan.
 
 Entre ellos:
@@ -336,3 +355,4 @@ La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse 
 | 1.1 | 2026-12-23 | Se añade D-012: desarrollo basado en tronco. |
 | 1.2 | 2026-12-24 | Se añade D-013: versión única y Releases comunes. |
 | 1.3 | 2026-12-24 | Se unifica la redacción: estado «Aprobada» y «persona responsable». No cambia ninguna decisión. |
+| 1.4 | 2026-12-24 | Se registra D-014 como propuesta: licencias de código abierto. |

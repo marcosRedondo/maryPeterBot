@@ -69,6 +69,20 @@ Los cambios se preparan en ramas cortas creadas desde `master` y se integran med
 
 Los cambios pendientes podrán revisarse, modificarse o descartarse si evolucionan las necesidades o las decisiones del proyecto. No se considera obligatorio ejecutar todas las propuestas existentes.
 
+## Licencia
+
+MaryPeterBot es un proyecto de código abierto. Se puede usar, modificar y distribuir, también con fines comerciales, respetando las condiciones de la licencia de cada contenido:
+
+| Contenido | Licencia |
+|---|---|
+| Software: código, scripts y configuración | [GPL-3.0-or-later](LICENSE) |
+| Documentación y especificaciones (`README.md`, `AGENTS.md`, `docs/` y `openspec/`) | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| Diseños de hardware, cuando existan | [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt) |
+
+Autoría: los autores de MaryPeterBot, 2026.
+
+El material de terceros conserva su propia licencia. Los archivos de `.agents/skills/` son de OpenSpec y están bajo licencia MIT.
+
 ## Próximo paso
 
 Definir los requisitos del robot cortacésped: qué debe hacer, sus condiciones de trabajo y sus necesidades funcionales.
