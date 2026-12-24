@@ -1,7 +1,7 @@
 # MaryPeterBot — Registro de decisiones
 
 **Estado:** Documento activo  
-**Versión:** 1.2  
+**Versión:** 1.3  
 **Última actualización:** 2026-12-24
 
 ## 1. Propósito
@@ -27,7 +27,7 @@ Este documento complementa el README, el documento inicial, el roadmap y las esp
 
 ### D-001 — Primer objetivo práctico: robot cortacésped
 
-**Estado:** Vigente  
+**Estado:** Aprobada  
 **Fecha de aprobación:** No determinada
 
 **Decisión:**
@@ -46,7 +46,7 @@ Comenzar con una máquina concreta permite abordar el desarrollo de forma progre
 
 ### D-002 — Las máquinas futuras no son compromisos de desarrollo
 
-**Estado:** Vigente  
+**Estado:** Aprobada  
 **Fecha de aprobación:** No determinada
 
 **Decisión:**
@@ -67,7 +67,7 @@ Evitar que las ideas de futuras máquinas condicionen prematuramente el diseño 
 
 ### D-003 — No imponer una única arquitectura mecánica a todas las máquinas
 
-**Estado:** Vigente  
+**Estado:** Aprobada  
 **Fecha de aprobación:** No determinada
 
 **Decisión:**
@@ -89,7 +89,7 @@ Permitir que cada solución se adapte al trabajo que debe realizar, evitando for
 
 ### D-004 — El inventario disponible no limita el diseño
 
-**Estado:** Vigente  
+**Estado:** Aprobada  
 **Fecha de aprobación:** No determinada
 
 **Decisión:**
@@ -111,7 +111,7 @@ Evitar que las decisiones técnicas se condicionen únicamente por el material d
 
 ### D-005 — Utilizar simulación para comparar y validar soluciones
 
-**Estado:** Vigente  
+**Estado:** Aprobada  
 **Fecha de aprobación:** No determinada
 
 **Decisión:**
@@ -134,7 +134,7 @@ Reducir incertidumbres, evitar compras innecesarias y tomar decisiones técnicas
 
 ### D-006 — Desarrollo progresivo y evaluación de viabilidad
 
-**Estado:** Vigente  
+**Estado:** Aprobada  
 **Fecha de aprobación:** No determinada
 
 **Decisión:**
@@ -157,7 +157,7 @@ Evitar inversiones y desarrollos que no aporten suficiente valor o que no result
 
 ### D-007 — Roadmap flexible y evolutivo
 
-**Estado:** Vigente  
+**Estado:** Aprobada  
 **Fecha de aprobación:** No determinada
 
 **Decisión:**
@@ -178,7 +178,7 @@ Mantener una planificación útil sin impedir cambios de prioridades ni obligar 
 
 ### D-008 — Conservar OpenSpec P1, pero aplazar su ejecución
 
-**Estado:** Vigente  
+**Estado:** Aprobada  
 **Fecha de aprobación:** 2026-12-23
 
 **Decisión:**
@@ -207,7 +207,7 @@ La prioridad actual es definir correctamente las necesidades del cortacésped y 
 
 ### D-009 — GitHub como fuente de verdad y documentación común
 
-**Estado:** Vigente  
+**Estado:** Aprobada  
 **Fecha de aprobación:** No determinada
 
 **Decisión:**
@@ -226,7 +226,7 @@ Facilitar la continuidad del proyecto y permitir que las diferentes herramientas
 
 ### D-010 — Seguridad desde el diseño
 
-**Estado:** Vigente  
+**Estado:** Aprobada  
 **Fecha de aprobación:** No determinada
 
 **Decisión:**
@@ -244,7 +244,7 @@ Identificar y abordar los riesgos desde el principio, evitando que la seguridad 
 
 ### D-011 — Control manual y funcionamiento autónomo
 
-**Estado:** Vigente  
+**Estado:** Aprobada  
 **Fecha de aprobación:** No determinada
 
 **Decisión:**
@@ -299,7 +299,7 @@ Integrar con frecuencia cambios pequeños y evitar que dos ramas permanentes se 
 
 **Decisión:**
 
-Todo el repositorio comparte una única versión, con SemVer `0.x.y`, etiquetas `v0.x.y` sobre `master` y Releases comunes en GitHub. Las personas del proyecto deciden cuándo se publica.
+Todo el repositorio comparte una única versión, con SemVer `0.x.y`, etiquetas `v0.x.y` sobre `master` y Releases comunes en GitHub. La persona responsable decide cuándo se publica.
 
 **Motivo:**
 
@@ -335,3 +335,4 @@ La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse 
 | 1.0 | 2026-12-23 | Creación del registro inicial de decisiones aprobadas. |
 | 1.1 | 2026-12-23 | Se añade D-012: desarrollo basado en tronco. |
 | 1.2 | 2026-12-24 | Se añade D-013: versión única y Releases comunes. |
+| 1.3 | 2026-12-24 | Se unifica la redacción: estado «Aprobada» y «persona responsable». No cambia ninguna decisión. |

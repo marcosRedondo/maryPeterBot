@@ -1,7 +1,7 @@
 # MaryPeterBot — Documento inicial del proyecto
 
 **Estado:** Documento de visión general  
-**Versión:** 0.3 — Borrador para revisión
+**Versión:** 0.3
 
 ## 1. Propósito
 
