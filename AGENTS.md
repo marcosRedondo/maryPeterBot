@@ -16,6 +16,7 @@ El proyecto evoluciona según los resultados, las necesidades y la viabilidad t�
 - Consulta también los documentos específicos relacionados con la tarea que vayas a realizar.
 - Revisa las propuestas OpenSpec relacionadas cuando corresponda.
 - Comprueba si existen decisiones previas que afecten al trabajo.
+- Si la tarea afecta a versiones, etiquetas o Releases, lee `docs/project/versionado.md`.
 
 No des por hecho que los documentos generales contienen todos los detalles técnicos.
 
@@ -60,6 +61,11 @@ Metodología aprobada: desarrollo basado en tronco (D-012 en `docs/project/decis
 - Solo una IA debe realizar modificaciones en el repositorio a la vez.
 - Antes de escribir, sincroniza tu copia local con el estado más reciente de `master` y revisa los últimos commits.
 - No sobrescribas cambios recientes de otros agentes o del usuario.
+
+## Versiones y publicaciones
+
+- El versionado y las Releases siguen `docs/project/versionado.md` (D-013).
+- Las IA no crean etiquetas ni publican Releases sin autorización expresa de Marcos para esa versión.
 
 ## Limitaciones y transparencia
 

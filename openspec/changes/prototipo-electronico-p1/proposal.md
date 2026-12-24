@@ -1,5 +1,7 @@
 # Proposal
 
+> **Propuesta aplazada** (D-008 en `docs/project/decisiones.md`). No se ejecutan sus tareas por ahora. Las referencias de P1 a una fase P2 y a los «criterios de finalización P1 del roadmap» (tarea 4.1) están desfasadas: el roadmap actual no las recoge. Se revisarán, junto con el resto de la propuesta, cuando se retome.
+
 ## Why
 
 El proyecto necesita validar la lógica básica del robot con el ESP32 antes de añadir comunicación inalámbrica o hardware de movimiento. P1 permitirá comprobar estados, parada y salidas simuladas con un prototipo de bajo coste, manteniendo sin confirmar los modelos y conexiones hasta revisar el inventario físico.

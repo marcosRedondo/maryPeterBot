@@ -65,6 +65,8 @@ La documentación y las decisiones técnicas se gestionan mediante GitHub y Open
 
 GitHub es la fuente de verdad del proyecto. Las propuestas, especificaciones, decisiones y cambios deberán quedar documentados para mantener un contexto común y facilitar el trabajo con diferentes herramientas y agentes de IA.
 
+Los cambios se preparan en ramas cortas creadas desde `master` y se integran mediante pull request; las reglas completas están en [AGENTS.md](AGENTS.md) (D-012).
+
 OpenSpec se utilizará para definir cambios funcionales y técnicos concretos, incluyendo sus requisitos, diseño, tareas y validaciones.
 
 Los cambios pendientes podrán revisarse, modificarse o descartarse si evolucionan las necesidades o las decisiones del proyecto. No se considera obligatorio ejecutar todas las propuestas existentes.
