@@ -15,14 +15,9 @@ El roadmap se actualizará cuando cambien las prioridades o se tomen nuevas deci
 
 ### 1. Preparación documental y metodológica
 
-Completar y revisar la documentación general.
+**Base inicial completada.** La documentación general, las decisiones aprobadas, las reglas de trabajo y la metodología están preparadas.
 
-- Alinear el README, el documento inicial y el propio roadmap.
-- Reflejar las decisiones aprobadas y los aspectos que siguen pendientes.
-- Consolidar las reglas de trabajo y la metodología de desarrollo.
-- Comprobar que la documentación representa correctamente el alcance y el estado del proyecto.
-
-El objetivo es disponer de una base documental coherente que sirva como referencia común durante el desarrollo.
+La documentación seguirá revisándose y actualizándose a medida que avance el proyecto.
 
 ### 2. Preparación tecnológica y simulación
 

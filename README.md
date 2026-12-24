@@ -33,9 +33,9 @@ Estas aplicaciones son posibilidades de desarrollo, no compromisos de fabricaci�
 
 ## Estado actual
 
-El proyecto se encuentra en una fase de preparación y consolidación de su documentación y metodología de trabajo.
+La base inicial de documentación y metodología está preparada: documentos generales, decisiones aprobadas, reglas de trabajo y versionado. Se seguirá revisando a medida que avance el proyecto.
 
-La prioridad actual es dejar coherentes y suficientemente definidos los documentos generales del proyecto, las decisiones aprobadas, el alcance del primer robot y la forma en que se organizarán los futuros trabajos.
+La siguiente fase es definir los requisitos del robot cortacésped. Todavía no se ha iniciado la implementación del software del robot ni se han definido sus requisitos.
 
 El primer objetivo práctico sigue siendo desarrollar un robot cortacésped autónomo, con capacidad de control manual y supervisión desde una aplicación móvil.
 
@@ -71,6 +71,6 @@ Los cambios pendientes podrán revisarse, modificarse o descartarse si evolucion
 
 ## Próximo paso
 
-Completar y revisar la documentación general del proyecto, asegurando la coherencia entre la visión, los objetivos, las decisiones aprobadas, el roadmap y la metodología de trabajo.
+Definir los requisitos del robot cortacésped: qué debe hacer, sus condiciones de trabajo y sus necesidades funcionales.
 
-Sin bloquear otros trabajos, el siguiente foco previsto es estudiar las alternativas de simulación y definir una estrategia inicial para validar las soluciones del robot cortacésped.
+Después se estudiarán las alternativas de tecnología y simulación. Es un orden de prioridad que no impide solapar trabajos (D-007).
