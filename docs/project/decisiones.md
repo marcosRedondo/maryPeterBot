@@ -292,6 +292,23 @@ Integrar con frecuencia cambios pequeños y evitar que dos ramas permanentes se 
 - `AGENTS.md`
 - `.github/workflows/comprobaciones.yml`
 
+### D-013 — Versión única y Releases comunes
+
+**Estado:** Aprobada  
+**Fecha de aprobación:** 2026-12-24
+
+**Decisión:**
+
+Todo el repositorio comparte una única versión, con SemVer `0.x.y`, etiquetas `v0.x.y` sobre `master` y Releases comunes en GitHub. Las personas del proyecto deciden cuándo se publica.
+
+**Motivo:**
+
+Identificar de forma inequívoca el estado conjunto de la documentación, las especificaciones y el futuro código.
+
+**Documentos relacionados:**
+
+- `docs/project/versionado.md`
+
 ## 4. Decisiones pendientes
 
 Este apartado recoge asuntos que todavía no constituyen decisiones aprobadas. Se irá actualizando a medida que se resuelvan.
