@@ -1,7 +1,7 @@
 # MaryPeterBot — Registro de decisiones
 
 **Estado:** Documento activo  
-**Versión:** 1.1  
+**Versión:** 1.2  
 **Última actualización:** 2026-12-24
 
 ## 1. Propósito
@@ -333,4 +333,5 @@ La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse 
 | Versión | Fecha | Cambios |
 |---|---|---|
 | 1.0 | 2026-12-23 | Creación del registro inicial de decisiones aprobadas. |
-| 1.1 | 2026-12-24 | Actualización del historial para reflejar D-012 (23/12/2026) y D-013 (24/12/2026), ya incorporadas al registro. |
+| 1.1 | 2026-12-23 | Se añade D-012: desarrollo basado en tronco. |
+| 1.2 | 2026-12-24 | Se añade D-013: versión única y Releases comunes. |

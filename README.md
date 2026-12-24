@@ -76,6 +76,8 @@ OpenSpec se utilizará para definir cambios funcionales y técnicos concretos, i
 - Marcos realiza la revisión, decide si acepta el cambio y, si lo aprueba, fusiona personalmente la Pull Request. Las IA pueden preparar y analizar PR, pero no aprobarlas, fusionarlas ni activar la fusión automática.
 - `develop` no forma parte del flujo de trabajo y no debe modificarse ni eliminarse sin autorización expresa.
 
+Las reglas completas están en [AGENTS.md](AGENTS.md) (D-012).
+
 Los cambios pendientes podrán revisarse, modificarse o descartarse si evolucionan las necesidades o las decisiones del proyecto. No se considera obligatorio ejecutar todas las propuestas existentes.
 
 ## Próximo paso
