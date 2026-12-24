@@ -79,7 +79,7 @@ MaryPeterBot es un proyecto de código abierto. Se puede usar, modificar y distr
 | Documentación y especificaciones (`README.md`, `AGENTS.md`, `docs/` y `openspec/`) | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
 | Diseños de hardware, cuando existan | [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt) |
 
-Autoría: los autores de MaryPeterBot, 2026.
+Copyright © 2026 MaryPeterBot contributors.
 
 El material de terceros conserva su propia licencia. Los archivos de `.agents/skills/` son de OpenSpec y están bajo licencia MIT.
 
