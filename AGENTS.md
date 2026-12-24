@@ -59,6 +59,7 @@ Metodología aprobada: desarrollo basado en tronco (D-012 en `docs/project/decis
 - Los pull requests requieren aprobación humana, no de las IA.
 - La aprobación final de un pull request corresponde a la persona responsable del proyecto y se materializa cuando esa persona lo fusiona. No se exige una segunda persona ni una revisión formal en GitHub.
 - La persona responsable del proyecto debe ser una persona humana. Una IA nunca puede ejercer esta responsabilidad.
+- La persona responsable es el propietario del repositorio o quien este autorice.
 - Las IA pueden analizar, recomendar y preparar pull requests, pero no aprobarlos, fusionarlos ni activar la fusión automática, aunque tengan acceso con su cuenta.
 - Las IA no deben presentar un pull request como aprobado antes de que una persona responsable lo haya fusionado.
 - `develop` queda fuera del flujo: no la modifiques ni la elimines sin autorización expresa.
