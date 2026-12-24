@@ -73,7 +73,7 @@ OpenSpec se utilizará para definir cambios funcionales y técnicos concretos, i
 - Cada cambio se desarrolla en una rama temporal y corta creada directamente desde `master`.
 - Los cambios se proponen mediante una Pull Request hacia `master`; no se integran mediante cambios directos en la rama principal.
 - Antes de la fusión deben pasar las comprobaciones automáticas exigidas por el repositorio y la rama debe estar actualizada con `master`.
-- Actualmente, Marcos es la única persona autorizada para revisar, aceptar y fusionar Pull Requests. El propietario del repositorio podrá autorizar a otras personas humanas en el futuro. Las IA pueden preparar y analizar PR, pero no aprobarlas, fusionarlas ni activar la fusión automática.
+- La revisión, aceptación y fusión de Pull Requests corresponde a la persona responsable del proyecto. Las IA pueden preparar y analizar PR, pero no aprobarlas, fusionarlas ni activar la fusión automática.
 - `develop` no forma parte del flujo de trabajo y no debe modificarse ni eliminarse sin autorización expresa.
 
 Las reglas completas están en [AGENTS.md](AGENTS.md) (D-012).
