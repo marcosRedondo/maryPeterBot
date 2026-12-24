@@ -14,6 +14,7 @@ El proyecto evoluciona según los resultados, las necesidades y la viabilidad t�
 
 - Lee `README.md`, `docs/project/initial-document.md`, `docs/project/roadmap.md` y `docs/project/decisiones.md`.
 - Consulta también los documentos específicos relacionados con la tarea que vayas a realizar.
+- Antes de crear etiquetas, preparar o publicar una Release, o modificar la política de versiones, lee `docs/project/versionado.md` y comprueba D-013 en `docs/project/decisiones.md`.
 - Revisa las propuestas OpenSpec relacionadas cuando corresponda.
 - Comprueba si existen decisiones previas que afecten al trabajo.
 
@@ -26,6 +27,9 @@ No des por hecho que los documentos generales contienen todos los detalles técn
 - No inventes decisiones, requisitos ni datos.
 - Distingue claramente entre decisiones aprobadas, aspectos pendientes y recomendaciones.
 - Una recomendación de una IA no constituye una decisión aprobada.
+- Respeta la política de versión única y Releases de `docs/project/versionado.md` (D-013).
+- Ninguna IA puede crear, mover o eliminar etiquetas de versión ni crear o publicar Releases sin autorización expresa de Marcos para esa versión concreta.
+- La autorización para publicar una versión no sustituye la aprobación humana de los pull requests; Marcos conserva la decisión final y realiza personalmente las fusiones.
 - Las propuestas OpenSpec no están aprobadas por el hecho de existir.
 - El inventario de hardware refleja el material disponible, pero no limita las alternativas de diseño.
 - No impongas arquitecturas ni soluciones técnicas sin justificarlas.
