@@ -1,8 +1,8 @@
 # MaryPeterBot — Registro de decisiones
 
 **Estado:** Documento activo  
-**Versión:** 1.0  
-**Última actualización:** 2026-12-23
+**Versión:** 1.1  
+**Última actualización:** 2026-12-24
 
 ## 1. Propósito
 
