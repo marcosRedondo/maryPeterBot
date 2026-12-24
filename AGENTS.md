@@ -28,8 +28,8 @@ No des por hecho que los documentos generales contienen todos los detalles técn
 - Distingue claramente entre decisiones aprobadas, aspectos pendientes y recomendaciones.
 - Una recomendación de una IA no constituye una decisión aprobada.
 - Respeta la política de versión única y Releases de `docs/project/versionado.md` (D-013).
-- Ninguna IA puede crear etiquetas de versión ni crear o publicar Releases sin autorización expresa de Marcos para esa versión concreta. Las etiquetas publicadas no se mueven ni se reutilizan.
-- La autorización para publicar una versión no sustituye la aprobación humana de los pull requests; Marcos conserva la decisión final y realiza personalmente las fusiones.
+- Ninguna IA puede crear etiquetas de versión ni crear o publicar Releases sin autorización expresa de una persona responsable del proyecto para esa versión concreta. Las etiquetas publicadas no se mueven ni se reutilizan.
+- La autorización para publicar una versión no sustituye la aprobación humana de los pull requests; las personas responsables conservan la decisión final y realizan ellas mismas las fusiones.
 - Las propuestas OpenSpec no están aprobadas por el hecho de existir.
 - El inventario de hardware refleja el material disponible, pero no limita las alternativas de diseño.
 - No impongas arquitecturas ni soluciones técnicas sin justificarlas.
@@ -57,9 +57,10 @@ Metodología aprobada: desarrollo basado en tronco (D-012 en `docs/project/decis
 - Antes de fusionar, actualiza la rama desde `master` y comprueba que las validaciones automáticas pasan.
 - Los cambios funcionales o de diseño del robot siguen OpenSpec.
 - Los pull requests requieren aprobación humana, no de las IA.
-- La aprobación final de un pull request corresponde a Marcos, responsable del proyecto, y se materializa cuando él lo fusiona. No se exige una segunda persona ni una revisión formal en GitHub.
+- La aprobación final de un pull request corresponde a una persona responsable del proyecto y se materializa cuando esa persona lo fusiona. No se exige una segunda persona ni una revisión formal en GitHub.
+- Persona responsable es una persona humana a la que el propietario del repositorio ha autorizado para aprobar y fusionar. Una IA nunca lo es.
 - Las IA pueden analizar, recomendar y preparar pull requests, pero no aprobarlos, fusionarlos ni activar la fusión automática, aunque tengan acceso con su cuenta.
-- Las IA no deben presentar un pull request como aprobado antes de que Marcos lo haya fusionado.
+- Las IA no deben presentar un pull request como aprobado antes de que una persona responsable lo haya fusionado.
 - `develop` queda fuera del flujo: no la modifiques ni la elimines sin autorización expresa.
 - Solo una IA debe realizar modificaciones en el repositorio a la vez.
 - Antes de escribir, sincroniza tu copia local con el estado más reciente de `master` y revisa los últimos commits.
