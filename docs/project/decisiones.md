@@ -333,3 +333,4 @@ La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse 
 | Versión | Fecha | Cambios |
 |---|---|---|
 | 1.0 | 2026-12-23 | Creación del registro inicial de decisiones aprobadas. |
+| 1.1 | 2026-12-24 | Actualización del historial para reflejar D-012 (23/12/2026) y D-013 (24/12/2026), ya incorporadas al registro. |
