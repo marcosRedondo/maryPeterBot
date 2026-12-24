@@ -39,8 +39,6 @@ La prioridad actual es dejar coherentes y suficientemente definidos los document
 
 El primer objetivo práctico sigue siendo desarrollar un robot cortacésped autónomo, con capacidad de control manual y supervisión desde una aplicación móvil.
 
-Después, la atención pasará al estudio de las tecnologías y herramientas de simulación. Es un orden de prioridad que no impide solapar trabajos (D-007). La simulación permitirá comparar alternativas, reducir incertidumbres y determinar las necesidades reales de hardware antes de realizar inversiones importantes.
-
 El inventario de hardware recoge el material disponible, pero no limita las decisiones de diseño. Se evaluará qué componentes pueden aprovecharse y cuáles será necesario adquirir.
 
 El roadmap recoge las etapas previstas, pero no constituye una lista obligatoria de pasos ni impide trabajar en diferentes ámbitos simultáneamente.
@@ -67,16 +65,7 @@ GitHub es la fuente de verdad del proyecto. Las propuestas, especificaciones, de
 
 OpenSpec se utilizará para definir cambios funcionales y técnicos concretos, incluyendo sus requisitos, diseño, tareas y validaciones.
 
-### Flujo de ramas y Pull Requests
-
-- `master` es la única rama principal y debe mantenerse en buen estado.
-- Cada cambio se desarrolla en una rama temporal y corta creada directamente desde `master`.
-- Los cambios se proponen mediante una Pull Request hacia `master`; no se integran mediante cambios directos en la rama principal.
-- Antes de la fusión deben pasar las comprobaciones automáticas exigidas por el repositorio y la rama debe estar actualizada con `master`.
-- La revisión, aceptación y fusión de Pull Requests corresponde a la persona responsable del proyecto. Las IA pueden preparar y analizar PR, pero no aprobarlas, fusionarlas ni activar la fusión automática.
-- `develop` no forma parte del flujo de trabajo y no debe modificarse ni eliminarse sin autorización expresa.
-
-Las reglas completas están en [AGENTS.md](AGENTS.md) (D-012).
+Los cambios se preparan en ramas cortas creadas desde `master` y se integran mediante pull request, que aprueba una persona, no una IA (D-012). Las reglas completas están en [AGENTS.md](AGENTS.md).
 
 Los cambios pendientes podrán revisarse, modificarse o descartarse si evolucionan las necesidades o las decisiones del proyecto. No se considera obligatorio ejecutar todas las propuestas existentes.
 
