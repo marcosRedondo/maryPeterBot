@@ -1,5 +1,7 @@
 # Tasks
 
+**Estado:** Aplazada (D-008, aprobada el 2026-12-23). No iniciar estas tareas hasta que se revise la necesidad de P1 y exista una decisión expresa de retomarla.
+
 ## 1. Confirmación del hardware y banco de prueba
 
 - [ ] 1.1 Confirmar físicamente el modelo y cantidad de ESP32, la presencia de LEDs y resistencias (incluidos sus valores), y qué cables USB permiten datos; actualizar `docs/project/hardware-inventory.md` y verificar que cada elemento esté marcado como confirmado o pendiente.
@@ -19,4 +21,4 @@
 
 ## 4. Cierre de P1
 
-- [ ] 4.1 Revisar que inventario, circuito, firmware y resultados de prueba estén documentados; verificar los criterios de finalización P1 del roadmap antes de proponer el avance a P2.
+- [ ] 4.1 Si se autoriza retomar P1, revisar que inventario, circuito, firmware y resultados de prueba estén documentados y evaluar si procede cerrar el prototipo. No se presupone ningún criterio de finalización en el roadmap ni se autoriza por ello el avance a P2.

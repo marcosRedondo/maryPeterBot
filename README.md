@@ -67,6 +67,17 @@ GitHub es la fuente de verdad del proyecto. Las propuestas, especificaciones, de
 
 OpenSpec se utilizará para definir cambios funcionales y técnicos concretos, incluyendo sus requisitos, diseño, tareas y validaciones.
 
+### Flujo de ramas y Pull Requests
+
+- `master` es la única rama principal y debe mantenerse en buen estado.
+- Cada cambio se desarrolla en una rama temporal y corta creada directamente desde `master`.
+- Los cambios se proponen mediante una Pull Request hacia `master`; no se integran mediante cambios directos en la rama principal.
+- Antes de la fusión deben pasar las comprobaciones automáticas exigidas por el repositorio y la rama debe estar actualizada con `master`.
+- La revisión, aceptación y fusión de Pull Requests corresponde a la persona responsable del proyecto. Las IA pueden preparar y analizar PR, pero no aprobarlas, fusionarlas ni activar la fusión automática.
+- `develop` no forma parte del flujo de trabajo y no debe modificarse ni eliminarse sin autorización expresa.
+
+Las reglas completas están en [AGENTS.md](AGENTS.md) (D-012).
+
 Los cambios pendientes podrán revisarse, modificarse o descartarse si evolucionan las necesidades o las decisiones del proyecto. No se considera obligatorio ejecutar todas las propuestas existentes.
 
 ## Próximo paso
