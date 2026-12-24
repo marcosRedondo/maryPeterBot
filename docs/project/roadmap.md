@@ -15,6 +15,8 @@ El roadmap se actualizará cuando cambien las prioridades o se tomen nuevas deci
 
 ### 1. Preparación documental y metodológica
 
+**Base inicial completada.** La documentación se seguirá revisando a medida que avance el proyecto.
+
 Completar y revisar la documentación general.
 
 - Alinear el README, el documento inicial y el propio roadmap.
