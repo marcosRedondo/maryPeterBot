@@ -52,8 +52,9 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 - Alimentación con batería y panel solar montado en el propio robot.
 - Panel de más de 100 W.
 - No hay base de carga.
-- Al llegar aproximadamente al 20 % de batería, detenerse donde esté y recargar automáticamente con su panel.
-- Continuar el trabajo cuando la batería esté entre el 80 % y el 100 %.
+- Cuando el nivel de batería baje del 20 %, detener el trabajo donde se encuentre.
+- Recargar automáticamente mediante el panel solar del propio robot.
+- Reanudar el trabajo al alcanzar el 80 % de batería.
 
 ### Entorno y uso
 
