@@ -35,7 +35,7 @@ Estas aplicaciones son posibilidades de desarrollo, no compromisos de fabricaci�
 
 La base inicial de documentación y metodología está preparada: documentos generales, decisiones aprobadas, reglas de trabajo y versionado. Se seguirá revisando a medida que avance el proyecto.
 
-La siguiente fase es definir los requisitos del robot cortacésped. Hay un primer [borrador de requisitos](docs/cortacesped/requisitos.md), pendiente de aprobación. Todavía no se ha iniciado la implementación del software del robot.
+Los [requisitos del primer robot cortacésped](docs/cortacesped/requisitos.md) están aprobados. La siguiente fase es preparar la estrategia tecnológica y de simulación. Todavía no se ha iniciado la implementación del software del robot.
 
 El primer objetivo práctico sigue siendo desarrollar un robot cortacésped autónomo, con capacidad de control manual y supervisión desde una aplicación móvil.
 

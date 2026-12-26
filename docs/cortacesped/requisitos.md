@@ -1,7 +1,7 @@
 # Requisitos del primer robot cortacésped
 
-**Estado:** Borrador, pendiente de aprobación por la persona responsable  
-**Fecha:** 2026-12-26
+**Estado:** Aprobado por la persona responsable  
+**Fecha de aprobación:** 2026-12-27
 
 Este documento separa lo que ha indicado la persona responsable, las recomendaciones (no aprobadas) y lo que sigue pendiente. No fija componentes ni arquitectura.
 
