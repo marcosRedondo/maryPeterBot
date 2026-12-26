@@ -43,16 +43,17 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 
 ### Ritmo de trabajo
 
-- No se fija todavía un plazo obligatorio para completar el trabajo.
-- Durante la simulación se estudiará si es viable realizar el trabajo previsto en un día y se ajustará el objetivo según los resultados.
+- Lo deseable es que un día haga una parcela y otro día la otra.
+- No hay un plazo obligatorio: el robot puede tardar los días que necesite.
 - No es necesario cortar todos los días.
 
 ### Energía
 
 - Alimentación con batería y panel solar montado en el propio robot.
 - Panel de más de 100 W.
-- Cuando el nivel de batería sea bajo, detener el trabajo y permanecer parado para recargar la batería mediante el panel solar instalado en el propio robot.
-- Reanudar el trabajo cuando la batería alcance al menos el 80 % de carga.
+- No hay base de carga.
+- Al llegar aproximadamente al 20 % de batería, detenerse donde esté y recargar automáticamente con su panel.
+- Continuar el trabajo cuando la batería esté entre el 80 % y el 100 %.
 
 ### Entorno y uso
 
@@ -69,7 +70,7 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 
 ## 5. A validar con la simulación y las pruebas
 
-- **Duración del trabajo y recarga solar.** La simulación deberá estimar cuánto tarda el robot en segar la superficie de trabajo y cuánto tiempo necesita para recargar hasta el 80 % o más cuando se detenga por batería baja. Se estudiará si puede completarse el trabajo previsto en un día. Los resultados dependerán, entre otros factores, de la superficie segable real, el consumo, la potencia y orientación del panel, las sombras y la estación del año.
+- **Duración del trabajo y recarga solar.** La simulación deberá estimar cuántos días necesita cada parcela, si puede completarse una parcela en un día y cuánto tarda en recargar. Dependerá, entre otros factores, de la superficie segable real, el consumo, la batería, la potencia y orientación del panel, las sombras y la estación del año.
 - Precisión de la posición necesaria para respetar las zonas del mapa, también entre árboles y muros.
 - Potencia de tracción y de corte para terreno irregular, rampa y hierba alta.
 
@@ -78,5 +79,4 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 - Medir la superficie que se corta realmente y la pendiente de la rampa.
 - Confirmar si llega wifi a alguna zona.
 - Potencia del panel y tamaño del robot.
-- Decidir si la vuelta automática a una base puede esperar a versiones posteriores.
 - Presupuesto.
