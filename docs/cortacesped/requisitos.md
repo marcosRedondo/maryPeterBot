@@ -27,6 +27,7 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 - La hierba es césped descuidado, algo alto.
 - La reguera mide unos 30 cm de ancho y 20 cm de profundidad.
 - Hay cobertura móvil.
+- No hay piscina excavada. Si se instala una, será elevada y contará como un obstáculo más.
 
 ## 3. Requisitos
 
@@ -72,7 +73,7 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 ## 6. Pendiente
 
 - Medir la superficie que se corta realmente y la pendiente de la rampa.
-- Confirmar si hay piscina o escaleras.
+- Confirmar si hay escaleras.
 - Confirmar si llega wifi a alguna zona.
 - Potencia del panel y tamaño del robot.
 - Decidir si la vuelta automática a una base puede esperar a versiones posteriores.
