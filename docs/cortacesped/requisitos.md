@@ -67,6 +67,8 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 - **Reguera:** marcarla como zona prohibida y, si hay que cruzarla, poner una pasarela.
 - **Ancho del robot:** no superar 1 m, por la rampa en curva.
 - **Recarga solar:** estudiar en la simulación y las pruebas cuánto tarda en recuperar carga parado, teniendo en cuenta la orientación del panel, las sombras y la estación del año.
+- **Recarga a la sombra:** estudiar que, si queda poca batería y está a la sombra, pueda buscar un sitio soleado antes de detenerse.
+- **Seguidor solar:** estudiar si orientar el panel hacia el sol compensa su coste, peso y consumo. No resuelve la recarga a la sombra.
 
 ## 5. A validar con la simulación y las pruebas
 
