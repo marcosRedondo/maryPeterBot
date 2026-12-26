@@ -11,7 +11,7 @@ Un robot cortacésped autónomo que se probará en el terreno descrito abajo y q
 
 ## 2. Terreno de prueba
 
-Para el diseño y la simulación se usa una superficie con margen sobre la del catastro, para no quedarse corto. La superficie que se corta realmente será menor, por la caseta, el invernadero, los depósitos, los árboles y las zonas prohibidas, y está pendiente de medir.
+Las superficies catastrales se consultaron el 2026-12-26. Para el diseño y la simulación se utiliza una superficie de referencia mayor que la catastral, para no quedarse cortos. La superficie realmente segable será considerablemente menor por la caseta, el invernadero, los depósitos, los árboles y las zonas prohibidas; queda pendiente medirla. Se mantienen las superficies de diseño de 1.900 m² en total como referencia para dimensionar y simular, no como superficie segable real.
 
 Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de ancho.
 
@@ -50,7 +50,7 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 
 - Alimentación con batería y panel solar montado en el propio robot.
 - Panel de más de 100 W.
-- Cuando se agote la batería, parar, cargar por completo y continuar.
+- Cuando el nivel de batería sea bajo, detener el trabajo y permanecer parado para recargar la batería mediante el panel solar instalado en el propio robot.\n- Reanudar el trabajo cuando la batería alcance al menos el 80 % de carga.
 
 ### Entorno y uso
 
@@ -63,11 +63,11 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 - **Seguridad:** detener la cuchilla ante golpes, vuelcos, levantamiento u orden de emergencia, aunque el terreno se haya despejado (D-010).
 - **Reguera:** marcarla como zona prohibida y, si hay que cruzarla, poner una pasarela.
 - **Ancho del robot:** no superar 1 m, por la rampa en curva.
-- **Carga:** prever que pueda detenerse en un sitio soleado y no descartar una base de carga si el panel del robot no basta.
+- **Recarga solar:** estudiar en la simulación y las pruebas cuánto tarda en recuperar carga parado, teniendo en cuenta la orientación del panel, las sombras y la estación del año.
 
 ## 5. A validar con la simulación y las pruebas
 
-- **Plazo de 3 días con panel en el robot.** Parece alcanzable con las superficies de diseño, pero falta comprobarlo. Estimación preliminar, sin mediciones: cada parcela podría necesitar entre 0,5 y 1,5 kWh y el panel aportar entre 0,3 y 1 kWh al día, según su potencia y la estación. El caso más desfavorable es un panel pequeño en invierno o con mucha sombra.
+- **Duración del trabajo y recarga solar.** La simulación deberá estimar cuánto tarda el robot en segar la superficie de trabajo y cuánto tiempo necesita para recargar hasta el 80 % o más cuando se detenga por batería baja. Se estudiará si puede completarse el trabajo previsto en un día. Los resultados dependerán, entre otros factores, de la superficie segable real, el consumo, la potencia y orientación del panel, las sombras y la estación del año.
 - Precisión de la posición necesaria para respetar las zonas del mapa, también entre árboles y muros.
 - Potencia de tracción y de corte para terreno irregular, rampa y hierba alta.
 
