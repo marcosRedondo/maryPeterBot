@@ -11,13 +11,13 @@ Un robot cortacésped autónomo que se probará en el terreno descrito abajo y q
 
 ## 2. Terreno de prueba
 
-Las medidas son estimaciones, pendientes de medir.
+Las superficies proceden del catastro. La superficie que se corta realmente será menor, por la caseta, el invernadero, los depósitos, los árboles y las zonas prohibidas, y está pendiente de medir.
 
 Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de ancho.
 
 | | Parcela superior | Parcela inferior |
 |---|---|---|
-| Medidas aproximadas | 50–80 m × 60–70 m | 80 m × 30 m |
+| Superficie según catastro | 700 m² | 900 m² |
 | Cerramientos | Una pared de piedra y dos de alambre | Dos paredes de piedra y una de alambre |
 | Cuarto lado | Muro de 2 m que cae a la parcela inferior | Muro de 1 m que cae a la carretera |
 | Elementos | Árboles, depósitos, reguera y hierba | Caseta, invernadero, depósitos y árboles, entre otros |
@@ -64,13 +64,13 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 
 ## 5. A validar con la simulación y las pruebas
 
-- **Plazo de 3 días con panel en el robot.** Es el principal riesgo. Estimación preliminar, sin mediciones: cada parcela podría necesitar varios kWh y un panel de 200 W aportar entre 0,5 y 1 kWh al día, según la estación. Con esas cifras el plazo podría no cumplirse, sobre todo en invierno y en la parcela superior.
+- **Plazo de 3 días con panel en el robot.** Parece alcanzable con las superficies del catastro, pero falta comprobarlo. Estimación preliminar, sin mediciones: cada parcela podría necesitar entre 0,5 y 1,5 kWh y el panel aportar entre 0,3 y 1 kWh al día, según su potencia y la estación. El caso más desfavorable es un panel pequeño en invierno o con mucha sombra.
 - Precisión de la posición necesaria para respetar las zonas del mapa, también entre árboles y muros.
 - Potencia de tracción y de corte para terreno irregular, rampa y hierba alta.
 
 ## 6. Pendiente
 
-- Medir las parcelas y la pendiente de la rampa.
+- Medir la superficie que se corta realmente y la pendiente de la rampa.
 - Confirmar si hay piscina o escaleras.
 - Confirmar si llega wifi a alguna zona.
 - Potencia del panel y tamaño del robot.
