@@ -11,13 +11,14 @@ Un robot cortacésped autónomo que se probará en el terreno descrito abajo y q
 
 ## 2. Terreno de prueba
 
-Las superficies proceden del catastro. La superficie que se corta realmente será menor, por la caseta, el invernadero, los depósitos, los árboles y las zonas prohibidas, y está pendiente de medir.
+Para el diseño y la simulación se usa una superficie con margen sobre la del catastro, para no quedarse corto. La superficie que se corta realmente será menor, por la caseta, el invernadero, los depósitos, los árboles y las zonas prohibidas, y está pendiente de medir.
 
 Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de ancho.
 
 | | Parcela superior | Parcela inferior |
 |---|---|---|
 | Superficie según catastro | 700 m² | 900 m² |
+| Superficie de diseño | 900 m² | 1.000 m² |
 | Cerramientos | Una pared de piedra y dos de alambre | Dos paredes de piedra y una de alambre |
 | Cuarto lado | Muro de 2 m que cae a la parcela inferior | Muro de 1 m que cae a la carretera |
 | Elementos | Árboles, depósitos, reguera y hierba | Caseta, invernadero, depósitos y árboles, entre otros |
@@ -64,7 +65,7 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 
 ## 5. A validar con la simulación y las pruebas
 
-- **Plazo de 3 días con panel en el robot.** Parece alcanzable con las superficies del catastro, pero falta comprobarlo. Estimación preliminar, sin mediciones: cada parcela podría necesitar entre 0,5 y 1,5 kWh y el panel aportar entre 0,3 y 1 kWh al día, según su potencia y la estación. El caso más desfavorable es un panel pequeño en invierno o con mucha sombra.
+- **Plazo de 3 días con panel en el robot.** Parece alcanzable con las superficies de diseño, pero falta comprobarlo. Estimación preliminar, sin mediciones: cada parcela podría necesitar entre 0,5 y 1,5 kWh y el panel aportar entre 0,3 y 1 kWh al día, según su potencia y la estación. El caso más desfavorable es un panel pequeño en invierno o con mucha sombra.
 - Precisión de la posición necesaria para respetar las zonas del mapa, también entre árboles y muros.
 - Potencia de tracción y de corte para terreno irregular, rampa y hierba alta.
 
