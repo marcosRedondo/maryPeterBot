@@ -43,7 +43,8 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 
 ### Ritmo de trabajo
 
-- Completar una parcela en unos 3 días y después la otra. La inferior puede tardar menos.
+- No se fija todavía un plazo obligatorio para completar el trabajo.
+- Durante la simulación se estudiará si es viable realizar el trabajo previsto en un día y se ajustará el objetivo según los resultados.
 - No es necesario cortar todos los días.
 
 ### Energía
@@ -77,5 +78,4 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 - Confirmar si llega wifi a alguna zona.
 - Potencia del panel y tamaño del robot.
 - Decidir si la vuelta automática a una base puede esperar a versiones posteriores.
-- Qué hacer si no se cumple el plazo de 3 días.
 - Presupuesto.
