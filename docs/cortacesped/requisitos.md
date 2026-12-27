@@ -1,7 +1,8 @@
 # Requisitos del primer robot cortacésped
 
 **Estado:** Aprobado por la persona responsable  
-**Fecha de aprobación:** 2026-12-27
+**Fecha de aprobación:** 2026-12-27  
+**Última modificación:** 2026-12-27
 
 Este documento separa lo que ha indicado la persona responsable, las recomendaciones (no aprobadas) y lo que sigue pendiente. No fija componentes ni arquitectura.
 
@@ -39,6 +40,7 @@ Son dos parcelas a distinta altura, unidas por una rampa en curva de casi 2 m de
 - Avisar al móvil si hay problemas.
 - Indicar las zonas de trabajo dibujándolas en un mapa.
 - Cortar a una altura fija.
+- Tener modos de corte configurables, elegibles desde la aplicación móvil o con un botón en el robot. El número de modos y sus características quedan por definir.
 - Circular por la rampa y cortar en ella.
 
 ### Ritmo de trabajo
