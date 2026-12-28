@@ -347,6 +347,24 @@ Entre ellos:
 
 La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse simultáneamente.
 
+### D-015 — Código modular e independiente del robot
+
+**Estado:** Propuesta, pendiente de aprobación  
+**Fecha de aprobación:** Sin aprobar
+
+**Decisión:**
+
+El código se desarrolla de forma incremental: solo se implementa lo que un robot necesita. Cada funcionalidad se hace como un módulo independiente del robot concreto, para que otros puedan reutilizarla. El hardware y los ajustes propios de cada robot van en su configuración.
+
+**Motivo:**
+
+Poder probar el código en simulación, cambiar el hardware sin rehacer la lógica y reutilizar funcionalidades en otros robots.
+
+**Documentos relacionados:**
+
+- `docs/project/initial-document.md`
+- `docs/cortacesped/requisitos.md`
+
 ## 5. Historial de cambios del documento
 
 | Versión | Fecha | Cambios |
