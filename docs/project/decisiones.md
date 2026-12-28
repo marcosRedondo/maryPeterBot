@@ -1,7 +1,7 @@
 # MaryPeterBot — Registro de decisiones
 
 **Estado:** Documento activo  
-**Versión:** 1.6  
+**Versión:** 1.7  
 **Última actualización:** 2026-12-28
 
 ## 1. Propósito
@@ -28,7 +28,7 @@ Este documento complementa el README, el documento inicial, el roadmap y las esp
 ### D-001 — Primer objetivo práctico: robot cortacésped
 
 **Estado:** Aprobada  
-**Fecha de aprobación:** No determinada
+**Fecha de aprobación:** No determinada (ratificada el 2026-12-28)
 
 **Decisión:**
 
@@ -47,7 +47,7 @@ Comenzar con una máquina concreta permite abordar el desarrollo de forma progre
 ### D-002 — Las máquinas futuras no son compromisos de desarrollo
 
 **Estado:** Aprobada  
-**Fecha de aprobación:** No determinada
+**Fecha de aprobación:** No determinada (ratificada el 2026-12-28)
 
 **Decisión:**
 
@@ -68,7 +68,7 @@ Evitar que las ideas de futuras máquinas condicionen prematuramente el diseño 
 ### D-003 — No imponer una única arquitectura mecánica a todas las máquinas
 
 **Estado:** Aprobada  
-**Fecha de aprobación:** No determinada
+**Fecha de aprobación:** No determinada (ratificada el 2026-12-28)
 
 **Decisión:**
 
@@ -90,7 +90,7 @@ Permitir que cada solución se adapte al trabajo que debe realizar, evitando for
 ### D-004 — El inventario disponible no limita el diseño
 
 **Estado:** Aprobada  
-**Fecha de aprobación:** No determinada
+**Fecha de aprobación:** No determinada (ratificada el 2026-12-28)
 
 **Decisión:**
 
@@ -112,7 +112,7 @@ Evitar que las decisiones técnicas se condicionen únicamente por el material d
 ### D-005 — Utilizar simulación para comparar y validar soluciones
 
 **Estado:** Aprobada  
-**Fecha de aprobación:** No determinada
+**Fecha de aprobación:** No determinada (ratificada el 2026-12-28)
 
 **Decisión:**
 
@@ -135,7 +135,7 @@ Reducir incertidumbres, evitar compras innecesarias y tomar decisiones técnicas
 ### D-006 — Desarrollo progresivo y evaluación de viabilidad
 
 **Estado:** Aprobada  
-**Fecha de aprobación:** No determinada
+**Fecha de aprobación:** No determinada (ratificada el 2026-12-28)
 
 **Decisión:**
 
@@ -158,7 +158,7 @@ Evitar inversiones y desarrollos que no aporten suficiente valor o que no result
 ### D-007 — Roadmap flexible y evolutivo
 
 **Estado:** Aprobada  
-**Fecha de aprobación:** No determinada
+**Fecha de aprobación:** No determinada (ratificada el 2026-12-28)
 
 **Decisión:**
 
@@ -208,7 +208,7 @@ La prioridad actual es definir correctamente las necesidades del cortacésped y 
 ### D-009 — GitHub como fuente de verdad y documentación común
 
 **Estado:** Aprobada  
-**Fecha de aprobación:** No determinada
+**Fecha de aprobación:** No determinada (ratificada el 2026-12-28)
 
 **Decisión:**
 
@@ -227,7 +227,7 @@ Facilitar la continuidad del proyecto y permitir que las diferentes herramientas
 ### D-010 — Seguridad desde el diseño
 
 **Estado:** Aprobada  
-**Fecha de aprobación:** No determinada
+**Fecha de aprobación:** No determinada (ratificada el 2026-12-28)
 
 **Decisión:**
 
@@ -245,7 +245,7 @@ Identificar y abordar los riesgos desde el principio, evitando que la seguridad 
 ### D-011 — Control manual y funcionamiento autónomo
 
 **Estado:** Aprobada  
-**Fecha de aprobación:** No determinada
+**Fecha de aprobación:** No determinada (ratificada el 2026-12-28)
 
 **Decisión:**
 
@@ -404,3 +404,4 @@ La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse 
 | 1.4 | 2026-12-24 | Se añade D-014: licencias de código abierto. |
 | 1.5 | 2026-12-28 | Se añade D-015: software modular y reutilizable. |
 | 1.6 | 2026-12-28 | Se añade D-016: qué se documenta en cada sitio. Se actualizan los asuntos pendientes. |
+| 1.7 | 2026-12-28 | Se ratifican D-001 a D-007 y D-009 a D-011, aprobadas sin fecha conocida. No cambia su contenido. |
