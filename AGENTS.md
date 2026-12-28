@@ -14,6 +14,7 @@ El proyecto evoluciona según los resultados, las necesidades y la viabilidad t�
 
 - Lee `README.md`, `docs/project/initial-document.md`, `docs/project/roadmap.md` y `docs/project/decisiones.md`.
 - Consulta también los documentos específicos relacionados con la tarea que vayas a realizar.
+- Si la tarea afecta al robot cortacésped, lee `docs/cortacesped/requisitos.md`.
 - Antes de crear etiquetas, preparar o publicar una Release, o modificar la política de versiones, lee `docs/project/versionado.md` y comprueba D-013 en `docs/project/decisiones.md`.
 - Revisa las propuestas OpenSpec relacionadas cuando corresponda.
 - Comprueba si existen decisiones previas que afecten al trabajo.
@@ -53,7 +54,7 @@ Metodología aprobada: desarrollo basado en tronco (D-012 en `docs/project/decis
 - Todas las ramas de trabajo se crean directamente desde `master` y duran preferiblemente uno o dos días como máximo.
 - Los cambios se integran mediante pull request.
 - Antes de fusionar, actualiza la rama desde `master` y comprueba que las validaciones automáticas pasan.
-- Los cambios funcionales o de diseño del robot siguen OpenSpec.
+- Los cambios funcionales o de diseño del robot siguen OpenSpec. Qué cuenta como cambio funcional y dónde se documenta: D-016.
 - La aprobación de un pull request es su fusión por la persona responsable: una persona humana, que es el propietario del repositorio o quien este autorice. No se exige una segunda persona ni una revisión formal en GitHub.
 - Las IA pueden analizar, recomendar y preparar pull requests, pero no aprobarlos, fusionarlos ni activar la fusión automática, aunque tengan acceso con su cuenta, ni presentarlos como aprobados antes de su fusión.
 - `develop` queda fuera del flujo: no la modifiques ni la elimines sin autorización expresa.

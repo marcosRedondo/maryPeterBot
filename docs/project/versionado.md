@@ -1,7 +1,7 @@
 # MaryPeterBot — Versionado y Releases
 
 **Estado:** Aprobado (D-013)  
-**Última actualización:** 2026-12-24
+**Última actualización:** 2026-12-28
 
 ## 1. Versión única
 
@@ -43,7 +43,7 @@ La persona responsable decide cuándo se publica una versión. Una IA solo puede
 3. En **Choose a tag**, escribir la nueva versión (`v0.x.y`) y crear la etiqueta.
 4. En **Target**, elegir el commit anotado de `master`. Si se elige la rama `master`, verificar antes que su último commit sigue siendo ese.
 5. Usar la versión como título.
-6. Pulsar **Generate release notes**, revisar el texto y resumir el hito en español.
+6. Pulsar **Generate release notes**, revisar el texto y resumir los cambios en español.
 7. Pulsar **Publish release**.
 
 ## 5. Reglas
