@@ -1,7 +1,7 @@
 # MaryPeterBot — Registro de decisiones
 
 **Estado:** Documento activo  
-**Versión:** 1.5  
+**Versión:** 1.6  
 **Última actualización:** 2026-12-28
 
 ## 1. Propósito
@@ -378,11 +378,11 @@ La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse 
 **Decisión:**
 
 - `docs/cortacesped/requisitos.md` recoge qué se quiere del robot.
-- Cada cambio de código o de diseño se prepara como propuesta en `openspec/changes/`.
-- `openspec/specs/` recoge el comportamiento ya implementado y archivado.
-- Anotar o ajustar un requisito solo necesita un pull request, sin propuesta OpenSpec.
+- Los cambios funcionales o de diseño del robot se proponen en `openspec/changes/`. Son cambios funcionales los que modifican lo que se espera que haga el robot, sus capacidades, restricciones o comportamiento, también cuando se reflejan en los requisitos.
+- Las correcciones documentales que no cambian lo esperado (erratas, redacción o información que faltaba) solo necesitan un pull request.
+- `openspec/specs/` contiene las especificaciones vigentes del sistema. Al completar y archivar un cambio, sus especificaciones se incorporan a ellas.
 
-Si se aprueba, concreta la regla de D-012 sobre el uso de OpenSpec.
+Si se aprueba, concreta la regla de D-012 sobre el uso de OpenSpec, sin cambiarla.
 
 **Motivo:**
 
@@ -403,3 +403,4 @@ Que cada dato esté en un solo sitio y evitar cambios repetidos en la documentac
 | 1.3 | 2026-12-24 | Se unifica la redacción: estado «Aprobada» y «persona responsable». No cambia ninguna decisión. |
 | 1.4 | 2026-12-24 | Se añade D-014: licencias de código abierto. |
 | 1.5 | 2026-12-28 | Se añade D-015: software modular y reutilizable. |
+| 1.6 | 2026-12-28 | Se registra D-016 como propuesta y se actualizan los asuntos pendientes. |
