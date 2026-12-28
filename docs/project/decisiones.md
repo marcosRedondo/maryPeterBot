@@ -347,14 +347,20 @@ Entre ellos:
 
 La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse simultáneamente.
 
-### D-015 — Código modular e independiente del robot
+### D-015 — Software modular y reutilizable
 
 **Estado:** Propuesta, pendiente de aprobación  
 **Fecha de aprobación:** Sin aprobar
 
 **Decisión:**
 
-El código se desarrolla de forma incremental: solo se implementa lo que un robot necesita. Cada funcionalidad se hace como un módulo independiente del robot concreto, para que otros puedan reutilizarla. El hardware y los ajustes propios de cada robot van en su configuración.
+El software se desarrollará progresivamente, implementando únicamente las funcionalidades necesarias para los robots que se estén desarrollando.
+
+- Las funcionalidades se organizarán en módulos reutilizables, evitando dependencias innecesarias respecto a un robot concreto.
+- La lógica funcional se separará de las implementaciones específicas del hardware mediante interfaces cuando resulte conveniente.
+- Cada robot dispondrá de su propia configuración e implementaciones de hardware.
+- La arquitectura permitirá utilizar componentes simulados para desarrollar y validar el software sin necesitar siempre el hardware físico.
+- La reutilización entre robots se realizará cuando aporte ventajas reales, sin imponer una arquitectura universal ni anticipar desarrollos futuros.
 
 **Motivo:**
 
