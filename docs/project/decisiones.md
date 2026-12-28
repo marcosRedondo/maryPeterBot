@@ -1,8 +1,8 @@
 # MaryPeterBot — Registro de decisiones
 
 **Estado:** Documento activo  
-**Versión:** 1.4  
-**Última actualización:** 2026-12-24
+**Versión:** 1.5  
+**Última actualización:** 2026-12-28
 
 ## 1. Propósito
 
@@ -328,6 +328,30 @@ Permitir que cualquiera use y mejore el proyecto, obligando a compartir con la m
 - `LICENSE`
 - `LICENSES/`
 
+### D-015 — Software modular y reutilizable
+
+**Estado:** Aprobada  
+**Fecha de aprobación:** 2026-12-28
+
+**Decisión:**
+
+El software se desarrollará progresivamente, implementando únicamente las funcionalidades necesarias para los robots que se estén desarrollando.
+
+- Las funcionalidades se organizarán en módulos reutilizables, evitando dependencias innecesarias respecto a un robot concreto.
+- La lógica funcional se separará de las implementaciones específicas del hardware mediante interfaces cuando resulte conveniente.
+- Cada robot dispondrá de su propia configuración e implementaciones de hardware.
+- La arquitectura permitirá utilizar componentes simulados para desarrollar y validar el software sin necesitar siempre el hardware físico.
+- La reutilización entre robots se realizará cuando aporte ventajas reales, sin imponer una arquitectura universal ni anticipar desarrollos futuros.
+
+**Motivo:**
+
+Poder probar el código en simulación, cambiar el hardware sin rehacer la lógica y reutilizar funcionalidades en otros robots.
+
+**Documentos relacionados:**
+
+- `docs/project/initial-document.md`
+- `docs/cortacesped/requisitos.md`
+
 ## 4. Decisiones pendientes
 
 Este apartado recoge asuntos que todavía no constituyen decisiones aprobadas. Se irá actualizando a medida que se resuelvan.
@@ -356,3 +380,4 @@ La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse 
 | 1.2 | 2026-12-24 | Se añade D-013: versión única y Releases comunes. |
 | 1.3 | 2026-12-24 | Se unifica la redacción: estado «Aprobada» y «persona responsable». No cambia ninguna decisión. |
 | 1.4 | 2026-12-24 | Se añade D-014: licencias de código abierto. |
+| 1.5 | 2026-12-28 | Se añade D-015: software modular y reutilizable. |
