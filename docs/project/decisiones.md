@@ -358,8 +358,7 @@ Este apartado recoge asuntos que todavía no constituyen decisiones aprobadas. S
 
 Entre ellos:
 
-- Requisitos detallados del robot cortacésped.
-- Características y condiciones del terreno de trabajo.
+- Medidas reales del terreno: superficie que se corta y pendiente de la rampa.
 - Arquitectura mecánica y sistema de desplazamiento.
 - Sistema de corte.
 - Sensores y navegación.
@@ -370,6 +369,29 @@ Entre ellos:
 - Necesidades y características del prototipo electrónico P1 cuando se vuelva a evaluar.
 
 La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse simultáneamente.
+
+### D-016 — Qué se documenta en cada sitio
+
+**Estado:** Propuesta, pendiente de aprobación  
+**Fecha de aprobación:** Sin aprobar
+
+**Decisión:**
+
+- `docs/cortacesped/requisitos.md` recoge qué se quiere del robot.
+- Cada cambio de código o de diseño se prepara como propuesta en `openspec/changes/`.
+- `openspec/specs/` recoge el comportamiento ya implementado y archivado.
+- Anotar o ajustar un requisito solo necesita un pull request, sin propuesta OpenSpec.
+
+Si se aprueba, concreta la regla de D-012 sobre el uso de OpenSpec.
+
+**Motivo:**
+
+Que cada dato esté en un solo sitio y evitar cambios repetidos en la documentación.
+
+**Documentos relacionados:**
+
+- `AGENTS.md`
+- `docs/cortacesped/requisitos.md`
 
 ## 5. Historial de cambios del documento
 

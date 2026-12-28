@@ -14,6 +14,7 @@ El proyecto evoluciona según los resultados, las necesidades y la viabilidad t�
 
 - Lee `README.md`, `docs/project/initial-document.md`, `docs/project/roadmap.md` y `docs/project/decisiones.md`.
 - Consulta también los documentos específicos relacionados con la tarea que vayas a realizar.
+- Si la tarea afecta al robot cortacésped, lee `docs/cortacesped/requisitos.md`.
 - Antes de crear etiquetas, preparar o publicar una Release, o modificar la política de versiones, lee `docs/project/versionado.md` y comprueba D-013 en `docs/project/decisiones.md`.
 - Revisa las propuestas OpenSpec relacionadas cuando corresponda.
 - Comprueba si existen decisiones previas que afecten al trabajo.

@@ -35,7 +35,7 @@ Estas aplicaciones son posibilidades de desarrollo, no compromisos de fabricaci�
 
 La base inicial de documentación y metodología está preparada: documentos generales, decisiones aprobadas, reglas de trabajo y versionado. Se seguirá revisando a medida que avance el proyecto.
 
-Los [requisitos del primer robot cortacésped](docs/cortacesped/requisitos.md) están aprobados. La siguiente fase es preparar la estrategia tecnológica y de simulación. Todavía no se ha iniciado la implementación del software del robot.
+Los [requisitos del primer robot cortacésped](docs/cortacesped/requisitos.md) están aprobados. La siguiente fase es preparar la estrategia tecnológica y de simulación, sin que ese orden impida solapar trabajos (D-007). Todavía no se ha iniciado la implementación del software del robot.
 
 El primer objetivo práctico sigue siendo desarrollar un robot cortacésped autónomo, con capacidad de control manual y supervisión desde una aplicación móvil.
 
@@ -46,6 +46,7 @@ El roadmap recoge las etapas previstas, pero no constituye una lista obligatoria
 ## Documentación
 
 - [Documento inicial](docs/project/initial-document.md): visión general, objetivos y principios del proyecto.
+- [Requisitos del cortacésped](docs/cortacesped/requisitos.md): qué debe hacer el primer robot.
 - [Roadmap](docs/project/roadmap.md): etapas generales y evolución prevista de MaryPeterBot.
 - [Inventario de hardware](docs/project/hardware-inventory.md): material disponible y datos pendientes de confirmar.
 - [Registro de decisiones](docs/project/decisiones.md): decisiones aprobadas y asuntos pendientes.
@@ -82,9 +83,3 @@ MaryPeterBot es un proyecto de código abierto. Se puede usar, modificar y distr
 Copyright © 2026 MaryPeterBot contributors.
 
 El material de terceros conserva su propia licencia. Los archivos de `.agents/skills/` son de OpenSpec y están bajo licencia MIT.
-
-## Próximo paso
-
-Definir los requisitos del robot cortacésped: qué debe hacer, sus condiciones de trabajo y sus necesidades funcionales.
-
-Después se estudiarán las alternativas de tecnología y simulación. Es un orden de prioridad que no impide solapar trabajos (D-007).
