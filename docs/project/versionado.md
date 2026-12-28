@@ -30,7 +30,7 @@ La primera versión será `v0.1.0`. Antes de publicarla, la auditoría de docume
 
 | Fecha | Hito | Pull request |
 |---|---|---|
-| — | Ninguno todavía | — |
+| 2026-12-28 | Requisitos del primer robot cortacésped | #13 y #14 |
 
 ## 3. Quién publica
 
