@@ -45,7 +45,7 @@ Como referencia hay dos croquis orientativos, sin foto aérea: [parcela de abajo
 
 La superficie de la rampa se cuenta aparte de los 1.900 m².
 
-El ancho de 1,5 m lo ha indicado la persona responsable el 2026-12-29. `docs/cortacesped/requisitos.md` todavía recoge casi 2 m.
+El ancho de la rampa es una estimación: 1,5 m en el mapa, indicado por la persona responsable el 2026-12-29, y casi 2 m en `docs/cortacesped/requisitos.md`. No es una medición.
 
 ## Risks / Trade-offs
 
