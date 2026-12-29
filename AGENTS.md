@@ -64,7 +64,7 @@ Metodología aprobada: desarrollo basado en tronco (D-012 en `docs/project/decis
 
 ## Guía de trabajo con OpenSpec
 
-A `master` solo llegan cambios terminados y archivados (D-018, propuesta pendiente de aprobación). Para cada cambio funcional o de diseño del robot (D-016):
+A `master` solo llegan cambios terminados y archivados (D-018). Para cada cambio funcional o de diseño del robot (D-016):
 
 1. Crear una rama corta desde `master`.
 2. Escribir el cambio OpenSpec (propuesta, diseño, especificación y tareas) y abrir el pull request en borrador.
