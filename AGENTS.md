@@ -62,6 +62,25 @@ Metodología aprobada: desarrollo basado en tronco (D-012 en `docs/project/decis
 - Antes de escribir, sincroniza tu copia local con el estado más reciente de `master` y revisa los últimos commits.
 - No sobrescribas cambios recientes de otros agentes o del usuario.
 
+## Guía de trabajo con OpenSpec
+
+A `master` solo llegan cambios terminados y archivados (D-018). Para cada cambio funcional o de diseño del robot (D-016):
+
+1. Crear una rama corta desde `master`.
+2. Escribir el cambio OpenSpec (propuesta, diseño, especificación y tareas) y abrir el pull request en borrador.
+3. La persona responsable revisa y aprueba la propuesta antes de programar.
+4. Programar y probar en la misma rama, marcando las tareas.
+5. Revisar el resultado contra la especificación.
+6. La persona responsable lo prueba (por ejemplo, en la simulación).
+7. Archivar el cambio en la rama.
+8. La persona responsable fusiona el pull request.
+
+- Un cambio, una rama y un pull request.
+- Los cambios deben ser pequeños. Si no caben en una rama de uno o dos días, se dividen.
+- Si el plan cambia durante la programación, primero se corrige el cambio OpenSpec.
+- Las erratas y correcciones que no cambian lo esperado van en un pull request sin OpenSpec.
+- Excepción: `prototipo-electronico-p1` permanece abierto en `master` mientras siga aplazado (D-008).
+
 ## Limitaciones y transparencia
 
 - Si no puedes leer un archivo, indícalo.

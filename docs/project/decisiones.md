@@ -395,6 +395,27 @@ Webots es de código abierto, permite simular en 3D terreno, motores y sensores,
 
 - `openspec/changes/simulacion-mapa-terreno/proposal.md`
 
+### D-018 — A master solo llegan cambios terminados
+
+**Estado:** Aprobada  
+**Fecha de aprobación:** 2026-12-29
+
+**Decisión:**
+
+Los cambios OpenSpec se proponen, implementan, validan y archivan en su rama, y llegan a `master` ya archivados, en un único pull request. La propuesta se aprueba antes de programar. Los pasos están en `AGENTS.md`.
+
+`prototipo-electronico-p1` es una excepción: permanece abierto en `master` mientras siga aplazado (D-008).
+
+Concreta D-012 y D-016.
+
+**Motivo:**
+
+Seguir una forma de trabajo estable y que `master` no contenga cambios a medias.
+
+**Documentos relacionados:**
+
+- `AGENTS.md`
+
 ## 4. Decisiones pendientes
 
 Este apartado recoge asuntos que todavía no constituyen decisiones aprobadas. Se irá actualizando a medida que se resuelvan.
@@ -425,4 +446,4 @@ La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse 
 | 1.5 | 2026-12-28 | Se añade D-015: software modular y reutilizable. |
 | 1.6 | 2026-12-28 | Se añade D-016: qué se documenta en cada sitio. Se actualizan los asuntos pendientes. |
 | 1.7 | 2026-12-28 | Se ratifican D-001 a D-007 y D-009 a D-011, aprobadas sin fecha conocida. No cambia su contenido. |
-| 1.8 | 2026-12-29 | Se propone D-017: Webots y Python para la simulación. |
+| 1.8 | 2026-12-29 | Se propone D-017: Webots y Python para la simulación. Se añade D-018: a `master` solo llegan cambios terminados. |
