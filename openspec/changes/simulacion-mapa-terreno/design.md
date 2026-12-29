@@ -4,7 +4,7 @@
 
 Ver `proposal.md` para el motivo y `specs/simulacion-terreno/spec.md` para lo que debe cumplirse. El repositorio aún no contiene código. El equipo de desarrollo actual usa Windows con gráfica integrada, por lo que el mundo debe ser ligero.
 
-Los datos de partida son croquis sobre vistas aéreas, con posiciones aproximadas. La escala se toma de las superficies de diseño de `docs/cortacesped/requisitos.md`: 900 m² la parcela superior y 1.000 m² la inferior, 1.900 m² en total. No son la superficie segable real. Falta medir en el terreno.
+Los datos de partida son croquis sobre vistas aéreas, con posiciones aproximadas. La escala se toma de las superficies de diseño de `docs/cortacesped/requisitos.md`: 900 m² la parcela superior y 1.000 m² la inferior, 1.900 m² en total. Son referencias para dimensionar y simular, no mediciones físicas ni la superficie segable real. Las geometrías escaladas a ellas son estimaciones de diseño. Falta medir en el terreno.
 
 ## Goals / Non-Goals
 
@@ -20,7 +20,7 @@ Los datos de partida son croquis sobre vistas aéreas, con posiciones aproximada
 ## Decisions
 
 - **El mapa es la fuente y el mundo se genera.** El mundo no se edita a mano. Así el mapa podrá usarse también para las zonas del robot, sin depender de Webots (D-015).
-- **Mapa en JSON independiente de Webots.** Describe el terreno, no la simulación: unidades en metros, ejes declarados, versión del formato, y elementos con identificador, parcela, tipo (contorno, zona de trabajo, obstáculo, zona prohibida, rampa o acceso), geometría (polígono, círculo o línea con anchura) y origen de la medida (estimada o medida). Colores, alturas de representación y demás datos de Webots quedan en el generador. Así podrá reutilizarse para navegación, planificación de recorridos, obstáculos y zonas de trabajo.
+- **Mapa en JSON independiente de Webots.** Describe el terreno, no la simulación: unidades en metros, ejes declarados, versión del formato, y elementos con identificador, parcela, tipo (contorno, zona de trabajo, obstáculo, zona prohibida, rampa o acceso), geometría (polígono, círculo o línea con anchura) y origen de la geometría (estimación de diseño o medida). La superficie de diseño de cada parcela es un dato de referencia propio, separado de la geometría. Las mediciones tomadas en el terreno se guardan aparte, con el elemento, la dimensión, el valor en metros y la fecha. Colores, alturas de representación y demás datos de Webots quedan en el generador. Así podrá reutilizarse para navegación, planificación de recorridos, obstáculos y zonas de trabajo.
 - **Generador solo con la biblioteca estándar de Python**, para no instalar paquetes.
 - **Formas simples:** obstáculos construidos como bloques, árboles como cilindros y zonas prohibidas como marcas planas de color.
 - **Contenido inicial:**
@@ -34,19 +34,19 @@ Los datos de partida son croquis sobre vistas aéreas, con posiciones aproximada
 
 1. Partir de una captura por parcela, con el norte arriba. Las capturas y las anotaciones sobre ellas se guardan fuera del repositorio.
 2. Marcar en cada captura los vértices del contorno, los elementos y los extremos y el recorrido de la rampa. La persona responsable confirma las marcas.
-3. Calcular la escala de cada parcela para que el área de su contorno sea la superficie de diseño: metros por píxel = raíz cuadrada de (superficie de diseño / área del contorno en píxeles).
+3. Calcular la escala de cada parcela para que el área de su contorno sea, como estimación inicial, la superficie de diseño: metros por píxel = raíz cuadrada de (superficie de diseño / área del contorno en píxeles).
 4. Convertir a metros, con X hacia el este, Y hacia el norte y un origen local arbitrario.
 5. Colocar las dos parcelas en un mismo sistema, haciendo coincidir de forma aproximada el lado que comparten, y unirlas con la rampa según el recorrido confirmado.
-6. Simplificar los contornos sin que la superficie se desvíe más de un 2 % de la de diseño.
+6. Simplificar los contornos sin que la superficie de la estimación inicial se desvíe más de un 2 % de la de diseño, y marcar estas geometrías como estimaciones de diseño.
 7. Revisar el resultado superponiéndolo a las capturas, fuera del repositorio.
-8. Al medir en el terreno, sustituir las estimaciones por las medidas y marcarlas como medidas.
+8. Al medir en el terreno, registrar cada medición tal como se tome y ajustar la geometría a ella. Las medidas reales prevalecen aunque el área resultante no coincida con la de diseño, que no cambia. Solo se marca como medida la geometría que quede determinada por mediciones; el resto sigue siendo estimación de diseño.
 
 La superficie de la rampa se cuenta aparte de los 1.900 m².
 
 ## Risks / Trade-offs
 
 - [Al escalar a la superficie de diseño, los elementos también salen algo mayores que en la realidad: cerca de un 13 % en longitud en la parcela superior y un 5 % en la inferior] → Sustituirlos por sus medidas reales cuando se tomen.
-- [Las medidas son estimaciones] → Marcarlas como provisionales en el mapa y corregirlas al medir.
+- [Las estimaciones de diseño pueden confundirse con medidas reales] → Identificarlas en el mapa y en su documentación, y corregirlas al medir.
 - [Webots puede ir lento con la gráfica integrada] → Sin texturas ni sombras, y con geometrías simples.
 - [Un mapa simplificado sigue reflejando la forma de las parcelas] → Simplificar contornos; la persona responsable lo revisa antes de fusionar.
 

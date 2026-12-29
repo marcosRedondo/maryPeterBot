@@ -11,18 +11,22 @@ El mapa SHALL describir las dos parcelas y la rampa en un mismo sistema de metro
 
 #### Scenario: Consulta de un elemento
 - **WHEN** se abre el archivo de mapa
-- **THEN** cada elemento tiene identificador, parcela o rampa, nombre, tipo, geometría y la indicación de si su medida es estimada o medida
+- **THEN** cada elemento tiene identificador, parcela o rampa, nombre, tipo, geometría y la indicación de si su geometría es una estimación de diseño o medida
 
 #### Scenario: Sin datos de localización
 - **WHEN** se revisa el contenido publicado de la simulación
 - **THEN** no contiene coordenadas geográficas, referencias catastrales ni imágenes aéreas del terreno
 
 ### Requirement: Escala de diseño
-El mapa SHALL usar como referencia las superficies de diseño de los requisitos.
+El mapa SHALL usar las superficies de diseño de los requisitos como referencia de la estimación inicial, diferenciada de las medidas reales.
 
-#### Scenario: Superficie de los contornos
-- **WHEN** se calcula el área de los contornos de las parcelas
-- **THEN** son 900 m² la superior y 1.000 m² la inferior, con una desviación máxima del 2 %
+#### Scenario: Superficie de la estimación inicial
+- **WHEN** se calcula el área de un contorno sin mediciones reales
+- **THEN** es de 900 m² en la parcela superior o de 1.000 m² en la inferior, con una desviación máxima del 2 %, y el contorno está identificado como estimación de diseño
+
+#### Scenario: Medida real que no coincide con el diseño
+- **WHEN** se incorpora una medición y el área resultante difiere de la superficie de diseño
+- **THEN** el mapa conserva la medida real sin ajustarla a la superficie de diseño, y la superficie de diseño se mantiene como referencia aparte
 
 ### Requirement: Rampa entre parcelas
 El mapa SHALL incluir la rampa curva que une las dos parcelas.
