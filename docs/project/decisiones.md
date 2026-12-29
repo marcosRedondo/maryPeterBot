@@ -1,8 +1,8 @@
 # MaryPeterBot — Registro de decisiones
 
 **Estado:** Documento activo  
-**Versión:** 1.7  
-**Última actualización:** 2026-12-28
+**Versión:** 1.8  
+**Última actualización:** 2026-12-29
 
 ## 1. Propósito
 
@@ -375,6 +375,26 @@ Que cada dato esté en un solo sitio y evitar cambios repetidos en la documentac
 - `AGENTS.md`
 - `docs/cortacesped/requisitos.md`
 
+### D-017 — Webots y Python para la simulación
+
+**Estado:** Propuesta, pendiente de aprobación  
+**Fecha de aprobación:** Sin aprobar
+
+**Decisión:**
+
+- La simulación del robot se hará en Webots.
+- Las herramientas de simulación y los controladores simulados se escribirán en Python.
+
+No decide el lenguaje del software que se ejecute en el robot real ni el resto de la estrategia de simulación.
+
+**Motivo:**
+
+Webots es de código abierto, permite simular en 3D terreno, motores y sensores, y admite controladores en Python.
+
+**Documentos relacionados:**
+
+- `openspec/changes/simulacion-mapa-terreno/proposal.md`
+
 ## 4. Decisiones pendientes
 
 Este apartado recoge asuntos que todavía no constituyen decisiones aprobadas. Se irá actualizando a medida que se resuelvan.
@@ -405,3 +425,4 @@ La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse 
 | 1.5 | 2026-12-28 | Se añade D-015: software modular y reutilizable. |
 | 1.6 | 2026-12-28 | Se añade D-016: qué se documenta en cada sitio. Se actualizan los asuntos pendientes. |
 | 1.7 | 2026-12-28 | Se ratifican D-001 a D-007 y D-009 a D-011, aprobadas sin fecha conocida. No cambia su contenido. |
+| 1.8 | 2026-12-29 | Se propone D-017: Webots y Python para la simulación. |
