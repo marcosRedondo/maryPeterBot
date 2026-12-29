@@ -1,5 +1,7 @@
 # Proposal
 
+> **Propuesta aprobada** por la persona responsable el 2026-12-29. Pendiente de implementar.
+
 ## Why
 
 El software del robot se probará en un simulador antes de construirlo, y para eso hace falta primero un terreno donde pueda moverse. Este cambio crea un mapa del terreno de prueba y, a partir de él, un mundo de Webots (D-017).
