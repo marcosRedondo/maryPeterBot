@@ -32,6 +32,8 @@ Los datos de partida son croquis sobre vistas aéreas, con posiciones aproximada
 
 ## Procedimiento de elaboración del mapa
 
+Como referencia hay dos croquis orientativos, sin foto aérea: [parcela de abajo](croquis/parcela-abajo.png) y [parcela de arriba](croquis/parcela-arriba.png). Son estimaciones de diseño, no medidas reales, y de la rampa solo marcan la entrada a cada parcela.
+
 1. Partir de una captura por parcela, con el norte arriba. Las capturas y las anotaciones sobre ellas se guardan fuera del repositorio.
 2. Marcar en cada captura los vértices del contorno, los elementos y los extremos y el recorrido de la rampa. La persona responsable confirma las marcas.
 3. Calcular la escala de cada parcela para que el área de su contorno sea, como estimación inicial, la superficie de diseño: metros por píxel = raíz cuadrada de (superficie de diseño / área del contorno en píxeles).
