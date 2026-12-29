@@ -3,7 +3,7 @@
 ## 1. Mapa
 
 - [ ] 1.1 Definir el formato JSON, independiente de Webots, y documentarlo en `simulacion/README.md`.
-- [ ] 1.2 Confirmar con un croquis el recorrido, el inicio y el final de la rampa.
+- [x] 1.2 Confirmar con un croquis el recorrido, el inicio y el final de la rampa.
 - [ ] 1.3 Elaborar el mapa de las dos parcelas y la rampa con el procedimiento de `design.md`, escalado inicialmente a 900 y 1.000 m² y con esas geometrías identificadas como estimaciones de diseño.
 
 ## 2. Generador

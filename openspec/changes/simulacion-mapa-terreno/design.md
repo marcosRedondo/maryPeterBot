@@ -32,7 +32,7 @@ Los datos de partida son croquis sobre vistas aéreas, con posiciones aproximada
 
 ## Procedimiento de elaboración del mapa
 
-Como referencia hay dos croquis orientativos, sin foto aérea: [parcela de abajo](croquis/parcela-abajo.png) y [parcela de arriba](croquis/parcela-arriba.png). Son estimaciones de diseño, no medidas reales, y de la rampa solo marcan la entrada a cada parcela.
+Como referencia hay dos croquis orientativos, sin foto aérea: [parcela de abajo](croquis/parcela-abajo.png) y [parcela de arriba](croquis/parcela-arriba.png). Son estimaciones de diseño, no medidas reales, El de arriba dibuja el recorrido de la rampa, pegada a la pared entre las dos parcelas: el extremo A está en la parcela alta y el B baja a la parcela baja, donde conecta con la entrada marcada en su croquis.
 
 1. Partir de una captura por parcela, con el norte arriba. Las capturas y las anotaciones sobre ellas se guardan fuera del repositorio.
 2. Marcar en cada captura los vértices del contorno, los elementos y los extremos y el recorrido de la rampa. La persona responsable confirma las marcas.
@@ -56,5 +56,4 @@ El ancho de la rampa es una estimación: 1,5 m en el mapa, indicado por la perso
 
 ## Open Questions
 
-- ¿Cuál es el recorrido de la curva de la rampa y dónde empieza y termina? Solo se conocen sus entradas aproximadas; hace falta un croquis antes de dibujarla.
 - ¿Qué versión de Webots está instalada? Anotarla al generar el primer mundo.
