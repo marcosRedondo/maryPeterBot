@@ -6,11 +6,12 @@ El software del robot se probará en un simulador antes de construirlo, y para e
 
 ## What Changes
 
-- Un archivo de mapa con las dos parcelas en metros y coordenadas locales: contorno, obstáculos y zonas prohibidas.
+- Un archivo de mapa en JSON, independiente de Webots, con las dos parcelas y la rampa en metros y coordenadas locales: contornos, zonas de trabajo, obstáculos y zonas prohibidas.
+- Un procedimiento para elaborar el mapa a partir de referencias visuales, con las superficies de diseño de los requisitos (900 m² la parcela superior y 1.000 m² la inferior).
 - Un generador en Python que crea el mundo de Webots a partir del mapa.
-- Las dos parcelas aparecen planas y separadas.
+- Las dos parcelas aparecen planas, en su posición relativa y unidas por la rampa curva, también plana.
 
-Queda fuera de este cambio: el robot, el corte, la rampa, los muros como desniveles, las irregularidades del terreno, las sombras, la batería, el panel solar y la aplicación móvil.
+Queda fuera de este cambio: el robot, el corte, la navegación, la planificación de recorridos, la pendiente de la rampa, el comportamiento del robot sobre ella, los muros como desniveles, las irregularidades del terreno, las sombras, la batería, el panel solar y la aplicación móvil.
 
 ## Capabilities
 
