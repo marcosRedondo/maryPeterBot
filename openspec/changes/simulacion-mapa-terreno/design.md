@@ -26,7 +26,7 @@ Los datos de partida son croquis sobre vistas aéreas, con posiciones aproximada
 - **Contenido inicial:**
   - Parcela inferior: invernadero, caseta, pérgola con parra, parras, frambuesas, nogal, membrillo, reguera, puerta y entrada de la rampa.
   - Parcela superior: avellano, árboles, depósitos, reguera y entrada de la rampa. El árbol de la huerta vecina no es un obstáculo, porque sus ramas están altas; su sombra se tratará más adelante.
-  - Entre ambas: la rampa curva, de casi 2 m de ancho, como zona de paso y de corte, representada plana.
+  - Entre ambas: la rampa curva, de unos 1,5 m de ancho y pegada a la pared, como zona de paso y de corte, representada plana.
   - Una zona de trabajo inicial por parcela y otra para la rampa.
 - **Privacidad:** el repositorio es público. El mapa usa coordenadas locales y formas simplificadas. No se suben coordenadas geográficas, referencias catastrales, capturas, archivos del catastro ni las coordenadas en píxeles.
 
@@ -44,6 +44,8 @@ Como referencia hay dos croquis orientativos, sin foto aérea: [parcela de abajo
 8. Al medir en el terreno, registrar cada medición tal como se tome y ajustar la geometría a ella. Las medidas reales prevalecen aunque el área resultante no coincida con la de diseño, que no cambia. Solo se marca como medida la geometría que quede determinada por mediciones; el resto sigue siendo estimación de diseño.
 
 La superficie de la rampa se cuenta aparte de los 1.900 m².
+
+El ancho de 1,5 m lo ha indicado la persona responsable el 2026-12-29. `docs/cortacesped/requisitos.md` todavía recoge casi 2 m.
 
 ## Risks / Trade-offs
 

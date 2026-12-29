@@ -33,7 +33,7 @@ El mapa SHALL incluir la rampa curva que une las dos parcelas.
 
 #### Scenario: Conexión
 - **WHEN** se revisa la rampa en el mapa
-- **THEN** une sin huecos la entrada de cada parcela, sigue el recorrido confirmado por la persona responsable y tiene una anchura de casi 2 m
+- **THEN** une sin huecos la entrada de cada parcela, sigue el recorrido confirmado por la persona responsable y va pegada a la pared y tiene una anchura de unos 1,5 m
 
 ### Requirement: Mapa independiente del simulador
 El formato del mapa SHALL ser independiente de Webots.
