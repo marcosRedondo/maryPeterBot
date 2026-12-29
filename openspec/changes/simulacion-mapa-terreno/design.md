@@ -4,7 +4,7 @@
 
 Ver `proposal.md` para el motivo y `specs/simulacion-terreno/spec.md` para lo que debe cumplirse. El repositorio aún no contiene código. El equipo de desarrollo actual usa Windows con gráfica integrada, por lo que el mundo debe ser ligero.
 
-El primer escenario parte de los croquis de las parcelas disponibles, pero su finalidad es probar la viabilidad del robot, no reproducir fielmente el terreno real. Puede ser más grande que las parcelas físicas y simplificar o ampliar elementos para crear pruebas útiles. Las superficies catastrales y las superficies de diseño de los requisitos no fijan la escala ni las dimensiones del mundo simulado. Las medidas serán aproximadas y se identificarán como estimaciones.
+El primer escenario parte de los croquis de las parcelas disponibles, pero su finalidad es probar la viabilidad del robot, no reproducir fielmente el terreno real. Puede ser más grande que las parcelas físicas y simplificar o ampliar elementos para crear pruebas útiles. Las superficies catastrales y las superficies de diseño de los requisitos no fijan la escala ni las dimensiones del mundo simulado. Como punto de partida orientativo, la zona baja tendrá unos 1.000 m² y la alta unos 900 m²; se pueden cambiar si conviene para las pruebas. Las medidas serán aproximadas y se identificarán como estimaciones.
 
 El escenario debe conservar una escala métrica coherente: todas las dimensiones se expresan en metros dentro de un mismo sistema de coordenadas. Esto permite que distancias, velocidades y movimientos tengan sentido en Webots. No se busca precisión topográfica.
 
@@ -41,7 +41,7 @@ El escenario debe conservar una escala métrica coherente: todas las dimensiones
 Como referencia hay dos croquis orientativos: [parcela de abajo](croquis/parcela-abajo.png) y [parcela de arriba](croquis/parcela-arriba.png). Son esquemas de partida, no medidas reales ni límites obligatorios del escenario. El croquis superior dibuja el recorrido de la rampa, pegada a la pared entre las dos zonas: el extremo A está en la zona alta y el B baja a la zona baja, donde conecta con la entrada marcada en su croquis.
 
 1. Partir de los croquis y, si ayudan a reconocer la distribución, de capturas o anotaciones de referencia. Las capturas y anotaciones privadas se guardan fuera del repositorio.
-2. Dibujar los contornos y colocar los elementos con dimensiones aproximadas en metros. Se puede ampliar, simplificar o desplazar la geometría para conseguir un escenario claro y útil para las pruebas.
+2. Dibujar los contornos y colocar los elementos con dimensiones aproximadas en metros, partiendo de unos 1.000 m² la zona baja y 900 m² la alta. Cada croquis está dibujado a su propia escala, así que se convierten por separado. Se puede ampliar, simplificar o desplazar la geometría para conseguir un escenario claro y útil para las pruebas.
 3. Mantener un único sistema de coordenadas y una escala coherente para todo el escenario. No es necesario calcular la escala a partir de superficies catastrales ni hacer coincidir los contornos con los 900 y 1.000 m² de diseño.
 4. Representar la rampa curva conectando las entradas de ambas zonas, siguiendo el recorrido indicado en el croquis y con una anchura inicial aproximada de 2 m.
 5. Revisar visualmente el mundo generado y ajustar el escenario si su tamaño, distribución o elementos dificultan las pruebas.

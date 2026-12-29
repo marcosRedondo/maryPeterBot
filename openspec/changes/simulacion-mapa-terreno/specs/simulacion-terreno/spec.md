@@ -28,7 +28,7 @@ El mapa SHALL expresar todas las dimensiones en metros y mantener una escala coh
 
 #### Scenario: Dimensiones aproximadas
 - **WHEN** se define la geometría inicial sin mediciones reales
-- **THEN** las dimensiones se eligen como estimaciones adecuadas para las pruebas y no se exige que las áreas sean 900 m² y 1.000 m²
+- **THEN** las dimensiones se eligen como estimaciones adecuadas para las pruebas, partiendo de unos 1.000 m² la zona baja y 900 m² la alta como referencia orientativa, y no se exige que las áreas sean 900 m² y 1.000 m²
 
 #### Scenario: Incorporación de medidas reales
 - **WHEN** se incorpora una medición real
@@ -40,7 +40,7 @@ El mapa SHALL incluir la rampa curva que une las dos zonas de terreno del primer
 
 #### Scenario: Conexión
 - **WHEN** se revisa la rampa en el mapa
-- **THEN** conecta sin huecos las entradas de ambas zonas, sigue el recorrido indicado en los croquis y tiene una anchura inicial aproximada de 2 m
+- **THEN** conecta sin huecos las entradas de ambas zonas, sigue el recorrido indicado en los croquis, va pegada a la pared y tiene una anchura inicial aproximada de 2 m
 
 ### Requirement: Mapa independiente del simulador y del robot
 

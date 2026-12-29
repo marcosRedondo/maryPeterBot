@@ -1,6 +1,6 @@
 # Proposal
 
-> **Propuesta aprobada** por la persona responsable el 2026-12-29. Pendiente de implementar.
+> **Pendiente de nueva aprobación.** La propuesta se aprobó el 2026-12-29 y se ha cambiado después. No se implementa hasta que la persona responsable apruebe esta versión.
 
 ## Why
 
@@ -11,7 +11,7 @@ El objetivo no es reproducir exactamente las parcelas reales ni obtener una medi
 ## What Changes
 
 - Un archivo de mapa en JSON, independiente de Webots, que describe dos zonas de terreno conectadas por una rampa, con dimensiones aproximadas en metros y coordenadas locales.
-- Un primer escenario basado en los croquis disponibles, simplificado y ampliado cuando resulte útil para las pruebas. Las dimensiones y proporciones serán coherentes entre sí, pero no tendrán que coincidir con las superficies catastrales ni con las superficies de diseño de los requisitos.
+- Un primer escenario basado en los croquis disponibles, simplificado y ampliado cuando resulte útil para las pruebas. Las dimensiones y proporciones serán coherentes entre sí, pero no tendrán que coincidir con las superficies catastrales ni con las superficies de diseño. Como punto de partida orientativo, la zona baja tendrá unos 1.000 m² y la alta unos 900 m².
 - Un generador en Python que crea el mundo de Webots a partir del mapa.
 - Las dos zonas aparecen planas y unidas por la rampa curva, también plana, con obstáculos y zonas diferenciados.
 
@@ -31,4 +31,4 @@ Queda fuera de este cambio: el robot, el corte, la navegación, la planificació
 
 - Nueva carpeta `simulacion/` con el mapa, el generador, el mundo generado y sus instrucciones.
 - Nueva dependencia de desarrollo: Webots y Python.
-- No cambia los requisitos funcionales del cortacésped.
+- No cambia los requisitos funcionales del cortacésped. Aclara en `docs/cortacesped/requisitos.md` que las superficies de diseño son orientativas para la simulación.
