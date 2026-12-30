@@ -4,6 +4,8 @@
 
 Ver `proposal.md` para el motivo y `specs/simulacion-terreno/spec.md` para lo que debe cumplirse. El repositorio aún no contiene código. El equipo de desarrollo actual usa Windows con gráfica integrada, por lo que el mundo debe ser ligero.
 
+La representación plana de ambas parcelas a la misma altura es una simplificación exclusiva de esta primera simulación. El terreno físico tiene dos niveles unidos por una rampa; esta fase no modifica ese hecho ni descarta simular desniveles o pendientes en fases posteriores. Se aplaza esa complejidad para validar primero el mapa y el movimiento sobre una superficie plana.
+
 El primer escenario parte de la imagen conjunta de los dos terrenos adjunta a esta propuesta. Su geometría y proporciones se ajustarán visualmente a esa imagen, utilizando su referencia gráfica para estimar dimensiones en metros. La imagen es una referencia para construir este escenario, no una escala obligatoria del formato ni del simulador. Cada escenario futuro podrá tener sus propias dimensiones, proporciones y escala métrica. Las superficies catastrales y las superficies de diseño de los requisitos no fijan la geometría ni la escala. El escenario podrá simplificarse, ampliarse o modificarse para crear pruebas útiles; las dimensiones no respaldadas por mediciones se identificarán como estimaciones.
 
 Cada mapa debe conservar una escala métrica coherente dentro de su propio sistema de coordenadas: todas las dimensiones se expresan en metros. La escala y las dimensiones pertenecen al escenario concreto y no son valores globales impuestos por el formato. Esto permite que distancias, velocidades y movimientos tengan sentido en Webots. No se busca precisión topográfica.
