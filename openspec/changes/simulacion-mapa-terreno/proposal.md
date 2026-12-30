@@ -6,6 +6,8 @@
 
 El software del robot se probará en un simulador antes de construirlo, y para eso hace falta un terreno donde pueda moverse. Este cambio crea un primer escenario de pruebas inspirado en las parcelas disponibles y, a partir de un mapa independiente, genera un mundo de Webots (D-017).
 
+En este primer escenario las dos parcelas se representan a la misma altura y el camino que las conecta es plano. Es una simplificación de la simulación inicial: el terreno físico tiene dos niveles unidos por una rampa, y esta decisión no descarta incorporar desniveles o pendientes en fases posteriores.
+
 El objetivo no es reproducir exactamente las parcelas reales ni obtener una medición topográfica. Se busca un escenario suficientemente grande, reconocible y variado para estudiar la viabilidad del robot y probar situaciones representativas. El robot podrá trabajar en el futuro en terrenos muy diferentes; este primer mapa no debe condicionar su diseño ni convertirse en el único terreno admitido.
 
 ## What Changes
