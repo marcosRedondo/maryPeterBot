@@ -60,7 +60,11 @@ El mapa SHALL incluir un camino curvo y plano que conecta las dos zonas del prim
 
 #### Scenario: Conexión
 - **WHEN** se revisa la rampa en el mapa
-- **THEN** conecta sin huecos las entradas de ambas zonas, sigue el recorrido indicado en la imagen conjunta, va pegado a la pared, es plano y tiene 1,5 m de anchura de diseño en este escenario; sus dos bordes están delimitados por obstáculos y las zonas exteriores al camino están marcadas como no transitables o prohibidas; el trazado curvo puede aproximarse mediante segmentos rectos unidos sin alterar esa anchura
+- **THEN** conecta sin huecos las entradas de ambas zonas, sigue el recorrido indicado en la imagen conjunta, va pegado a la pared, es plano y tiene 1,5 m de anchura de diseño en este escenario; sus bordes están delimitados por obstáculos, sus dos entradas quedan abiertas y los obstáculos no reducen su anchura libre de 1,5 m; el trazado curvo puede aproximarse mediante segmentos rectos unidos sin alterar esa anchura
+
+#### Scenario: Separación entre parcelas
+- **WHEN** se busca un paso de una parcela a la otra
+- **THEN** la separación entre ellas solo se puede cruzar por el camino, y el resto de cada parcela sigue siendo transitable salvo sus propios obstáculos y zonas prohibidas
 
 ### Requirement: Mapa independiente del simulador y del robot
 
@@ -88,7 +92,7 @@ El generador SHALL crear el mundo de Webots a partir del mapa, sin edición manu
 
 ### Requirement: Contenido del mundo
 
-El mundo SHALL mostrar las dos zonas del primer escenario a la misma altura y conectadas por el camino plano que representa la rampa, con los elementos, los obstáculos laterales y las zonas no transitables/prohibidas distinguibles.
+El mundo SHALL mostrar las dos zonas del primer escenario a la misma altura y conectadas por el camino plano que representa la rampa, con los elementos, los obstáculos laterales, la separación entre parcelas y las zonas prohibidas distinguibles.
 
 #### Scenario: Apertura en Webots
 - **WHEN** se abre el mundo generado en Webots
