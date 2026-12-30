@@ -24,6 +24,10 @@ El robot SHALL detenerse antes de que su planta salga del terreno o entre en un 
 - **WHEN** se conduce el robot hacia una zona prohibida
 - **THEN** se detiene antes de entrar y se informa del motivo
 
+#### Scenario: Distancia de parada
+- **WHEN** el robot se acerca a un límite con la configuración inicial
+- **THEN** se detiene a unos 10 cm, y esa distancia puede cambiarse en la configuración
+
 #### Scenario: Salir del bloqueo
 - **WHEN** el robot está detenido junto a un límite y se ordena un movimiento que lo aleja
 - **THEN** el robot se mueve
