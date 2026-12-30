@@ -40,7 +40,7 @@ El mapa SHALL incluir la rampa curva que une las dos zonas de terreno del primer
 
 #### Scenario: Conexión
 - **WHEN** se revisa la rampa en el mapa
-- **THEN** conecta sin huecos las entradas de ambas zonas, sigue el recorrido indicado en los croquis, va pegada a la pared y tiene una anchura inicial aproximada de 2 m
+- **THEN** conecta sin huecos las entradas de ambas zonas, sigue el recorrido indicado en los croquis, va pegada a la pared y tiene una anchura inicial aproximada de 1,5 m
 
 ### Requirement: Mapa independiente del simulador y del robot
 

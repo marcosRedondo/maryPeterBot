@@ -32,7 +32,7 @@ El escenario debe conservar una escala métrica coherente: todas las dimensiones
 - **Contenido inicial:**
   - Zona inferior: invernadero, caseta, pérgola con parra, parras, frambuesas, nogal, membrillo, reguera, puerta y entrada de la rampa.
   - Zona superior: avellano, árboles, depósitos, reguera y entrada de la rampa. El árbol de la huerta vecina no es un obstáculo, porque sus ramas están altas; su sombra se tratará más adelante.
-  - Entre ambas: la rampa curva, de unos 2 m de ancho, pegada a la pared, como zona de paso y de corte, representada plana.
+  - Entre ambas: la rampa curva, de unos 1,5 m de ancho, pegada a la pared, como zona de paso y de corte, representada plana.
   - Una zona de trabajo inicial por cada zona de terreno y otra para la rampa.
 - **Privacidad:** el repositorio es público. El mapa usa coordenadas locales y formas simplificadas. No se suben coordenadas geográficas, referencias catastrales, capturas, archivos del catastro ni coordenadas en píxeles.
 
@@ -43,7 +43,7 @@ Como referencia hay dos croquis orientativos: [parcela de abajo](croquis/parcela
 1. Partir de los croquis y, si ayudan a reconocer la distribución, de capturas o anotaciones de referencia. Las capturas y anotaciones privadas se guardan fuera del repositorio.
 2. Dibujar los contornos y colocar los elementos con dimensiones aproximadas en metros, partiendo de unos 1.000 m² la zona baja y 900 m² la alta. Cada croquis está dibujado a su propia escala, así que se convierten por separado. Se puede ampliar, simplificar o desplazar la geometría para conseguir un escenario claro y útil para las pruebas.
 3. Mantener un único sistema de coordenadas y una escala coherente para todo el escenario. No es necesario calcular la escala a partir de superficies catastrales ni hacer coincidir los contornos con los 900 y 1.000 m² de diseño.
-4. Representar la rampa curva conectando las entradas de ambas zonas, siguiendo el recorrido indicado en el croquis y con una anchura inicial aproximada de 2 m.
+4. Representar la rampa curva conectando las entradas de ambas zonas, siguiendo el recorrido indicado en el croquis y con una anchura inicial aproximada de 1,5 m.
 5. Revisar visualmente el mundo generado y ajustar el escenario si su tamaño, distribución o elementos dificultan las pruebas.
 6. Si más adelante se toman medidas reales, registrarlas como tales sin alterar artificialmente su valor. Se podrán usar para mejorar este escenario, pero no son requisito para completar la primera simulación.
 
