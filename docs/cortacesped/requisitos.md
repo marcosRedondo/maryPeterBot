@@ -2,7 +2,7 @@
 
 **Estado:** Aprobado por la persona responsable  
 **Fecha de aprobación:** 2026-12-27  
-**Última modificación:** 2026-12-29
+**Última modificación:** 2026-12-30
 
 Este documento separa lo que ha indicado la persona responsable, las recomendaciones (no aprobadas) y lo que sigue pendiente. No fija componentes ni arquitectura.
 
@@ -14,7 +14,7 @@ Un robot cortacésped autónomo que se probará en el terreno descrito abajo y q
 
 Las superficies catastrales se consultaron el 2026-12-26. Para el diseño y la simulación se utiliza una superficie de referencia mayor que la catastral, para no quedarse cortos. La superficie realmente segable será considerablemente menor por la caseta, el invernadero, los depósitos, los árboles y las zonas prohibidas; queda pendiente medirla. Se mantienen las superficies de diseño de 1.900 m² en total como referencia para dimensionar y simular, no como superficie segable real. En la simulación son orientativas: los escenarios de prueba no tienen que ajustarse a ellas.
 
-Son dos parcelas a distinta altura, unidas por una rampa en curva de unos 1,5 m de ancho.
+Son dos parcelas a distinta altura, unidas por una rampa en curva de **1,5 m de ancho**.
 
 | | Parcela superior | Parcela inferior |
 |---|---|---|
