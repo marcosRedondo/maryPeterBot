@@ -11,9 +11,9 @@ El objetivo no es reproducir exactamente las parcelas reales ni obtener una medi
 ## What Changes
 
 - Un archivo de mapa en JSON, independiente de Webots, que describe dos zonas de terreno conectadas por una rampa, con dimensiones aproximadas en metros y coordenadas locales.
-- Un primer escenario basado en los croquis disponibles, simplificado y ampliado cuando resulte útil para las pruebas. Las dimensiones y proporciones serán coherentes entre sí, pero no tendrán que coincidir con las superficies catastrales ni con las superficies de diseño. La escala la fija la zona baja, de unos 1.000 m² orientativos; la zona alta usa la misma escala y queda en unos 810 m².
+- Un primer escenario basado en la imagen conjunta de los dos terrenos adjunta a la propuesta. Su geometría y proporciones se ajustarán a esa imagen y a su referencia gráfica para estimar dimensiones en metros. Esta referencia solo guía este escenario: el formato permitirá que cada terreno futuro tenga sus propias dimensiones, proporciones y escala. El escenario podrá simplificarse o ampliarse para las pruebas y no tendrá que coincidir con superficies catastrales ni superficies de diseño.
 - Un generador en Python que crea el mundo de Webots a partir del mapa.
-- Las dos zonas aparecen planas y unidas por la rampa curva, también plana, con obstáculos y zonas diferenciados.
+- Las dos zonas aparecen a la misma altura y se conectan mediante un camino curvo y plano que representa la rampa, con 1,5 m de anchura de diseño en este escenario. No se simula pendiente ni desnivel. Los dos bordes del camino se representan como obstáculos y las zonas exteriores como no transitables o prohibidas, para canalizar el paso entre parcelas por ese camino.
 
 El mapa describe el terreno y sus elementos, no un robot concreto. Debe poder modificarse o sustituirse por mapas de otros terrenos sin cambiar el formato por depender de la forma de estas parcelas.
 
