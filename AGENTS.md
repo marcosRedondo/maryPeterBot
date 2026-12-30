@@ -58,7 +58,8 @@ Metodología aprobada: desarrollo basado en tronco (D-012 en `docs/project/decis
 - La aprobación de un pull request es su fusión por la persona responsable: una persona humana, que es el propietario del repositorio o quien este autorice. No se exige una segunda persona ni una revisión formal en GitHub.
 - Las IA pueden analizar, recomendar y preparar pull requests, pero no aprobarlos, fusionarlos ni activar la fusión automática, aunque tengan acceso con su cuenta, ni presentarlos como aprobados antes de su fusión.
 - `develop` queda fuera del flujo: no la modifiques ni la elimines sin autorización expresa.
-- Puede haber varias IA modificando el repositorio a la vez, cada una en su propia rama y su propia copia local. En cada rama escribe una sola IA (D-019).
+- Puede haber varias IA trabajando a la vez, pero en ramas distintas y cada una en su propia copia local (D-019).
+- En una misma rama pueden trabajar varias IA por turnos, nunca a la vez: por ejemplo, una especifica y, cuando termina, otra implementa.
 - Dos ramas abiertas no deben cambiar los mismos archivos; si es inevitable, la segunda espera.
 - Antes de escribir, sincroniza tu copia local con el estado más reciente de `master` y revisa los últimos commits.
 - No sobrescribas cambios recientes de otros agentes o del usuario.

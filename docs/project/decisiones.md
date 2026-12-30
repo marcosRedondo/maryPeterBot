@@ -375,15 +375,15 @@ Que cada dato esté en un solo sitio y evitar cambios repetidos en la documentac
 - `AGENTS.md`
 - `docs/cortacesped/requisitos.md`
 
-### D-019 — Una IA por rama
+### D-019 — Trabajo de varias IA por ramas
 
 **Estado:** Aprobada  
 **Fecha de aprobación:** 2026-12-30
 
 **Decisión:**
 
-- Puede haber varias IA modificando el repositorio a la vez, cada una en su propia rama y su propia copia local.
-- En cada rama escribe una sola IA.
+- Puede haber varias IA trabajando a la vez, pero en ramas distintas y cada una en su propia copia local.
+- En una misma rama pueden trabajar varias IA por turnos, nunca a la vez: por ejemplo, una especifica y, cuando termina, otra implementa.
 - Dos ramas abiertas no deben cambiar los mismos archivos; si es inevitable, la segunda espera.
 - Antes de fusionar, cada rama se actualiza desde `master`, como establece D-012.
 
@@ -425,4 +425,4 @@ La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse 
 | 1.5 | 2026-12-28 | Se añade D-015: software modular y reutilizable. |
 | 1.6 | 2026-12-28 | Se añade D-016: qué se documenta en cada sitio. Se actualizan los asuntos pendientes. |
 | 1.7 | 2026-12-28 | Se ratifican D-001 a D-007 y D-009 a D-011, aprobadas sin fecha conocida. No cambia su contenido. |
-| 1.8 | 2026-12-30 | Se añade D-019: una IA por rama. |
+| 1.8 | 2026-12-30 | Se añade D-019: trabajo de varias IA por ramas. |
