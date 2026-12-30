@@ -28,7 +28,7 @@ El mapa SHALL expresar todas las dimensiones en metros y mantener una escala coh
 
 #### Scenario: Dimensiones aproximadas
 - **WHEN** se define la geometría inicial sin mediciones reales
-- **THEN** las dimensiones se eligen como estimaciones adecuadas para las pruebas, partiendo de unos 1.000 m² la zona baja y 900 m² la alta como referencia orientativa, no se exige que las áreas sean 900 m² y 1.000 m², y las geometrías se identifican como estimaciones de diseño, con la superficie de referencia guardada aparte
+- **THEN** las dimensiones se eligen como estimaciones adecuadas para las pruebas, con la escala fijada por la zona baja (unos 1.000 m² orientativos) y aplicada también a la zona alta, no se exige que las áreas sean 900 m² y 1.000 m², y las geometrías se identifican como estimaciones de diseño, con la superficie de referencia guardada aparte
 
 #### Scenario: Incorporación de medidas reales
 - **WHEN** se incorpora una medición real

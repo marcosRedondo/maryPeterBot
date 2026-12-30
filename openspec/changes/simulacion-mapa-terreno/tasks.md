@@ -4,7 +4,7 @@
 
 - [ ] 1.1 Definir el formato JSON, independiente de Webots y del robot, y documentarlo en `simulacion/README.md`.
 - [x] 1.2 Confirmar con un croquis el recorrido, el inicio y el final de la rampa.
-- [ ] 1.3 Elaborar el mapa inicial de las dos zonas y la rampa con dimensiones aproximadas en metros (como referencia, unos 1.000 m² la zona baja y 900 m² la alta), escala coherente y geometrías identificadas como estimaciones de diseño cuando no procedan de medidas, con la superficie de referencia guardada aparte.
+- [ ] 1.3 Elaborar el mapa inicial de las dos zonas y la rampa con dimensiones aproximadas en metros (escala de la zona baja, de unos 1.000 m², aplicada a las dos, según `croquis/conjunto.png`), escala coherente y geometrías identificadas como estimaciones de diseño cuando no procedan de medidas, con la superficie de referencia guardada aparte.
 
 ## 2. Generador
 

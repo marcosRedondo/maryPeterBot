@@ -11,7 +11,7 @@ El objetivo no es reproducir exactamente las parcelas reales ni obtener una medi
 ## What Changes
 
 - Un archivo de mapa en JSON, independiente de Webots, que describe dos zonas de terreno conectadas por una rampa, con dimensiones aproximadas en metros y coordenadas locales.
-- Un primer escenario basado en los croquis disponibles, simplificado y ampliado cuando resulte útil para las pruebas. Las dimensiones y proporciones serán coherentes entre sí, pero no tendrán que coincidir con las superficies catastrales ni con las superficies de diseño. Como punto de partida orientativo, la zona baja tendrá unos 1.000 m² y la alta unos 900 m².
+- Un primer escenario basado en los croquis disponibles, simplificado y ampliado cuando resulte útil para las pruebas. Las dimensiones y proporciones serán coherentes entre sí, pero no tendrán que coincidir con las superficies catastrales ni con las superficies de diseño. La escala la fija la zona baja, de unos 1.000 m² orientativos; la zona alta usa la misma escala y queda en unos 810 m².
 - Un generador en Python que crea el mundo de Webots a partir del mapa.
 - Las dos zonas aparecen planas y unidas por la rampa curva, también plana, con obstáculos y zonas diferenciados.
 
