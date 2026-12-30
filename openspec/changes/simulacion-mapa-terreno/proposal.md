@@ -1,6 +1,6 @@
 # Proposal
 
-> **Pendiente de nueva aprobación.** La propuesta se aprobó el 2026-12-29 y se ha cambiado después. No se implementa hasta que la persona responsable apruebe esta versión.
+> **Propuesta aprobada** por la persona responsable el 2026-12-30. Pendiente de implementar.
 
 ## Why
 
