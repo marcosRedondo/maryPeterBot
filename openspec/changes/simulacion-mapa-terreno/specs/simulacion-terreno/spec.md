@@ -12,7 +12,7 @@ El mapa SHALL describir el escenario mediante zonas o parcelas, contornos, zonas
 
 #### Scenario: Consulta de un elemento
 - **WHEN** se abre el archivo de mapa
-- **THEN** cada elemento tiene identificador, zona, nombre, tipo, geometría y la indicación de si sus dimensiones son estimaciones o proceden de medidas
+- **THEN** cada elemento tiene identificador, zona, nombre, tipo, geometría y la indicación de si sus dimensiones son estimaciones de diseño o proceden de medidas
 
 #### Scenario: Sin datos de localización
 - **WHEN** se revisa el contenido publicado de la simulación
@@ -28,11 +28,11 @@ El mapa SHALL expresar todas las dimensiones en metros y mantener una escala coh
 
 #### Scenario: Dimensiones aproximadas
 - **WHEN** se define la geometría inicial sin mediciones reales
-- **THEN** las dimensiones se eligen como estimaciones adecuadas para las pruebas, partiendo de unos 1.000 m² la zona baja y 900 m² la alta como referencia orientativa, y no se exige que las áreas sean 900 m² y 1.000 m²
+- **THEN** las dimensiones se eligen como estimaciones adecuadas para las pruebas, partiendo de unos 1.000 m² la zona baja y 900 m² la alta como referencia orientativa, no se exige que las áreas sean 900 m² y 1.000 m², y las geometrías se identifican como estimaciones de diseño, con la superficie de referencia guardada aparte
 
 #### Scenario: Incorporación de medidas reales
 - **WHEN** se incorpora una medición real
-- **THEN** se registra su valor sin alterarlo para ajustarlo a una superficie objetivo, y se identifica qué geometría está respaldada por esa medición
+- **THEN** se conserva su valor tal como se tomó, aunque no coincida con las superficies de diseño, y se identifica qué geometría está respaldada por esa medición
 
 ### Requirement: Rampa entre zonas
 

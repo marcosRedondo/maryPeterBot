@@ -4,7 +4,7 @@
 
 - [ ] 1.1 Definir el formato JSON, independiente de Webots y del robot, y documentarlo en `simulacion/README.md`.
 - [x] 1.2 Confirmar con un croquis el recorrido, el inicio y el final de la rampa.
-- [ ] 1.3 Elaborar el mapa inicial de las dos zonas y la rampa con dimensiones aproximadas en metros (como referencia, unos 1.000 m² la zona baja y 900 m² la alta), escala coherente y geometrías identificadas como estimaciones cuando no procedan de medidas.
+- [ ] 1.3 Elaborar el mapa inicial de las dos zonas y la rampa con dimensiones aproximadas en metros (como referencia, unos 1.000 m² la zona baja y 900 m² la alta), escala coherente y geometrías identificadas como estimaciones de diseño cuando no procedan de medidas, con la superficie de referencia guardada aparte.
 
 ## 2. Generador
 
@@ -15,7 +15,7 @@
 
 - [ ] 3.1 Abrir el mundo en Webots, anotar la versión usada y comprobar que carga sin errores y con fluidez suficiente.
 - [ ] 3.2 La persona responsable revisa que el escenario resulta reconocible y útil para las pruebas, que las dimensiones mantienen una escala coherente y que no se publica ningún dato de localización.
-- [ ] 3.3 (Opcional, posterior) Incorporar medidas reales de elementos del terreno si aportan valor para mejorar el escenario. No son necesarias para validar ni completar la primera simulación.
+- [ ] 3.3 (Opcional, posterior) Incorporar medidas reales de elementos del terreno si aportan valor para mejorar el escenario. No son necesarias para validar ni completar la primera simulación. Si se miden lados de las parcelas o el invernadero, conservar las medidas reales tal como se tomen, aunque no coincidan con las superficies de diseño; no alterarlas para forzar los 1.900 m² de referencia.
 
 ## 4. Cierre
 
