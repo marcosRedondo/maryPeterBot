@@ -34,13 +34,33 @@ El mapa SHALL expresar todas las dimensiones en metros y mantener una escala coh
 - **WHEN** se incorpora una medición real
 - **THEN** se conserva su valor tal como se tomó, aunque no coincida con las superficies de diseño, y se identifica qué geometría está respaldada por esa medición
 
+### Requirement: Geometrías básicas
+
+El mapa SHALL permitir representar los elementos del terreno mediante geometrías sencillas y combinables, sin exigir modelos tridimensionales complejos.
+
+#### Scenario: Elementos rectangulares
+- **WHEN** se representa una parcela, caseta, invernadero u otro elemento de planta rectangular
+- **THEN** se puede describir mediante un rectángulo o cuadrado definido en metros
+
+#### Scenario: Elementos circulares
+- **WHEN** se representa un árbol, arbusto u obstáculo redondo
+- **THEN** se puede describir mediante un círculo definido en metros
+
+#### Scenario: Elementos lineales y recorridos
+- **WHEN** se representa una pared, reguera, límite lineal o recorrido
+- **THEN** se puede describir mediante líneas o segmentos; una curva puede aproximarse con varios segmentos rectos unidos
+
+#### Scenario: Contornos y zonas irregulares
+- **WHEN** se representa un contorno irregular o una zona prohibida
+- **THEN** se puede describir mediante un polígono sencillo
+
 ### Requirement: Rampa entre zonas
 
-El mapa SHALL incluir la rampa curva que une las dos zonas de terreno del primer escenario.
+El mapa SHALL incluir la rampa curva que une las dos zonas de terreno del primer escenario, con una anchura de diseño de 1,5 m.
 
 #### Scenario: Conexión
 - **WHEN** se revisa la rampa en el mapa
-- **THEN** conecta sin huecos las entradas de ambas zonas, sigue el recorrido indicado en los croquis, va pegada a la pared y tiene una anchura inicial aproximada de 1,5 m
+- **THEN** conecta sin huecos las entradas de ambas zonas, sigue el recorrido indicado en los croquis, va pegada a la pared y tiene 1,5 m de anchura de diseño; el trazado curvo puede aproximarse mediante segmentos rectos unidos sin alterar esa anchura
 
 ### Requirement: Mapa independiente del simulador y del robot
 
