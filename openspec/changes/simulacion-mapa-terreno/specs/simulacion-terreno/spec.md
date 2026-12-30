@@ -28,7 +28,7 @@ El mapa SHALL expresar todas las dimensiones en metros y mantener una escala coh
 
 #### Scenario: Dimensiones aproximadas
 - **WHEN** se define la geometría inicial sin mediciones reales
-- **THEN** las dimensiones se eligen como estimaciones adecuadas para las pruebas, con la escala fijada por la zona baja (unos 1.000 m² orientativos) y aplicada también a la zona alta, no se exige que las áreas sean 900 m² y 1.000 m², y las geometrías se identifican como estimaciones de diseño, con la superficie de referencia guardada aparte
+- **THEN** las dimensiones se eligen como estimaciones adecuadas para las pruebas, ajustando la geometría y las proporciones del primer escenario a la imagen conjunta adjunta y a su referencia gráfica para estimar dimensiones en metros; esa referencia solo se aplica a este escenario y no fija la escala de otros mapas; no se exige que las áreas coincidan con superficies catastrales o superficies de diseño, y las geometrías no respaldadas por mediciones se identifican como estimaciones
 
 #### Scenario: Incorporación de medidas reales
 - **WHEN** se incorpora una medición real
@@ -56,11 +56,11 @@ El mapa SHALL permitir representar los elementos del terreno mediante geometría
 
 ### Requirement: Rampa entre zonas
 
-El mapa SHALL incluir la rampa curva que une las dos zonas de terreno del primer escenario, con una anchura de diseño de 1,5 m.
+El mapa SHALL incluir un camino curvo y plano que conecta las dos zonas del primer escenario y representa la rampa, con una anchura de diseño de 1,5 m en este escenario. El formato no SHALL imponer esa anchura a otros terrenos.
 
 #### Scenario: Conexión
 - **WHEN** se revisa la rampa en el mapa
-- **THEN** conecta sin huecos las entradas de ambas zonas, sigue el recorrido indicado en los croquis, va pegada a la pared y tiene 1,5 m de anchura de diseño; el trazado curvo puede aproximarse mediante segmentos rectos unidos sin alterar esa anchura
+- **THEN** conecta sin huecos las entradas de ambas zonas, sigue el recorrido indicado en la imagen conjunta, va pegado a la pared, es plano y tiene 1,5 m de anchura de diseño en este escenario; sus dos bordes están delimitados por obstáculos y las zonas exteriores al camino están marcadas como no transitables o prohibidas; el trazado curvo puede aproximarse mediante segmentos rectos unidos sin alterar esa anchura
 
 ### Requirement: Mapa independiente del simulador y del robot
 
@@ -71,8 +71,8 @@ El formato del mapa SHALL ser independiente de Webots y no impondrá una forma, 
 - **THEN** obtiene las zonas, la rampa, las zonas de trabajo, los obstáculos y las zonas prohibidas sin interpretar datos propios del simulador
 
 #### Scenario: Terreno diferente
-- **WHEN** se crea otro mapa para un terreno con forma y distribución diferentes
-- **THEN** el formato permite describirlo sin modificar el esquema por depender del primer escenario
+- **WHEN** se crea otro mapa para un terreno con forma, distribución, dimensiones o escala diferentes
+- **THEN** el formato permite describirlo sin modificar el esquema por depender del primer escenario ni heredar la escala o las dimensiones del primero
 
 ### Requirement: Mundo generado desde el mapa
 
@@ -88,7 +88,7 @@ El generador SHALL crear el mundo de Webots a partir del mapa, sin edición manu
 
 ### Requirement: Contenido del mundo
 
-El mundo SHALL mostrar las dos zonas del primer escenario unidas por la rampa, todo plano, con los elementos del mapa distinguibles.
+El mundo SHALL mostrar las dos zonas del primer escenario a la misma altura y conectadas por el camino plano que representa la rampa, con los elementos, los obstáculos laterales y las zonas no transitables/prohibidas distinguibles.
 
 #### Scenario: Apertura en Webots
 - **WHEN** se abre el mundo generado en Webots
