@@ -1,0 +1,707 @@
+{
+  "version": 1,
+  "unidades": "m",
+  "ejes": [
+    "x",
+    "y"
+  ],
+  "descripcion": "Escenario plano de diseño inspirado en el croquis conjunto",
+  "mediciones": [],
+  "zonas": [
+    {
+      "id": "inferior",
+      "nombre": "Parcela inferior",
+      "superficie_diseno_m2": 1000,
+      "origen": "estimacion",
+      "contorno": {
+        "forma": "poligono",
+        "puntos": [
+          [
+            12,
+            54
+          ],
+          [
+            40.5,
+            37.2
+          ],
+          [
+            35.7,
+            7.8
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            0,
+            29.5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "superior",
+      "nombre": "Parcela superior",
+      "superficie_diseno_m2": 900,
+      "origen": "estimacion",
+      "contorno": {
+        "forma": "poligono",
+        "puntos": [
+          [
+            40.5,
+            37.2
+          ],
+          [
+            64,
+            26.4
+          ],
+          [
+            61.7,
+            1.3
+          ],
+          [
+            33.2,
+            0
+          ],
+          [
+            35.7,
+            7.8
+          ]
+        ]
+      }
+    }
+  ],
+  "elementos": [
+    {
+      "id": "trabajo-inferior",
+      "zona": "inferior",
+      "nombre": "Trabajo inferior",
+      "tipo": "trabajo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "poligono",
+        "puntos": [
+          [
+            12,
+            54
+          ],
+          [
+            40.5,
+            37.2
+          ],
+          [
+            35.7,
+            7.8
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            0,
+            29.5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trabajo-superior",
+      "zona": "superior",
+      "nombre": "Trabajo superior",
+      "tipo": "trabajo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "poligono",
+        "puntos": [
+          [
+            40.5,
+            37.2
+          ],
+          [
+            64,
+            26.4
+          ],
+          [
+            61.7,
+            1.3
+          ],
+          [
+            33.2,
+            0
+          ],
+          [
+            35.7,
+            7.8
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rampa",
+      "zona": "conexion",
+      "nombre": "Camino plano de conexión",
+      "tipo": "conexion",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "linea",
+        "puntos": [
+          [
+            41.5,
+            33.4
+          ],
+          [
+            40.1,
+            33.4
+          ],
+          [
+            39.1,
+            32.6
+          ],
+          [
+            38.5,
+            30.2
+          ],
+          [
+            38.3,
+            28.8
+          ],
+          [
+            38.0,
+            27.7
+          ],
+          [
+            37.8,
+            26.7
+          ]
+        ],
+        "ancho": 1.5,
+        "espesor_bordes": 0.18
+      }
+    },
+    {
+      "id": "muro-separacion",
+      "zona": "conexion",
+      "nombre": "Separación entre parcelas",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "paso": "rampa",
+      "geometria": {
+        "forma": "linea",
+        "puntos": [
+          [
+            40.5,
+            37.2
+          ],
+          [
+            35.7,
+            7.8
+          ]
+        ],
+        "ancho": 0.18
+      }
+    },
+    {
+      "id": "cerramiento",
+      "zona": "conexion",
+      "nombre": "Cerramiento exterior",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "linea",
+        "puntos": [
+          [
+            40.5,
+            37.2
+          ],
+          [
+            12,
+            54
+          ],
+          [
+            0,
+            29.5
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            35.7,
+            7.8
+          ],
+          [
+            33.2,
+            0
+          ],
+          [
+            61.7,
+            1.3
+          ],
+          [
+            64,
+            26.4
+          ],
+          [
+            40.5,
+            37.2
+          ]
+        ],
+        "ancho": 0.18
+      }
+    },
+    {
+      "id": "invernadero",
+      "zona": "inferior",
+      "nombre": "Invernadero",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "poligono",
+        "puntos": [
+          [
+            17.8,
+            45.4
+          ],
+          [
+            22.1,
+            44.4
+          ],
+          [
+            31.9,
+            22.0
+          ],
+          [
+            30.4,
+            19.1
+          ],
+          [
+            26.5,
+            16.2
+          ],
+          [
+            14.5,
+            41.7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "caseta",
+      "zona": "inferior",
+      "nombre": "Caseta",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "poligono",
+        "puntos": [
+          [
+            33.234733,
+            18.083218
+          ],
+          [
+            37.182465,
+            17.438692
+          ],
+          [
+            37.778651,
+            21.090344
+          ],
+          [
+            33.83092,
+            21.73487
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pergola",
+      "zona": "inferior",
+      "nombre": "Pérgola con parra",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "poligono",
+        "puntos": [
+          [
+            30.8,
+            15.9
+          ],
+          [
+            35.6,
+            12.7
+          ],
+          [
+            33.6,
+            9.9
+          ],
+          [
+            28.8,
+            13.1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "parras",
+      "zona": "inferior",
+      "nombre": "Parras",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "linea",
+        "puntos": [
+          [
+            12.8,
+            41.5
+          ],
+          [
+            19.4,
+            26.6
+          ],
+          [
+            24.3,
+            19.1
+          ]
+        ],
+        "ancho": 0.8
+      }
+    },
+    {
+      "id": "frambuesas",
+      "zona": "inferior",
+      "nombre": "Frambuesas",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "linea",
+        "puntos": [
+          [
+            11,
+            51.8
+          ],
+          [
+            1.7,
+            33.1
+          ]
+        ],
+        "ancho": 0.9
+      }
+    },
+    {
+      "id": "nogal",
+      "zona": "inferior",
+      "nombre": "Nogal",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          16.8,
+          51.2
+        ],
+        "radio": 2.1
+      }
+    },
+    {
+      "id": "membrillo",
+      "zona": "inferior",
+      "nombre": "Membrillo",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          11.3,
+          46.1
+        ],
+        "radio": 1.5
+      }
+    },
+    {
+      "id": "puerta",
+      "zona": "inferior",
+      "nombre": "Puerta",
+      "tipo": "acceso",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          1.4,
+          30.5
+        ],
+        "radio": 0.7
+      }
+    },
+    {
+      "id": "reguera-inferior",
+      "zona": "inferior",
+      "nombre": "Reguera inferior",
+      "tipo": "prohibida",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "linea",
+        "puntos": [
+          [
+            0,
+            29.1
+          ],
+          [
+            12,
+            22.8
+          ],
+          [
+            35.7,
+            7.6
+          ]
+        ],
+        "ancho": 0.3
+      }
+    },
+    {
+      "id": "avellano",
+      "zona": "superior",
+      "nombre": "Avellano",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          52.25,
+          30.7766
+        ],
+        "radio": 1.3
+      }
+    },
+    {
+      "id": "arbol-1",
+      "zona": "superior",
+      "nombre": "Árbol 1",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          44.9,
+          26.8
+        ],
+        "radio": 0.75
+      }
+    },
+    {
+      "id": "arbol-2",
+      "zona": "superior",
+      "nombre": "Árbol 2",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          51.575,
+          25.7875
+        ],
+        "radio": 0.75
+      }
+    },
+    {
+      "id": "arbol-3",
+      "zona": "superior",
+      "nombre": "Árbol 3",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          44.46,
+          22.0
+        ],
+        "radio": 0.75
+      }
+    },
+    {
+      "id": "arbol-4",
+      "zona": "superior",
+      "nombre": "Árbol 4",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          58.25,
+          24.775
+        ],
+        "radio": 0.75
+      }
+    },
+    {
+      "id": "arbol-5",
+      "zona": "superior",
+      "nombre": "Árbol 5",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          57.739,
+          19.2
+        ],
+        "radio": 0.75
+      }
+    },
+    {
+      "id": "arbol-6",
+      "zona": "superior",
+      "nombre": "Árbol 6",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          44.02,
+          17.2
+        ],
+        "radio": 0.75
+      }
+    },
+    {
+      "id": "arbol-7",
+      "zona": "superior",
+      "nombre": "Árbol 7",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          57.23,
+          13.625
+        ],
+        "radio": 0.75
+      }
+    },
+    {
+      "id": "arbol-8",
+      "zona": "superior",
+      "nombre": "Árbol 8",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          43.58,
+          12.4
+        ],
+        "radio": 0.75
+      }
+    },
+    {
+      "id": "arbol-9",
+      "zona": "superior",
+      "nombre": "Árbol 9",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          51.1,
+          20.6
+        ],
+        "radio": 0.75
+      }
+    },
+    {
+      "id": "arbol-10",
+      "zona": "superior",
+      "nombre": "Árbol 10",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          50.625,
+          15.4125
+        ],
+        "radio": 0.75
+      }
+    },
+    {
+      "id": "arbol-11",
+      "zona": "superior",
+      "nombre": "Árbol 11",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          56.72,
+          8.05
+        ],
+        "radio": 0.75
+      }
+    },
+    {
+      "id": "arbol-vecino",
+      "zona": "superior",
+      "nombre": "Árbol de la huerta vecina",
+      "tipo": "sombra",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "circulo",
+        "centro": [
+          62.85,
+          13.85
+        ],
+        "radio": 3.1
+      },
+      "altura_base": 2,
+      "altura": 1.2
+    },
+    {
+      "id": "plataforma-depositos",
+      "zona": "superior",
+      "nombre": "Plataforma de dos depósitos de 1000 L",
+      "tipo": "obstaculo",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "poligono",
+        "puntos": [
+          [
+            61.397001,
+            2.013963
+          ],
+          [
+            61.767853,
+            5.996735
+          ],
+          [
+            59.278621,
+            6.228517
+          ],
+          [
+            58.907769,
+            2.245746
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reguera-superior",
+      "zona": "superior",
+      "nombre": "Reguera superior",
+      "tipo": "prohibida",
+      "origen": "estimacion",
+      "geometria": {
+        "forma": "linea",
+        "puntos": [
+          [
+            63.8,
+            26.2
+          ],
+          [
+            61.5,
+            1.5
+          ]
+        ],
+        "ancho": 0.3
+      }
+    }
+  ]
+}
