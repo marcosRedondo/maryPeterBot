@@ -97,3 +97,7 @@ El mundo SHALL mostrar las dos zonas del primer escenario a la misma altura y co
 #### Scenario: Apertura en Webots
 - **WHEN** se abre el mundo generado en Webots
 - **THEN** carga sin errores y muestra ambas zonas y la rampa, con sus obstáculos y zonas prohibidas
+
+#### Scenario: Copa del árbol vecino
+- **WHEN** se genera el mundo con el árbol de la huerta vecina
+- **THEN** su copa aparece elevada y proyecta sombra visual sin crear un obstáculo de colisión en el suelo

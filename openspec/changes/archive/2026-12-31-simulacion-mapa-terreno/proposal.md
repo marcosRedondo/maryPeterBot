@@ -1,6 +1,6 @@
 # Proposal
 
-> **Propuesta aprobada** por la persona responsable el 2026-12-30. Pendiente de implementar.
+> **Propuesta aprobada** por la persona responsable el 2026-12-30. Implementada y validada el 2026-12-31.
 
 ## Why
 
@@ -19,7 +19,7 @@ El objetivo no es reproducir exactamente las parcelas reales ni obtener una medi
 
 El mapa describe el terreno y sus elementos, no un robot concreto. Debe poder modificarse o sustituirse por mapas de otros terrenos sin cambiar el formato por depender de la forma de estas parcelas.
 
-Queda fuera de este cambio: el robot, el corte, la navegación, la planificación de recorridos, la pendiente de la rampa, el comportamiento del robot sobre ella, los muros como desniveles, las irregularidades del terreno, las sombras, la batería, el panel solar y la aplicación móvil.
+Queda fuera de este cambio: el robot, el corte, la navegación, la planificación de recorridos, la pendiente de la rampa, el comportamiento del robot sobre ella, los muros como desniveles, las irregularidades del terreno, el cálculo de sombras solares, la batería, el panel solar y la aplicación móvil. Se admite una copa elevada como representación visual del árbol vecino, sin colisión en el suelo.
 
 ## Capabilities
 

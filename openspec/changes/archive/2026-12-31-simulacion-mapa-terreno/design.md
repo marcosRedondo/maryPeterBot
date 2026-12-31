@@ -33,7 +33,7 @@ Cada mapa debe conservar una escala métrica coherente dentro de su propio siste
 - **Geometrías básicas y ligeras:** parcelas, caseta, invernadero y otros elementos construidos pueden representarse con rectángulos o cuadrados; árboles y obstáculos redondos, con círculos (cilindros en la representación 3D); paredes, regueras y recorridos, con líneas o segmentos; contornos irregulares y zonas prohibidas, con polígonos sencillos. No se requieren modelos 3D complejos.
 - **Contenido inicial:**
   - Zona inferior: invernadero, caseta, pérgola con parra, parras, frambuesas, nogal, membrillo, reguera, puerta y entrada de la rampa.
-  - Zona superior: avellano, árboles, depósitos, reguera y entrada de la rampa. El árbol de la huerta vecina no es un obstáculo, porque sus ramas están altas; su sombra se tratará más adelante.
+  - Zona superior: avellano, árboles, depósitos, reguera y entrada de la rampa. El árbol de la huerta vecina se representa con una copa elevada sin colisión en el suelo. Su sombra es visual y no se calcula su efecto sobre el robot o la energía.
   - Entre ambas: el camino curvo que representa la rampa, de **1,5 m de anchura de diseño** en este escenario, pegado a la pared y representado completamente plano, sin desnivel ni pendiente. El camino será una zona transitable y podrá ser también zona de trabajo/corte. La separación entre las dos parcelas no se puede cruzar salvo por el camino. Los bordes del camino se delimitan con obstáculos, sus dos entradas quedan abiertas y los obstáculos no reducen su anchura libre de 1,5 m. El resto de cada parcela sigue siendo transitable, salvo sus propios obstáculos y zonas prohibidas. El trazado curvo podrá aproximarse mediante varios segmentos rectos unidos, manteniendo la anchura.
   - Una zona de trabajo inicial por cada zona de terreno y, si procede, también sobre el camino de conexión. El camino transitable, sus obstáculos laterales y la separación entre parcelas deben quedar diferenciados en el mapa.
 - **Privacidad:** el repositorio es público. El mapa usa coordenadas locales y formas simplificadas. No se suben coordenadas geográficas, referencias catastrales, capturas, archivos del catastro ni coordenadas en píxeles.
@@ -55,7 +55,7 @@ Las dimensiones del primer escenario son parámetros de prueba, no requisitos pe
 
 - [Las dimensiones aproximadas pueden no representar el terreno físico] → Es intencionado para esta fase; identificar las estimaciones y reservar las mediciones reales para cuando aporten valor.
 - [Las estimaciones pueden confundirse con medidas] → Marcar su origen en el mapa y en su documentación.
-- [Webots puede ir lento con la gráfica integrada] → Sin texturas ni sombras, y con geometrías simples.
+- [Webots puede ir lento con la gráfica integrada] → Usar geometrías simples y evitar texturas. Comprobar la fluidez con las sombras visuales activadas.
 - [Un escenario inspirado en las parcelas puede condicionar indebidamente el diseño] → Mantener el formato del mapa independiente del robot y comprobar más adelante el comportamiento con otros escenarios.
 
 ## Open Questions
