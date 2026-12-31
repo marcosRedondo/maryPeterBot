@@ -1,10 +1,10 @@
 # Proposal
 
-> **Pendiente de aprobación.** No se implementa hasta que la persona responsable apruebe la propuesta.
+> **Aprobada por la persona responsable el 2026-12-31.**
 
 ## Why
 
-Cuando exista el terreno en Webots, hace falta comprobar que un robot puede moverse por él: distancias, pasos y rampa. Un robot de pruebas muy básico, conducido con el teclado, permite verlo antes de abordar la autonomía.
+Con el terreno ya disponible en Webots, hace falta comprobar que un robot puede moverse por él: distancias, pasos y rampa. Un robot de pruebas muy básico, conducido con el teclado, permite verlo antes de abordar la autonomía.
 
 ## What Changes
 
@@ -27,6 +27,6 @@ Queda fuera: autonomía, planificación de recorridos, corte, batería, panel so
 
 ## Impact
 
-- Depende del cambio `simulacion-mapa-terreno` (PR #19): se implementa cuando ese cambio esté en `master`.
+- Depende del cambio `simulacion-mapa-terreno` (PR #19), ya terminado e integrado en `master`.
 - Añadirá archivos en `simulacion/`.
 - No cambia los requisitos del cortacésped.
