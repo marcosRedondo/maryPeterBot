@@ -1,7 +1,7 @@
 # MaryPeterBot — Registro de decisiones
 
 **Estado:** Documento activo  
-**Versión:** 1.8  
+**Versión:** 1.9  
 **Última actualización:** 2026-12-30
 
 ## 1. Propósito
@@ -375,6 +375,47 @@ Que cada dato esté en un solo sitio y evitar cambios repetidos en la documentac
 - `AGENTS.md`
 - `docs/cortacesped/requisitos.md`
 
+### D-017 — Webots y Python para la simulación
+
+**Estado:** Aprobada  
+**Fecha de aprobación:** 2026-12-29
+
+**Decisión:**
+
+- La simulación del robot se hará en Webots.
+- Las herramientas de simulación y los controladores simulados se escribirán en Python.
+
+No decide el lenguaje del software que se ejecute en el robot real ni el resto de la estrategia de simulación.
+
+**Motivo:**
+
+Webots es de código abierto, permite simular en 3D terreno, motores y sensores, y admite controladores en Python.
+
+**Documentos relacionados:**
+
+- `openspec/changes/simulacion-mapa-terreno/proposal.md`
+
+### D-018 — A master solo llegan cambios terminados
+
+**Estado:** Aprobada  
+**Fecha de aprobación:** 2026-12-29
+
+**Decisión:**
+
+Los cambios OpenSpec se proponen, implementan, validan y archivan en su rama, y llegan a `master` ya archivados, en un único pull request. La propuesta se aprueba antes de programar. Los pasos están en `AGENTS.md`.
+
+`prototipo-electronico-p1` es una excepción: permanece abierto en `master` mientras siga aplazado (D-008).
+
+Concreta D-012 y D-016.
+
+**Motivo:**
+
+Seguir una forma de trabajo estable y que `master` no contenga cambios a medias.
+
+**Documentos relacionados:**
+
+- `AGENTS.md`
+
 ### D-019 — Trabajo de varias IA por ramas
 
 **Estado:** Aprobada  
@@ -426,3 +467,4 @@ La lista no es exhaustiva y no implica que todos estos aspectos deban decidirse 
 | 1.6 | 2026-12-28 | Se añade D-016: qué se documenta en cada sitio. Se actualizan los asuntos pendientes. |
 | 1.7 | 2026-12-28 | Se ratifican D-001 a D-007 y D-009 a D-011, aprobadas sin fecha conocida. No cambia su contenido. |
 | 1.8 | 2026-12-30 | Se añade D-019: trabajo de varias IA por ramas. |
+| 1.9 | 2026-12-30 | Se incorporan D-017 (Webots y Python para la simulación) y D-018 (a `master` solo llegan cambios terminados), aprobadas el 2026-12-29. |
